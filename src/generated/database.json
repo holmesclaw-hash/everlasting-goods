@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "8ee4448e028a69303e47dc3efe352a92e14edbf11b6e812eedeae0554156954e",
-  "generated_at": "2026-11-28T00:00:00.000Z",
+  "database_sha256": "f85cbe7b95e5187fc054f52f2908ea9238d3995771bdb7289df68b05b4f1a020",
+  "generated_at": "2026-11-29T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -1762,106 +1762,113 @@
       "sku": "DCD793B",
       "category": "drill-drivers",
       "category_group": "tools-shop",
-      "variant_notes": "Exact U.S. DCD793B 20V MAX brushless cordless 1/2-inch drill/driver tool-only package. DEWALT lists the DCD793 drill/driver and belt hook; battery and charger are sold separately. The support evidence reviewed here is for DCD793B Type 1. Do not transfer these findings to the DCD793D1 battery-and-charger kit, the DCD798 hammer drill, the DCD794 ATOMIC drill/driver, XR models, combo kits, batteries, chargers, regional packages, or another type/revision.",
+      "variant_notes": "DCD793B is the exact U.S. 20V MAX brushless cordless 1/2-inch drill/driver tool-only package. DEWALT includes the DCD793 drill/driver and belt hook; battery and charger are sold separately. The current support evidence is for DCD793B Type 1. Do not transfer these findings to the DCD793D1 battery-and-charger kit, the DCD798 hammer drill, the DCD794 ATOMIC drill/driver, XR models, combo kits, batteries, chargers, regional packages, or another type or revision.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "DEWALT identifies the exact DCD793B tool-only drill/driver and publishes Type 1 documentation. The October 26, 2026 ServiceNet snapshot marked 13 entries purchasable, including the clamshell, motor-and-switch, selector, and transmission assemblies, all with positive numeric stock; normal inventory volatility limits that finding to partial dated support. An August 4, 2025 TechGearLab review documents hands-on drilling and driving tests of the exact DCD793B, but it is not ownership-duration or repair-history evidence. No credible long-duration exact-model owner report was accepted. The exact-title SaferProducts recall query returned an empty result and the DEWALT safety-notices page did not identify DCD793 in the bounded review; neither check is safety clearance. Expected service life, representative failure rate, maintenance cost, repair economics, and a Buy-It-for-Life recommendation remain not yet verified.",
+      "recommendation_reasoning": "DEWALT currently identifies the exact DCD793B tool-only drill/driver and links two Type 1 manual downloads. The November 29, 2026 ServiceNet snapshot exposed 13 related entries and marked all 13 purchasable and in stock. Eleven reported positive numeric stock levels, including the clamshell, motor-and-switch assembly, forward/reverse actuator, hook, fasteners, spring, rating plate, and warning label. The selector and transmission assemblies reported zero while remaining marked in stock, so the catalog is internally inconsistent and remains a volatile snapshot rather than proof of continued support. An August 4, 2025 TechGearLab review documents hands-on drilling and driving tests of the exact DCD793B, but it is not ownership-duration or repair-history evidence. The bounded current owner search did not produce retrievable qualifying long-duration exact-model ownership history. The exact-title SaferProducts recall query returned an empty result on November 29, 2026; that narrow check is not safety clearance. Expected service life, representative failure rate, annual maintenance cost, repair economics, street price, and a Buy-It-for-Life recommendation remain unverified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": "Not yet verified. The accepted exact-model evidence is a 2025 hands-on performance review rather than long-duration ownership or repair-history evidence, and no credible long-duration exact-model owner report was accepted.",
+      "expected_service_life_basis": "Not yet verified. The accepted exact-model evidence is a 2025 hands-on performance review rather than ownership-duration or repair-history evidence, and no retrievable qualifying long-duration exact-model owner report was accepted.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-10-26",
+      "last_reviewed_date": "2026-11-29",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
           "url": "https://www.techgearlab.com/reviews/tools/drill/dewalt-20v-max-brushless-1-2-in-cordless-compact-drill-driver-dcd793b",
-          "title": "TechGearLab hands-on DEWALT DCD793B drill review",
+          "title": "TechGearLab exact DCD793B hands-on drill review",
           "source_type": "other",
-          "retrieved_date": "2026-10-26",
-          "purpose": "Bounded exact-model hands-on testing that does not establish ownership duration or service life"
+          "retrieved_date": "2026-11-29",
+          "purpose": "August 2025 exact-model hands-on drilling and driving tests that do not establish ownership duration or repair history"
         },
         {
-          "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=DCD793",
-          "title": "SaferProducts exact-title DCD793 recall API query",
-          "source_type": "other",
-          "retrieved_date": "2026-10-26",
-          "purpose": "Bounded exact-title federal recall query with empty result"
+          "url": "https://assets.dewalt.com/GLOBALBOM/QU/DCD793B/1/Instruction_Manual/EN/DCD793-DCD798_NA.pdf",
+          "title": "DEWALT DCD793 and DCD798 Type 1 North America instruction manual",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-11-29",
+          "purpose": "Type 1 operation, weekly cleaning, maintenance, and factory-or-authorized-service boundary"
+        },
+        {
+          "url": "https://assets.dewalt.com/GLOBALBOM/QU/DCD793B/1/Instruction_Manual/EN/NA269713_man_DCD793_DCD798_Drill_Driver_Hammerdrill_NA.pdf",
+          "title": "DEWALT DCD793 and DCD798 Type 1 North America instruction manual alternate current download",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-11-29",
+          "purpose": "alternate current Type 1 manual download linked by the exact product page"
         },
         {
           "url": "https://www.dewalt.com/en-us/support/safety-notices-and-recalls",
           "title": "DEWALT safety notices and recalls",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-28",
-          "purpose": "Bounded manufacturer safety-notice review"
+          "retrieved_date": "2026-11-29",
+          "purpose": "bounded current manufacturer safety-notice review"
+        },
+        {
+          "url": "https://www.toolservicenet.com/en//Dewalt/CORDLESS-DRILLS/DRILLS%2C-20V/20V-BRUSHLESS-COMPACT-DRILL-DRIVER/p/DCD793B_1",
+          "title": "DEWALT ServiceNet DCD793B Type 1 parts catalog",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-11-29",
+          "purpose": "current Type 1 catalog snapshot with 13 purchasable entries, 11 positive numeric stock levels, and two zero-level rows still marked in stock"
+        },
+        {
+          "url": "https://assets.dewalt.com/GLOBALBOM/QU/DCD793B/1/Exploded_Diagram/EN/E21151.svg",
+          "title": "DEWALT DCD793B Type 1 exploded diagram",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-11-29",
+          "purpose": "current Type 1 exploded assembly documentation"
+        },
+        {
+          "url": "https://www.dewalt.com/en-us/product/dcd793b/20v-max-brushless-cordless-12-drilldriver-tool-only",
+          "title": "DEWALT DCD793B official product page",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-11-29",
+          "purpose": "current exact DCD793B tool-only identity, dimensions, power rating, no-load speed, chuck, worklight, package contents, and current manual links"
+        },
+        {
+          "url": "https://www.dewalt.com/en-us/support/warranty",
+          "title": "DEWALT current warranty terms",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-11-29",
+          "purpose": "current three-year limited warranty, one-year free service, 90-day money-back guarantee, purchaser, authorized-seller, proof, normal-wear, and abuse boundaries"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0BY13XZXT",
+          "title": "Amazon exact DCD793B tool-only destination",
+          "source_type": "other",
+          "retrieved_date": "2026-11-29",
+          "purpose": "exact commercial destination whose current page title and ASIN markers identify the DCD793B tool-only drill/driver"
+        },
+        {
+          "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=DCD793",
+          "title": "SaferProducts exact-title DCD793 recall API query",
+          "source_type": "other",
+          "retrieved_date": "2026-11-29",
+          "purpose": "exact-title recall API query returned an empty result on 2026-11-29; not a universal safety clearance"
         },
         {
           "url": "https://support.dewalt.com/hc/en-us/articles/360012666378-Where-can-I-find-manuals-part-lists-and-diagrams",
           "title": "DEWALT manuals, parts lists, and diagrams support",
           "source_type": "manufacturer",
           "retrieved_date": "2026-10-09",
-          "purpose": "DEWALT manuals, parts-list, and diagram support path"
+          "purpose": "manufacturer manuals, parts-list, and diagram support path retained from prior verified support evidence"
         },
         {
           "url": "https://support.dewalt.com/hc/en-us/articles/7985430800781-Where-can-I-buy-spare-parts-for-my-tool",
           "title": "DEWALT spare-parts support policy",
           "source_type": "manufacturer",
           "retrieved_date": "2026-09-16",
-          "purpose": "DEWALT spare-parts ordering policy and ServiceNet path"
-        },
-        {
-          "url": "https://www.dewalt.com/en-us/support/warranty",
-          "title": "DEWALT current warranty terms",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-11-28",
-          "purpose": "DEWALT warranty terms"
-        },
-        {
-          "url": "https://www.amazon.com/dp/B0BY13XZXT",
-          "title": "Amazon exact DEWALT DCD793B tool-only destination",
-          "source_type": "other",
-          "retrieved_date": "2026-10-26",
-          "purpose": "Exact DCD793B commercial destination verified without price, rating, seller, or availability claims"
-        },
-        {
-          "url": "https://www.dewalt.com/en-us/product/dcd793b/20v-max-brushless-cordless-12-drilldriver-tool-only",
-          "title": "DEWALT DCD793B 20V MAX brushless 1/2-inch drill/driver product page",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-10-26",
-          "purpose": "Exact U.S. DCD793B tool-only identity, package boundary, and manufacturer specifications"
+          "purpose": "manufacturer spare-parts ordering and ServiceNet path retained from prior verified support evidence"
         },
         {
           "url": "https://support.dewalt.com/hc/en-us/articles/360056765252-Where-can-my-product-be-repaired-under-warranty",
           "title": "DEWALT warranty repair path",
           "source_type": "manufacturer",
           "retrieved_date": "2026-10-09",
-          "purpose": "Manufacturer warranty-repair service-center path"
-        },
-        {
-          "url": "https://assets.dewalt.com/GLOBALBOM/QU/DCD793B/1/Exploded_Diagram/EN/E21151.svg",
-          "title": "DEWALT DCD793B Type 1 exploded diagram",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-10-26",
-          "purpose": "Type 1 exploded assembly documentation"
-        },
-        {
-          "url": "https://www.toolservicenet.com/en//Dewalt/CORDLESS-DRILLS/DRILLS%2C-20V//p/DCD793B_1",
-          "title": "DEWALT ServiceNet DCD793B Type 1 parts catalog",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-10-26",
-          "purpose": "Type 1 live model status and dated individual-part orderability and stock snapshot"
-        },
-        {
-          "url": "https://assets.dewalt.com/GLOBALBOM/QU/DCD793B/1/Instruction_Manual/EN/DCD793-DCD798_NA.pdf",
-          "title": "DEWALT DCD793 and DCD798 Type 1 North America instruction manual",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-10-26",
-          "purpose": "Type 1 operation, maintenance, cleaning, and repair-path boundaries"
+          "purpose": "manufacturer warranty-repair service-center path retained from prior verified support evidence"
         }
       ],
       "fields": [
@@ -1871,9 +1878,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-26",
+          "verified_date": "2026-11-29",
           "reverify_days": 180,
-          "stale_after": "2027-04-24",
+          "stale_after": "2027-05-28",
           "is_stale": false
         },
         {
@@ -1882,53 +1889,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-26",
+          "verified_date": "2026-11-29",
           "reverify_days": 180,
-          "stale_after": "2027-04-24",
+          "stale_after": "2027-05-28",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "DCD793B 20V MAX brushless cordless 1/2-inch drill/driver, tool-only, Type 1",
-          "display_value": "Exact U.S. DEWALT DCD793B 20V MAX brushless cordless 1/2-inch drill/driver, tool-only; Type 1 evidence reviewed. DEWALT documents a 6.38-inch tool-head length, 404 UWO, up to 1,650 RPM no load, a 1/2-inch ratcheting chuck, and an LED work light.",
+          "raw_value": "DEWALT identifies DCD793B as the U.S. 20V MAX brushless cordless 1/2-inch drill/driver tool-only package. The current product page lists a 6.38-inch tool-head length, 404 UWO, up to 1,650 no-load RPM, a 1/2-inch ratcheting chuck, and an LED work light. The package includes the DCD793 drill/driver and belt hook; battery and charger are sold separately.",
+          "display_value": "DCD793B 20V MAX brushless 1/2-inch drill/driver, tool-only: 6.38-inch head, 404 UWO, up to 1,650 RPM, ratcheting chuck, LED work light, and belt hook; battery and charger sold separately.",
           "evidence_tier": "T2",
           "source_url": "https://www.dewalt.com/en-us/product/dcd793b/20v-max-brushless-cordless-12-drilldriver-tool-only",
-          "verified_date": "2026-10-26",
+          "verified_date": "2026-11-29",
           "reverify_days": 180,
-          "stale_after": "2027-04-24",
+          "stale_after": "2027-05-28",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "partial",
-          "display_value": "Partial — the October 26, 2026 ServiceNet Type 1 snapshot marked 13 entries purchasable. The clamshell, motor-and-switch, selector, and transmission assemblies all showed positive numeric stock. This is a dated snapshot and does not guarantee current checkout, future stock, or complete component-level support.",
+          "raw_value": "The exact DCD793B Type 1 ServiceNet catalog exposed 13 related entries on November 29, 2026. All 13 were marked purchasable and in stock. Eleven reported positive numeric stock levels, including the clamshell, motor-and-switch assembly, forward/reverse actuator, hook, spring, fasteners, rating plate, and warning label. The selector and transmission assemblies reported zero while retaining an in-stock status. Catalog controls and stock metadata do not prove successful checkout, complete component coverage, revision fit, or future support.",
+          "display_value": "Partial: the Type 1 catalog marked 13 entries purchasable and in stock, with 11 positive numeric stock levels including the clamshell and motor-and-switch assembly; the selector and transmission still showed zero while marked in stock, and this dated snapshot does not guarantee future support.",
           "evidence_tier": "T2",
-          "source_url": "https://www.toolservicenet.com/en//Dewalt/CORDLESS-DRILLS/DRILLS%2C-20V//p/DCD793B_1",
-          "verified_date": "2026-10-26",
+          "source_url": "https://www.toolservicenet.com/en//Dewalt/CORDLESS-DRILLS/DRILLS%2C-20V/20V-BRUSHLESS-COMPACT-DRILL-DRIVER/p/DCD793B_1",
+          "verified_date": "2026-11-29",
           "reverify_days": 30,
-          "stale_after": "2026-11-25",
-          "is_stale": true
+          "stale_after": "2026-12-29",
+          "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "false",
-          "display_value": "No comprehensive internal repair manual verified. The Type 1 owner manual covers operation, adjustment, routine maintenance, weekly cleaning, and safety, then directs repairs, maintenance, and adjustment to factory or authorized service centers.",
+          "raw_value": "DEWALT currently links two Type 1 DCD793 and DCD798 instruction-manual downloads covering operation, adjustment, weekly cleaning, maintenance, and safety. Neither is a comprehensive internal owner-repair manual, and the guidance directs repairs, maintenance, and adjustment to a DEWALT factory or authorized service center.",
+          "display_value": "No comprehensive internal repair manual verified. The Type 1 owner manual covers operation, adjustment, maintenance, cleaning, and safety, then routes repairs to DEWALT factory or authorized service.",
           "evidence_tier": "T2",
           "source_url": "https://assets.dewalt.com/GLOBALBOM/QU/DCD793B/1/Instruction_Manual/EN/DCD793-DCD798_NA.pdf",
-          "verified_date": "2026-10-26",
+          "verified_date": "2026-11-29",
           "reverify_days": 365,
-          "stale_after": "2027-10-26",
+          "stale_after": "2027-11-29",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "shop-serviceable",
-          "display_value": "Shop-serviceable through DEWALT service centers. Owner guidance includes blowing dirt and dust from air vents with clean, dry air at least once a week and cleaning nonmetallic exterior parts with water and mild soap; internal repair is not documented as an owner procedure.",
+          "raw_value": "The Type 1 manual documents owner care through blowing dirt and dust from air vents with clean, dry air at least once a week and cleaning nonmetallic surfaces with water and mild soap. It directs repairs, maintenance, and adjustment to a DEWALT factory or authorized service center even though ServiceNet currently lists major assemblies.",
+          "display_value": "Shop-serviceable through a DEWALT service center: owners clean vents with clean, dry air at least once a week and use water and mild soap on nonmetallic surfaces; internal repairs go to factory or authorized service.",
           "evidence_tier": "T2",
           "source_url": "https://assets.dewalt.com/GLOBALBOM/QU/DCD793B/1/Instruction_Manual/EN/DCD793-DCD798_NA.pdf",
-          "verified_date": "2026-10-26",
+          "verified_date": "2026-11-29",
           "reverify_days": 180,
-          "stale_after": "2027-04-24",
+          "stale_after": "2027-05-28",
           "is_stale": false
         },
         {
@@ -1937,20 +1944,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-26",
+          "verified_date": "2026-11-29",
           "reverify_days": 30,
-          "stale_after": "2026-11-25",
-          "is_stale": true
+          "stale_after": "2026-12-29",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "3-year limited warranty; 1-year free service; 90-day money-back guarantee",
-          "display_value": "DEWALT states a three-year limited warranty, one-year free service, and 90-day money-back guarantee for covered products, subject to the published terms and exclusions.",
+          "raw_value": "The exact DCD793B product page publishes a 3-year limited warranty, 1-year free service, and 90-day satisfaction guarantee. DEWALT current terms extend the limited warranty to the original end-user purchaser for covered defects in materials or workmanship and exclude normal wear and tool abuse; authorized-seller eligibility, proof, and full current terms apply.",
+          "display_value": "Three-year limited warranty, one-year free service, and 90-day money-back guarantee for the original end-user purchaser; normal wear, abuse, authorized-seller eligibility, proof, and current DEWALT terms apply.",
           "evidence_tier": "T2",
           "source_url": "https://www.dewalt.com/en-us/support/warranty",
-          "verified_date": "2026-10-26",
-          "reverify_days": 180,
-          "stale_after": "2027-04-24",
+          "verified_date": "2026-11-29",
+          "reverify_days": 90,
+          "stale_after": "2027-02-27",
           "is_stale": false
         }
       ],
@@ -1959,26 +1966,26 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B0BY13XZXT?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-10-26"
+          "verified_date": "2026-11-29"
         }
       ],
       "repairability": {
         "product_id": 51,
         "parts_availability": "partial",
-        "parts_url": "https://www.toolservicenet.com/en//Dewalt/CORDLESS-DRILLS/DRILLS%2C-20V//p/DCD793B_1",
+        "parts_url": "https://www.toolservicenet.com/en//Dewalt/CORDLESS-DRILLS/DRILLS%2C-20V/20V-BRUSHLESS-COMPACT-DRILL-DRIVER/p/DCD793B_1",
         "repair_manual_available": 0,
         "repair_manual_url": "https://assets.dewalt.com/GLOBALBOM/QU/DCD793B/1/Instruction_Manual/EN/DCD793-DCD798_NA.pdf",
         "serviceability": "shop-serviceable",
         "ifixit_score": null,
-        "source_id": 423,
-        "verified_date": "2026-10-26"
+        "source_id": 482,
+        "verified_date": "2026-11-29"
       },
       "warranty": {
         "warranty_length": "3-year limited warranty; 1-year free service; 90-day money-back guarantee",
-        "warranty_coverage": "The published policy covers repair without charge for defects due to faulty materials or workmanship for three years from purchase and includes one year of free maintenance/service on covered DEWALT tools.",
-        "warranty_exclusions": "The published policy excludes part failure due to normal wear or tool abuse and is subject to DEWALT's full terms, proof-of-purchase, product, and regional conditions.",
+        "warranty_coverage": "For products stating this package, DEWALT covers the original end-user purchaser for defects due to faulty materials or workmanship for three years and provides one year of free service.",
+        "warranty_exclusions": "Normal wear and tool abuse are excluded; authorized-seller eligibility, proof, product, regional, and current claim terms must be confirmed with DEWALT.",
         "source_url": "https://www.dewalt.com/en-us/support/warranty",
-        "verified_date": "2026-10-26"
+        "verified_date": "2026-11-29"
       },
       "cost_per_year": null
     },
@@ -2039,7 +2046,7 @@
           "url": "https://www.dewalt.com/en-us/support/safety-notices-and-recalls",
           "title": "DEWALT safety notices and recalls",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-29",
           "purpose": "bounded current manufacturer safety-notice review"
         },
         {
@@ -2067,7 +2074,7 @@
           "url": "https://www.dewalt.com/en-us/support/warranty",
           "title": "DEWALT current warranty terms",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-29",
           "purpose": "current three-year limited warranty, one-year free service, 90-day money-back guarantee, purchaser, defect, normal-wear, and abuse boundaries"
         },
         {
@@ -2474,7 +2481,7 @@
           "url": "https://www.dewalt.com/en-us/support/warranty",
           "title": "DEWALT current warranty terms",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-29",
           "purpose": "current warranty terms"
         },
         {
@@ -2723,7 +2730,7 @@
           "url": "https://www.dewalt.com/en-us/support/safety-notices-and-recalls",
           "title": "DEWALT safety notices and recalls",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-29",
           "purpose": "bounded current manufacturer safety-notice review"
         },
         {
@@ -2758,7 +2765,7 @@
           "url": "https://www.dewalt.com/en-us/support/warranty",
           "title": "DEWALT current warranty terms",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-29",
           "purpose": "current three-year limited warranty, one-year free service, 90-day money-back guarantee, purchaser, authorized-seller, proof, normal-wear, and abuse boundaries"
         },
         {
@@ -7919,7 +7926,7 @@
           "url": "https://www.dewalt.com/en-us/support/warranty",
           "title": "DEWALT current warranty terms",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-29",
           "purpose": "current three-year limited warranty, first-year service, seller eligibility, exclusions, and proof requirements"
         },
         {
@@ -9694,7 +9701,7 @@
           "url": "https://www.dewalt.com/en-us/support/warranty",
           "title": "DEWALT current warranty terms",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-29",
           "purpose": "current warranty terms and exclusions"
         },
         {
@@ -9929,7 +9936,7 @@
           "url": "https://www.dewalt.com/en-us/support/warranty",
           "title": "DEWALT current warranty terms",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-29",
           "purpose": "current three-year limited warranty, first-year service, seller eligibility, exclusions, and proof requirements"
         },
         {
@@ -11579,22 +11586,6 @@
       "is_stale": true
     },
     {
-      "slug": "dewalt-dcd793b",
-      "field_name": "parts_availability",
-      "verified_date": "2026-10-26",
-      "reverify_days": 30,
-      "stale_after": "2026-11-25",
-      "is_stale": true
-    },
-    {
-      "slug": "dewalt-dcd793b",
-      "field_name": "street_price",
-      "verified_date": "2026-10-26",
-      "reverify_days": 30,
-      "stale_after": "2026-11-25",
-      "is_stale": true
-    },
-    {
       "slug": "milwaukee-3601-20",
       "field_name": "street_price",
       "verified_date": "2026-10-26",
@@ -11848,6 +11839,22 @@
       "verified_date": "2026-09-29",
       "reverify_days": 90,
       "stale_after": "2026-12-28",
+      "is_stale": false
+    },
+    {
+      "slug": "dewalt-dcd793b",
+      "field_name": "parts_availability",
+      "verified_date": "2026-11-29",
+      "reverify_days": 30,
+      "stale_after": "2026-12-29",
+      "is_stale": false
+    },
+    {
+      "slug": "dewalt-dcd793b",
+      "field_name": "street_price",
+      "verified_date": "2026-11-29",
+      "reverify_days": 30,
+      "stale_after": "2026-12-29",
       "is_stale": false
     },
     {
@@ -12296,6 +12303,14 @@
       "verified_date": "2026-11-28",
       "reverify_days": 90,
       "stale_after": "2027-02-26",
+      "is_stale": false
+    },
+    {
+      "slug": "dewalt-dcd793b",
+      "field_name": "warranty",
+      "verified_date": "2026-11-29",
+      "reverify_days": 90,
+      "stale_after": "2027-02-27",
       "is_stale": false
     },
     {
@@ -14027,46 +14042,6 @@
       "is_stale": false
     },
     {
-      "slug": "dewalt-dcd793b",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-10-26",
-      "reverify_days": 180,
-      "stale_after": "2027-04-24",
-      "is_stale": false
-    },
-    {
-      "slug": "dewalt-dcd793b",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-10-26",
-      "reverify_days": 180,
-      "stale_after": "2027-04-24",
-      "is_stale": false
-    },
-    {
-      "slug": "dewalt-dcd793b",
-      "field_name": "identity",
-      "verified_date": "2026-10-26",
-      "reverify_days": 180,
-      "stale_after": "2027-04-24",
-      "is_stale": false
-    },
-    {
-      "slug": "dewalt-dcd793b",
-      "field_name": "serviceability",
-      "verified_date": "2026-10-26",
-      "reverify_days": 180,
-      "stale_after": "2027-04-24",
-      "is_stale": false
-    },
-    {
-      "slug": "dewalt-dcd793b",
-      "field_name": "warranty",
-      "verified_date": "2026-10-26",
-      "reverify_days": 180,
-      "stale_after": "2027-04-24",
-      "is_stale": false
-    },
-    {
       "slug": "milwaukee-3601-20",
       "field_name": "annual_maintenance_cost",
       "verified_date": "2026-10-26",
@@ -14532,10 +14507,34 @@
     },
     {
       "slug": "dewalt-dcd793b",
-      "field_name": "repair_manual",
-      "verified_date": "2026-10-26",
-      "reverify_days": 365,
-      "stale_after": "2027-10-26",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-11-29",
+      "reverify_days": 180,
+      "stale_after": "2027-05-28",
+      "is_stale": false
+    },
+    {
+      "slug": "dewalt-dcd793b",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-11-29",
+      "reverify_days": 180,
+      "stale_after": "2027-05-28",
+      "is_stale": false
+    },
+    {
+      "slug": "dewalt-dcd793b",
+      "field_name": "identity",
+      "verified_date": "2026-11-29",
+      "reverify_days": 180,
+      "stale_after": "2027-05-28",
+      "is_stale": false
+    },
+    {
+      "slug": "dewalt-dcd793b",
+      "field_name": "serviceability",
+      "verified_date": "2026-11-29",
+      "reverify_days": 180,
+      "stale_after": "2027-05-28",
       "is_stale": false
     },
     {
@@ -14616,6 +14615,14 @@
       "verified_date": "2026-11-28",
       "reverify_days": 365,
       "stale_after": "2027-11-28",
+      "is_stale": false
+    },
+    {
+      "slug": "dewalt-dcd793b",
+      "field_name": "repair_manual",
+      "verified_date": "2026-11-29",
+      "reverify_days": 365,
+      "stale_after": "2027-11-29",
       "is_stale": false
     }
   ]
