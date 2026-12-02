@@ -7,7 +7,10 @@ const productUrl = "https://www.makitatools.com/products/details/XFD15ZB";
 const manualUrl = "https://cdn.makitatools.com/apps/cms/doc/prod/XFD/cac6dead-d147-406d-ba4b-19ef50ba65e4_XFD15_IM_885850-949.pdf";
 const breakdownUrl = "https://cdn.makitatools.com/apps/cms/doc/prod/XFD/2ff76fd6-57f3-49ab-b2a7-56d05d27421e_XFD15_PB_Breakdown_XFD15RB,ZB_06-21.pdf";
 const partsListUrl = "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx";
+const overviewUrl = "https://cdn.makitatools.com/apps/cms/doc/prod/XFD/a66b334e-8d5f-41ad-a2a6-f19bbcb11ce7_XFD15_NTFE.pdf";
 const serviceUrl = "https://www.makitatools.com/service/service-centers";
+const directRepairUrl = "https://www.makitatools.com/service/directrepair";
+const directRepairFaqUrl = "https://www.makitatools.com/service/directrepairfaq";
 const warrantyUrl = "https://www.makitatools.com/service/warranty";
 const ownerUrl = "https://www.reddit.com/r/Makita/comments/1h4ud5v/advice_on_drill/";
 const recallUrl = "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=XFD15ZB";
@@ -27,7 +30,7 @@ test("the Makita XFD15ZB record preserves tool-only, parts-list, and owner-evide
   assert.equal(product.category_group, "tools-shop");
   assert.equal(product.evidence_tier, "T2");
   assert.equal(product.recommendation, "not-yet-verified");
-  assert.equal(product.last_reviewed_date, "2026-10-27");
+  assert.equal(product.last_reviewed_date, "2026-12-02");
 
   assert.match(product.variant_notes, /XFD15ZB.*18V LXT.*Sub-Compact.*brushless.*1\/2-inch.*tool-only/is);
   assert.match(product.variant_notes, /battery.*charger.*not included/is);
@@ -42,7 +45,10 @@ test("the Makita XFD15ZB record preserves tool-only, parts-list, and owner-evide
     manualUrl,
     breakdownUrl,
     partsListUrl,
+    overviewUrl,
     serviceUrl,
+    directRepairUrl,
+    directRepairFaqUrl,
     warrantyUrl,
     ownerUrl,
     recallUrl,
@@ -52,13 +58,14 @@ test("the Makita XFD15ZB record preserves tool-only, parts-list, and owner-evide
   const fields = Object.fromEntries(product.fields.map((field) => [field.name, field]));
   assert.match(fields.identity.display_value, /XFD15ZB.*18V LXT.*Sub-Compact.*brushless.*1\/2-inch.*tool[- ]only/is);
   assert.match(fields.identity.display_value, /5-7\/8.*350 in\.lbs.*0-500.*0-1,700.*dual L\.E\.D/is);
-  assert.match(fields.parts_availability.display_value, /Partial.*October 2026.*11.*XFD15/is);
+  assert.match(fields.parts_availability.display_value, /Partial.*October 2026.*11.*model-labeled rows.*10 distinct descriptions/is);
   assert.match(fields.parts_availability.display_value, /gear.*housing.*rotor.*controller.*stator.*terminal/is);
-  assert.match(fields.parts_availability.display_value, /does not.*on-hand stock.*future supply/is);
+  assert.match(fields.parts_availability.display_value, /price-list presence.*does not.*live stock.*future supply/is);
   assert.match(fields.repair_manual.display_value, /no comprehensive internal repair manual/is);
   assert.match(fields.repair_manual.display_value, /operation.*inspection.*maintenance/is);
   assert.match(fields.serviceability.display_value, /shop-serviceable.*authorized.*factory/is);
-  assert.match(fields.serviceability.display_value, /dry cloth.*light lens/is);
+  assert.match(fields.serviceability.display_value, /dry cloth.*light lens.*Direct Repair/is);
+  assert.match(fields.serviceability.display_value, /free inbound shipping.*warranty.*estimate.*Max Repair rate/is);
   assert.match(fields.warranty.display_value, /three-year.*limited.*lithium-ion tool/is);
   assert.equal(fields.expected_service_life.evidence_tier, "T4");
   assert.equal(fields.expected_service_life.display_value, "Not yet verified");
@@ -71,6 +78,7 @@ test("the Makita XFD15ZB record preserves tool-only, parts-list, and owner-evide
   assert.match(product.recommendation_reasoning, /does not identify.*XFD15ZB.*package.*or a kit/is);
   assert.match(product.recommendation_reasoning, /no purchase date.*ownership duration.*repair history/is);
   assert.match(product.recommendation_reasoning, /recall.*empty.*not.*safety clearance/is);
+  assert.match(product.recommendation_reasoning, /no retrievable qualifying long-duration.*exact-model/is);
   assert.match(product.recommendation_reasoning, /service life.*failure rate.*repair economics.*not yet verified/is);
 
   assert.equal(product.repairability.parts_availability, "partial");
@@ -78,10 +86,10 @@ test("the Makita XFD15ZB record preserves tool-only, parts-list, and owner-evide
   assert.equal(product.repairability.repair_manual_available, 0);
   assert.equal(product.repairability.repair_manual_url, manualUrl);
   assert.equal(product.repairability.serviceability, "shop-serviceable");
-  assert.equal(product.repairability.verified_date, "2026-10-27");
+  assert.equal(product.repairability.verified_date, "2026-12-02");
 
   assert.equal(product.warranty.warranty_length, "3-year limited warranty for Makita lithium-ion tools");
-  assert.equal(product.warranty.verified_date, "2026-10-27");
+  assert.equal(product.warranty.verified_date, "2026-12-02");
 
   assert.equal(product.expected_service_life_years, null);
   assert.equal(product.street_price_cents, null);
@@ -97,6 +105,6 @@ test("the Makita XFD15ZB record preserves tool-only, parts-list, and owner-evide
     program_name: "Amazon Associates",
     url: "https://www.amazon.com/dp/B09BXZTGR1?tag=everlastin08f-20",
     exact_model: true,
-    verified_date: "2026-10-27",
+    verified_date: "2026-12-02",
   }]);
 });

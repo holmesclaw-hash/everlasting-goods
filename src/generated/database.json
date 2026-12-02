@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "f85cbe7b95e5187fc054f52f2908ea9238d3995771bdb7289df68b05b4f1a020",
-  "generated_at": "2026-11-29T00:00:00.000Z",
+  "database_sha256": "c23dd6eccc474d830df5c5d8f256cc60be89d9bc5114668b9eaa952c1751beaf",
+  "generated_at": "2026-12-02T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -288,7 +288,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "warranty"
         }
       ],
@@ -439,7 +439,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -486,9 +486,9 @@
         },
         {
           "url": "https://www.makitatools.com/service/directrepair",
-          "title": "Makita USA Direct Repair service",
+          "title": "Makita Direct Repair service route",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-09",
+          "retrieved_date": "2026-12-02",
           "purpose": "factory repair path and 100-pound packaged-shipment limit"
         },
         {
@@ -2979,7 +2979,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current Makita lithium-ion tool warranty term and exclusions"
         },
         {
@@ -3144,85 +3144,106 @@
       "sku": "XFD15ZB",
       "category": "drill-drivers",
       "category_group": "tools-shop",
-      "variant_notes": "Exact U.S. XFD15ZB 18V LXT Sub-Compact brushless 1/2-inch driver-drill tool-only package. Makita states that the battery and charger are not included. Do not transfer these findings to the XFD15SY1B one-battery kit, XFD15RB two-battery kit, XPH15ZB hammer driver-drill, XFD16 products, combo kits, batteries, chargers, regional DDF packages, or another model or revision.",
+      "variant_notes": "XFD15ZB is the exact U.S. 18V LXT Sub-Compact brushless 1/2-inch driver-drill tool-only package. Makita states that the battery and charger are not included. The current product page also describes a metal jampot design, but that construction claim is not lifespan evidence. Do not transfer these findings to the XFD15SY1B one-battery kit, XFD15RB two-battery kit, XPH15ZB hammer driver-drill, XFD16 products, combo kits, batteries, chargers, regional DDF packages, or another model or revision.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Makita identifies the exact XFD15ZB tool-only driver-drill and publishes an XFD15 instruction manual and illustrated parts breakdown. The October 2026 Makita parts price list contains 11 entries whose descriptions name XFD15, including the gear assembly, housing set, rotor, controller, stator, and terminal; list presence does not prove on-hand stock, successful checkout, compatibility with every revision, or future supply. In a December 2024 Reddit thread, one commenter says an XFD15 paired with a 1.5Ah battery is amazing and highly recommended, but does not identify whether the tool came from the XFD15ZB package or a kit and provides no purchase date, ownership duration, workload, or repair history. The exact-title SaferProducts recall query returned an empty result during the bounded review; that is not safety clearance. Expected service life, representative failure rate, maintenance cost, repair economics, and a Buy-It-for-Life recommendation remain not yet verified.",
+      "recommendation_reasoning": "Makita currently identifies the exact XFD15ZB tool-only driver-drill and publishes an XFD15 instruction manual, a June 2021 illustrated breakdown, and a new-tool overview that separates the XFD15RB kit from the XFD15ZB bare tool. The October 2026 manufacturer price workbook contains 11 XFD15-labeled rows across 10 distinct descriptions: two O-ring part numbers plus the gear assembly, change-lever assembly, housing set, speed-change lever, rear cover, rotor, controller, stator, and terminal. Price-list presence does not prove live stock, successful checkout, compatibility with every production revision, or future supply. Makita Direct Repair currently offers free inbound FedEx shipping to a factory service center, warranty handling, and estimates for non-warranty repairs; the FAQ says Max Repair rates are available for most models, but no XFD15ZB-specific repair ceiling was verified. In a December 2024 Reddit thread, one commenter says an XFD15 paired with a 1.5Ah battery is amazing and highly recommended, but does not identify whether the tool came from the XFD15ZB package or a kit and provides no purchase date, ownership duration, workload, or repair history. A bounded current owner-evidence search produced no retrievable qualifying long-duration exact-model history, so no newer owner source was accepted. The exact-title SaferProducts recall query returned an empty result on December 2, 2026; that narrow check is not safety clearance. Expected service life, representative failure rate, annual maintenance cost, repair economics, street price, and a Buy-It-for-Life recommendation remain not yet verified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": "Not yet verified. The accepted XFD15 tool-family owner evidence is one undated-duration positive comment without original package, workload, or repair history, not representative long-term durability evidence.",
+      "expected_service_life_basis": "Not yet verified. The accepted XFD15 tool-family owner evidence is one positive comment without exact package, purchase date, ownership duration, workload, or repair history, and the current bounded search produced no retrievable qualifying long-duration exact-model history.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-10-27",
+      "last_reviewed_date": "2026-12-02",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
-          "url": "https://www.reddit.com/r/Makita/comments/1h4ud5v/advice_on_drill/",
-          "title": "Reddit Makita thread with bounded exact-model XFD15 owner comment",
-          "source_type": "owner-report",
-          "retrieved_date": "2026-10-27",
-          "purpose": "Bounded XFD15 tool-family positive owner comment without original package, ownership duration, or repair history"
+          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/XFD/cac6dead-d147-406d-ba4b-19ef50ba65e4_XFD15_IM_885850-949.pdf",
+          "title": "Makita XFD15 cordless driver-drill instruction manual",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-02",
+          "purpose": "current XFD15 operation, inspection, maintenance, battery care, service-center boundary, and model-family specifications"
         },
         {
-          "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=XFD15ZB",
-          "title": "SaferProducts exact-title XFD15ZB recall API query",
-          "source_type": "other",
-          "retrieved_date": "2026-10-27",
-          "purpose": "Bounded exact-title federal recall query with empty result"
+          "url": "https://www.makitatools.com/service/directrepairfaq",
+          "title": "Makita Direct Repair FAQ and out-of-warranty estimate terms",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-02",
+          "purpose": "current direct-repair details covering warranty evaluation, estimates, Max Repair rates for most models, and separately purchased service-part boundaries"
+        },
+        {
+          "url": "https://www.makitatools.com/service/directrepair",
+          "title": "Makita Direct Repair service route",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-02",
+          "purpose": "current direct-repair route with free inbound FedEx shipping, factory technicians, warranty handling, and estimate option for non-warranty repairs"
         },
         {
           "url": "https://www.makitatools.com/products/details/XFD15ZB",
-          "title": "Makita USA XFD15ZB 18V LXT Sub-Compact brushless driver-drill product page",
+          "title": "Makita USA XFD15ZB official product page",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-27",
-          "purpose": "Exact U.S. XFD15ZB tool-only identity, package boundary, and manufacturer specifications"
+          "retrieved_date": "2026-12-02",
+          "purpose": "current exact XFD15ZB tool-only identity, dimensions, torque, speed settings, work lights, package boundary, metal jampot construction claim, and product-specific warranty statement"
+        },
+        {
+          "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
+          "title": "Makita USA parts pricing effective October 15 2026",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-02",
+          "purpose": "current manufacturer workbook snapshot with 11 XFD15-labeled rows across 10 distinct descriptions, including major electronic and mechanical assemblies"
+        },
+        {
+          "url": "https://www.makitatools.com/service/warranty",
+          "title": "Makita USA current warranty policy",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-02",
+          "purpose": "current three-year lithium-ion tool warranty, repair-or-replace remedy, and published exclusions"
         },
         {
           "url": "https://www.amazon.com/dp/B09BXZTGR1",
           "title": "Amazon exact Makita XFD15ZB tool-only destination",
           "source_type": "other",
-          "retrieved_date": "2026-10-27",
-          "purpose": "Exact XFD15ZB commercial destination verified without price, rating, seller, or availability claims"
+          "retrieved_date": "2026-12-02",
+          "purpose": "exact commercial destination whose current page title and ASIN markers identify the XFD15ZB tool-only driver-drill"
+        },
+        {
+          "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=XFD15ZB",
+          "title": "SaferProducts exact-title XFD15ZB recall API query",
+          "source_type": "other",
+          "retrieved_date": "2026-12-02",
+          "purpose": "exact-title recall API query returned an empty result on 2026-12-02; not a universal safety clearance"
         },
         {
           "url": "https://www.makitatools.com/service/service-centers",
           "title": "Makita USA factory and authorized service-center page",
           "source_type": "manufacturer",
           "retrieved_date": "2026-11-21",
-          "purpose": "Factory, authorized, and direct-repair service routes"
+          "purpose": "factory and authorized service-center route retained from the prior current support review"
         },
         {
           "url": "https://cdn.makitatools.com/apps/cms/doc/prod/XFD/2ff76fd6-57f3-49ab-b2a7-56d05d27421e_XFD15_PB_Breakdown_XFD15RB,ZB_06-21.pdf",
           "title": "Makita XFD15RB and XFD15ZB illustrated parts breakdown dated June 2021",
           "source_type": "manufacturer",
+          "retrieved_date": "2026-12-02",
+          "purpose": "illustrated XFD15RB and XFD15ZB component breakdown dated June 2021"
+        },
+        {
+          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/XFD/a66b334e-8d5f-41ad-a2a6-f19bbcb11ce7_XFD15_NTFE.pdf",
+          "title": "Makita XFD15 new-tool overview",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-02",
+          "purpose": "manufacturer new-tool overview distinguishing the XFD15RB kit from the XFD15ZB bare-tool package"
+        },
+        {
+          "url": "https://www.reddit.com/r/Makita/comments/1h4ud5v/advice_on_drill/",
+          "title": "Reddit Makita thread with bounded exact-model XFD15 owner comment",
+          "source_type": "owner-report",
           "retrieved_date": "2026-10-27",
-          "purpose": "Illustrated XFD15RB and XFD15ZB component breakdown dated June 2021"
-        },
-        {
-          "url": "https://www.makitatools.com/service/warranty",
-          "title": "Makita USA current warranty policy",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
-          "purpose": "Makita lithium-ion tool warranty term and exclusions"
-        },
-        {
-          "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
-          "title": "Makita USA parts pricing effective October 15 2026",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
-          "purpose": "October 2026 manufacturer price-list entries for model-labeled XFD15 components"
-        },
-        {
-          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/XFD/cac6dead-d147-406d-ba4b-19ef50ba65e4_XFD15_IM_885850-949.pdf",
-          "title": "Makita XFD15 cordless driver-drill instruction manual",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-10-27",
-          "purpose": "Operation, inspection, maintenance, and authorized-service boundaries"
+          "purpose": "previously retrieved bounded XFD15 tool-family positive owner comment without exact package, purchase date, ownership duration, workload, or repair history"
         }
       ],
       "fields": [
@@ -3232,9 +3253,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-27",
+          "verified_date": "2026-12-02",
           "reverify_days": 180,
-          "stale_after": "2027-04-25",
+          "stale_after": "2027-05-31",
           "is_stale": false
         },
         {
@@ -3243,53 +3264,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-27",
+          "verified_date": "2026-12-02",
           "reverify_days": 180,
-          "stale_after": "2027-04-25",
+          "stale_after": "2027-05-31",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "XFD15ZB 18V LXT Sub-Compact brushless cordless 1/2-inch driver-drill, tool only",
-          "display_value": "Exact U.S. Makita XFD15ZB 18V LXT Sub-Compact brushless 1/2-inch driver-drill, tool only. Makita documents a 5-7/8-inch length, 350 in.lbs. maximum torque, two-speed 0-500 and 0-1,700 RPM transmission, and dual L.E.D. work lights.",
+          "raw_value": "Makita identifies XFD15ZB as the U.S. 18V LXT Sub-Compact brushless cordless 1/2-inch driver-drill tool-only package. The current page and manual document a 5-7/8-inch overall length, 350 in.lbs. maximum torque, two-speed 0-500 and 0-1,700 RPM transmission, and dual L.E.D. work lights. The package is tool-only; battery and charger are not included.",
+          "display_value": "XFD15ZB 18V LXT Sub-Compact brushless 1/2-inch driver-drill, tool-only: 5-7/8-inch length, 350 in.lbs. maximum torque, 0-500/0-1,700 RPM, and dual L.E.D. work lights; battery and charger not included.",
           "evidence_tier": "T2",
           "source_url": "https://www.makitatools.com/products/details/XFD15ZB",
-          "verified_date": "2026-10-27",
+          "verified_date": "2026-12-02",
           "reverify_days": 180,
-          "stale_after": "2027-04-25",
+          "stale_after": "2027-05-31",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "partial",
-          "display_value": "Partial — the October 2026 Makita manufacturer price list contains 11 entries whose descriptions name XFD15, including the gear assembly, housing set, rotor, controller, stator, and terminal. The June 2021 breakdown documents additional component numbers. List presence does not confirm on-hand stock, successful checkout, revision compatibility, or future supply.",
+          "raw_value": "The Makita parts-price workbook effective October 15, 2026 contains 11 XFD15-labeled rows across 10 distinct descriptions. Two separate part numbers are listed for O-RING 16.5; the other rows name the gear assembly, change-lever assembly, housing set, speed-change lever, rear cover, rotor, controller, stator, and terminal. The June 2021 XFD15RB and XFD15ZB illustrated breakdown documents additional component numbers. Price-list presence does not prove live inventory, successful checkout, revision fit, or future supply.",
+          "display_value": "Partial: the October 2026 manufacturer price list contains 11 model-labeled rows across 10 distinct descriptions, including the gear assembly, housing set, rotor, controller, stator, and terminal; price-list presence does not prove live stock, revision fit, or future supply.",
           "evidence_tier": "T2",
           "source_url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
-          "verified_date": "2026-10-27",
+          "verified_date": "2026-12-02",
           "reverify_days": 90,
-          "stale_after": "2027-01-25",
+          "stale_after": "2027-03-02",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "false",
-          "display_value": "No comprehensive internal repair manual verified. The XFD15 instruction manual covers operation, inspection, maintenance, battery care, accessory setup, and basic troubleshooting, while the separate illustrated breakdown identifies components without providing diagnostic or internal repair procedures.",
+          "raw_value": "Makita publishes an XFD15 instruction manual covering operation, inspection, maintenance, battery care, accessory setup, and basic troubleshooting, plus a separate June 2021 illustrated XFD15RB and XFD15ZB component breakdown. Neither document provides comprehensive internal diagnostics or owner repair procedures, and the manual directs repairs, other maintenance, and adjustment to Makita authorized or factory service centers using Makita replacement parts.",
+          "display_value": "No comprehensive internal repair manual verified. The XFD15 instruction manual covers operation, inspection, maintenance, battery care, accessory setup, and basic troubleshooting; the illustrated breakdown identifies components without internal diagnostic or repair procedures.",
           "evidence_tier": "T2",
           "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/XFD/cac6dead-d147-406d-ba4b-19ef50ba65e4_XFD15_IM_885850-949.pdf",
-          "verified_date": "2026-10-27",
+          "verified_date": "2026-12-02",
           "reverify_days": 365,
-          "stale_after": "2027-10-27",
+          "stale_after": "2027-12-02",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "shop-serviceable",
-          "display_value": "Shop-serviceable through Makita authorized or factory service centers. Owner guidance includes using a dry cloth to clean the work-light lens and routine inspection, but repairs, other maintenance, and adjustment are directed to Makita service using Makita replacement parts.",
+          "raw_value": "The owner manual tells users to wipe dirt from the work-light lens with a dry cloth and directs repairs, other maintenance, and adjustment to Makita authorized or factory service centers. Makita Direct Repair currently provides free inbound FedEx shipping to a factory service center and no-cost covered warranty work; non-warranty customers may request an estimate, and the FAQ says Max Repair rates are available for most models without publishing an XFD15ZB-specific ceiling.",
+          "display_value": "Shop-serviceable through Makita authorized or factory service: owner care includes a dry cloth for the work-light lens; Direct Repair offers free inbound shipping, no-cost covered warranty work, and an estimate or Max Repair rate for most non-warranty models, but no XFD15ZB-specific repair ceiling was verified.",
           "evidence_tier": "T2",
-          "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/XFD/cac6dead-d147-406d-ba4b-19ef50ba65e4_XFD15_IM_885850-949.pdf",
-          "verified_date": "2026-10-27",
-          "reverify_days": 180,
-          "stale_after": "2027-04-25",
+          "source_url": "https://www.makitatools.com/service/directrepair",
+          "verified_date": "2026-12-02",
+          "reverify_days": 90,
+          "stale_after": "2027-03-02",
           "is_stale": false
         },
         {
@@ -3298,20 +3319,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-27",
+          "verified_date": "2026-12-02",
           "reverify_days": 30,
-          "stale_after": "2026-11-26",
-          "is_stale": true
+          "stale_after": "2027-01-01",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "3-year limited warranty for Makita lithium-ion tools",
-          "display_value": "Makita states a three-year limited warranty for lithium-ion tools against defects in workmanship and materials, subject to the published terms and exclusions for attempted third-party repairs, normal wear, abuse, misuse, improper maintenance or operation, non-genuine batteries, and alterations.",
+          "raw_value": "Makita currently warrants lithium-ion tools against defects in workmanship and materials for three years from original purchase and states that, after inspection, it will repair or replace covered products without charge. Published exclusions include attempted third-party repairs, normal wear, abuse, misuse, improper maintenance or operation, non-genuine batteries, and alterations.",
+          "display_value": "Three-year limited warranty for the Makita lithium-ion tool against defects in workmanship and materials, with repair or replacement after inspection; attempted third-party repairs, normal wear, abuse, misuse, improper maintenance or operation, non-genuine batteries, alterations, and current terms apply.",
           "evidence_tier": "T2",
           "source_url": "https://www.makitatools.com/service/warranty",
-          "verified_date": "2026-10-27",
-          "reverify_days": 180,
-          "stale_after": "2027-04-25",
+          "verified_date": "2026-12-02",
+          "reverify_days": 90,
+          "stale_after": "2027-03-02",
           "is_stale": false
         }
       ],
@@ -3320,7 +3341,7 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B09BXZTGR1?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-10-27"
+          "verified_date": "2026-12-02"
         }
       ],
       "repairability": {
@@ -3332,14 +3353,14 @@
         "serviceability": "shop-serviceable",
         "ifixit_score": null,
         "source_id": 394,
-        "verified_date": "2026-10-27"
+        "verified_date": "2026-12-02"
       },
       "warranty": {
         "warranty_length": "3-year limited warranty for Makita lithium-ion tools",
-        "warranty_coverage": "Makita states that covered lithium-ion tools are warranted against defects in workmanship and materials for three years from original purchase and may be repaired or replaced after inspection.",
-        "warranty_exclusions": "Published exclusions include attempted third-party repairs, normal wear, abuse, misuse, improper maintenance or operation, use of non-genuine batteries, and alterations.",
+        "warranty_coverage": "Makita states that covered lithium-ion tools are warranted against defects in workmanship and materials for three years from original purchase and may be repaired or replaced without charge after inspection.",
+        "warranty_exclusions": "Published exclusions include attempted third-party repairs, normal wear, abuse, misuse, improper maintenance or operation, use of non-genuine batteries, and alterations; current product, regional, and claim terms apply.",
         "source_url": "https://www.makitatools.com/service/warranty",
-        "verified_date": "2026-10-27"
+        "verified_date": "2026-12-02"
       },
       "cost_per_year": null
     },
@@ -5449,14 +5470,14 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current general-product one-year coverage, authorized-service path, and published limitations and exclusions"
         },
         {
           "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
           "title": "Makita USA parts pricing effective October 15 2026",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "dated U.S. component-listing snapshot for 38 exact VC4210 entries and their discontinued-marker status"
         },
         {
@@ -5628,7 +5649,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current lithium-ion tool warranty terms"
         },
         {
@@ -5814,7 +5835,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current lithium-ion tool, battery, and charger warranty terms"
         },
         {
@@ -6021,7 +6042,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current lithium-ion tool, battery, and charger warranty terms"
         },
         {
@@ -6463,7 +6484,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6503,9 +6524,9 @@
         },
         {
           "url": "https://www.makitatools.com/service/directrepair",
-          "title": "Makita USA Direct Repair service",
+          "title": "Makita Direct Repair service route",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-09",
+          "retrieved_date": "2026-12-02",
           "purpose": "general factory mail-in repair terms; exact-model eligibility was not independently confirmed"
         },
         {
@@ -6670,7 +6691,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6724,9 +6745,9 @@
         },
         {
           "url": "https://www.makitatools.com/service/directrepair",
-          "title": "Makita USA Direct Repair service",
+          "title": "Makita Direct Repair service route",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-09",
+          "retrieved_date": "2026-12-02",
           "purpose": "factory mail-in repair path and current terms"
         }
       ],
@@ -6905,7 +6926,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6952,9 +6973,9 @@
         },
         {
           "url": "https://www.makitatools.com/service/directrepairfaq",
-          "title": "Makita USA Direct Repair FAQ",
+          "title": "Makita Direct Repair FAQ and out-of-warranty estimate terms",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-08",
+          "retrieved_date": "2026-12-02",
           "purpose": "general factory mail-in repair terms; exact-model eligibility was not independently confirmed"
         }
       ],
@@ -8084,7 +8105,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current warranty terms"
         },
         {
@@ -8277,14 +8298,14 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current corded-tool warranty term and exclusions"
         },
         {
           "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
           "title": "Makita USA parts pricing effective October 15 2026",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-24",
+          "retrieved_date": "2026-12-02",
           "purpose": "current manufacturer parts-list status for structural, electrical, and wear components"
         },
         {
@@ -11594,14 +11615,6 @@
       "is_stale": true
     },
     {
-      "slug": "makita-xfd15zb",
-      "field_name": "street_price",
-      "verified_date": "2026-10-27",
-      "reverify_days": 30,
-      "stale_after": "2026-11-26",
-      "is_stale": true
-    },
-    {
       "slug": "estwing-b3-3lb",
       "field_name": "street_price",
       "verified_date": "2026-10-28",
@@ -11879,6 +11892,14 @@
       "verified_date": "2026-10-02",
       "reverify_days": 90,
       "stale_after": "2026-12-31",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xfd15zb",
+      "field_name": "street_price",
+      "verified_date": "2026-12-02",
+      "reverify_days": 30,
+      "stale_after": "2027-01-01",
       "is_stale": false
     },
     {
@@ -12218,14 +12239,6 @@
       "is_stale": false
     },
     {
-      "slug": "makita-xfd15zb",
-      "field_name": "parts_availability",
-      "verified_date": "2026-10-27",
-      "reverify_days": 90,
-      "stale_after": "2027-01-25",
-      "is_stale": false
-    },
-    {
       "slug": "dewalt-dcw600b",
       "field_name": "warranty",
       "verified_date": "2026-11-19",
@@ -12311,6 +12324,30 @@
       "verified_date": "2026-11-29",
       "reverify_days": 90,
       "stale_after": "2027-02-27",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xfd15zb",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-02",
+      "reverify_days": 90,
+      "stale_after": "2027-03-02",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xfd15zb",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-02",
+      "reverify_days": 90,
+      "stale_after": "2027-03-02",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xfd15zb",
+      "field_name": "warranty",
+      "verified_date": "2026-12-02",
+      "reverify_days": 90,
+      "stale_after": "2027-03-02",
       "is_stale": false
     },
     {
@@ -14082,46 +14119,6 @@
       "is_stale": false
     },
     {
-      "slug": "makita-xfd15zb",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-10-27",
-      "reverify_days": 180,
-      "stale_after": "2027-04-25",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xfd15zb",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-10-27",
-      "reverify_days": 180,
-      "stale_after": "2027-04-25",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xfd15zb",
-      "field_name": "identity",
-      "verified_date": "2026-10-27",
-      "reverify_days": 180,
-      "stale_after": "2027-04-25",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xfd15zb",
-      "field_name": "serviceability",
-      "verified_date": "2026-10-27",
-      "reverify_days": 180,
-      "stale_after": "2027-04-25",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xfd15zb",
-      "field_name": "warranty",
-      "verified_date": "2026-10-27",
-      "reverify_days": 180,
-      "stale_after": "2027-04-25",
-      "is_stale": false
-    },
-    {
       "slug": "estwing-b3-3lb",
       "field_name": "annual_maintenance_cost",
       "verified_date": "2026-10-28",
@@ -14538,19 +14535,35 @@
       "is_stale": false
     },
     {
+      "slug": "makita-xfd15zb",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-02",
+      "reverify_days": 180,
+      "stale_after": "2027-05-31",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xfd15zb",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-02",
+      "reverify_days": 180,
+      "stale_after": "2027-05-31",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xfd15zb",
+      "field_name": "identity",
+      "verified_date": "2026-12-02",
+      "reverify_days": 180,
+      "stale_after": "2027-05-31",
+      "is_stale": false
+    },
+    {
       "slug": "milwaukee-3601-20",
       "field_name": "repair_manual",
       "verified_date": "2026-10-26",
       "reverify_days": 365,
       "stale_after": "2027-10-26",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xfd15zb",
-      "field_name": "repair_manual",
-      "verified_date": "2026-10-27",
-      "reverify_days": 365,
-      "stale_after": "2027-10-27",
       "is_stale": false
     },
     {
@@ -14623,6 +14636,14 @@
       "verified_date": "2026-11-29",
       "reverify_days": 365,
       "stale_after": "2027-11-29",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xfd15zb",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-02",
+      "reverify_days": 365,
+      "stale_after": "2027-12-02",
       "is_stale": false
     }
   ]
