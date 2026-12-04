@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "3a72ecc4ecb91161305487fcda5c028bbf13d59c3f098df108e90a6f52a4cc12",
-  "generated_at": "2026-12-03T00:00:00.000Z",
+  "database_sha256": "440a6634950bc2673ad6ff87ab56db478fdb9edfe3e9d027276955b1a9951c4f",
+  "generated_at": "2026-12-04T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -700,9 +700,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
-          "title": "Grizzly current factory-repair policy",
+          "title": "Grizzly current repair service policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer depot repair route and required serial and manufacture-date information"
         },
         {
@@ -714,16 +714,16 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4405505042839-How-can-I-purchase-parts",
-          "title": "Grizzly current parts-purchasing and revision policy",
+          "title": "Grizzly current parts purchasing and revision-matching guidance",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer parts-purchasing route, current and legacy listings, substitutions, and availability limits"
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "title": "Grizzly current limited-warranty policy",
+          "title": "Grizzly current house-brand limited warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "one-year house-brand limited warranty terms and exclusions"
         },
         {
@@ -1002,9 +1002,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4405505042839-How-can-I-purchase-parts",
-          "title": "Grizzly current parts-purchasing and revision policy",
+          "title": "Grizzly current parts purchasing and revision-matching guidance",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer parts-ordering, supersession, and availability boundaries"
         },
         {
@@ -1016,9 +1016,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
-          "title": "Grizzly current factory-repair policy",
+          "title": "Grizzly current repair service policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer repair intake, technical support, paid repair route, and post-discontinuation parts policy"
         },
         {
@@ -1072,9 +1072,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "title": "Grizzly current limited-warranty policy",
+          "title": "Grizzly current house-brand limited warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "warranty duration, original-purchaser boundary, proof-of-purchase requirement, and exclusions"
         }
       ],
@@ -3861,9 +3861,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
-          "title": "Grizzly current factory-repair policy",
+          "title": "Grizzly current repair service policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer depot repair route and required serial and manufacture-date information"
         },
         {
@@ -3875,16 +3875,16 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4405505042839-How-can-I-purchase-parts",
-          "title": "Grizzly current parts-purchasing and revision policy",
+          "title": "Grizzly current parts purchasing and revision-matching guidance",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer parts-purchasing route, current and legacy listings, substitutions, and availability limits"
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "title": "Grizzly current limited-warranty policy",
+          "title": "Grizzly current house-brand limited warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "one-year house-brand limited warranty terms and exclusions"
         },
         {
@@ -4384,9 +4384,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
-          "title": "Grizzly current factory-repair policy",
+          "title": "Grizzly current repair service policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer repair intake, technical support, paid repair route, and post-discontinuation parts policy"
         },
         {
@@ -4433,9 +4433,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "title": "Grizzly current limited-warranty policy",
+          "title": "Grizzly current house-brand limited warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "warranty duration, original-purchaser boundary, proof-of-purchase requirement, and exclusions"
         }
       ],
@@ -4675,9 +4675,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
-          "title": "Grizzly current factory-repair policy",
+          "title": "Grizzly current repair service policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer repair intake, technical support, paid repair route, and post-discontinuation parts policy"
         },
         {
@@ -4689,9 +4689,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "title": "Grizzly current limited-warranty policy",
+          "title": "Grizzly current house-brand limited warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "warranty duration, original-purchaser boundary, proof-of-purchase requirement, and exclusions"
         }
       ],
@@ -4910,9 +4910,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
-          "title": "Grizzly current factory-repair policy",
+          "title": "Grizzly current repair service policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer repair intake and paid-service route"
         },
         {
@@ -4924,9 +4924,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "title": "Grizzly current limited-warranty policy",
+          "title": "Grizzly current house-brand limited warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "warranty duration, coverage, purchaser boundary, and exclusions"
         }
       ],
@@ -9057,16 +9057,16 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
-          "title": "Grizzly current factory-repair policy",
+          "title": "Grizzly current repair service policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer depot repair route, freight burden, and prior-authorization requirements"
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4405505042839-How-can-I-purchase-parts",
-          "title": "Grizzly current parts-purchasing and revision policy",
+          "title": "Grizzly current parts purchasing and revision-matching guidance",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer parts-availability policy, version handling, and availability limits"
         },
         {
@@ -9078,9 +9078,9 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "title": "Grizzly current limited-warranty policy",
+          "title": "Grizzly current house-brand limited warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "one-year limited warranty terms and exclusions"
         },
         {
@@ -9334,23 +9334,23 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
-          "title": "Grizzly current factory-repair policy",
+          "title": "Grizzly current repair service policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer depot repair route, freight burden, and prior-authorization requirements"
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4405505042839-How-can-I-purchase-parts",
-          "title": "Grizzly current parts-purchasing and revision policy",
+          "title": "Grizzly current parts purchasing and revision-matching guidance",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "manufacturer parts-availability policy, version handling, substitutions, and availability limits"
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "title": "Grizzly current limited-warranty policy",
+          "title": "Grizzly current house-brand limited warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "one-year limited warranty terms and exclusions"
         },
         {
@@ -10108,64 +10108,120 @@
       "sku": "G0771Z",
       "category": "table-saws",
       "category_group": "tools-shop",
-      "variant_notes": "Current 10-inch 2 HP hybrid table-saw configuration; match the machine manufacture date to the applicable manual and part revision before ordering service parts.",
+      "variant_notes": "Exact current Grizzly G0771Z 10-inch 2 HP hybrid table saw. The current specification sheet is accurate as of December 2, 2026. The base owner manual is revised July 2024 for machines manufactured since 07/24, and its latest included update applies to machines manufactured since 12/25; match the machine ID-label manufacture date to the applicable manual, wiring, insert, switch, motor, and part revision before service. The 2015 CPSC recall cited in this record covers the separate G0771 and specified serial numbers, not the G0771Z; do not transfer that recall or findings from other Grizzly table-saw models to this package.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Manufacturer documentation verifies cast-iron tables and trunnions, a model-specific manual/update, revision-specific parts documentation, an exact-model parts catalog, and a one-year limited warranty. One exact-model repair report provides limited owner context but does not establish expected service life, recurring failure rates, or a recommendation.",
+      "recommendation_reasoning": "Grizzly currently publishes a G0771Z specification sheet dated December 2, 2026, a July 2024 owner manual, a December 2025 update for machines manufactured since 12/25, and an exact revision-aware parts list. The documentation identifies the motor, capacitors, bearings, arbor, belt, trunnions, fence, switch, blade guard, and other service components and provides maintenance, troubleshooting, calibration, alignment, and belt-replacement procedures. Grizzly states that replacement parts are kept during production and for up to five years after discontinuation, but the exact parts documents do not guarantee every shown component is orderable and current individual stock or checkout was not independently verified. The current repair policy offers phone or email help and authorized factory repair without onsite service; this 286-pound machine must be crated and shipped by LTL at the owner's expense for non-warranty factory work. The retained 2023 owner report describes a blade-lift failure and delayed replacement part without purchase date, ownership duration, workload, revision identity, or completed outcome. A separate 2018 thread contains mixed early-use setup and alignment reports from a pre-07/24 revision, not representative long-duration evidence for the current machine. A bounded current search produced no retrievable qualifying long-duration exact-model history, so expected service life, representative failure rate, annual maintenance cost, repair economics, street price, and a Buy-It-for-Life recommendation remain not yet verified. The CPSC's 2015 recall names model G0771 and specified serial numbers, not G0771Z. The exact-title G0771Z SaferProducts query returned an empty result on December 4, 2026; that narrow query is not safety clearance.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": null,
+      "expected_service_life_basis": "Not yet verified. The accepted exact-model evidence consists of one repair report without purchase date or ownership duration and mixed 2018 early-use reports for a pre-07/24 revision; the bounded current search produced no retrievable qualifying long-duration history for the current G0771Z revision.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-09-12",
+      "last_reviewed_date": "2026-12-04",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
-          "url": "https://www.grizzly.com/products/grizzly-10-2-hp-120v-hybrid-table-saw-w-t-shaped-fence/g0771z",
-          "title": "Grizzly G0771Z official product page",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-12",
-          "purpose": "identity and construction"
+          "url": "https://www.cpsc.gov/Recalls/2015/Grizzly-Recalls-Table-Saws",
+          "title": "CPSC 2015 recall for separate Grizzly G0771 table saw",
+          "source_type": "other",
+          "retrieved_date": "2026-12-04",
+          "purpose": "CPSC recall boundary for the separate G0771 model and specified serial range, not the G0771Z in this record"
         },
         {
-          "url": "https://cdn0.grizzly.com/manuals/g0771z_m.pdf",
-          "title": "Grizzly G0771Z current owner-manual update",
+          "url": "https://cdn1.grizzly.com/manuals/g0771z_m.pdf",
+          "title": "Grizzly G0771Z owner manual revised July 2024 with December 2025 update",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-12",
-          "purpose": "model-specific adjustment documentation"
+          "retrieved_date": "2026-12-04",
+          "purpose": "July 2024 base owner manual plus December 2025 update for machines manufactured since December 2025, including maintenance, troubleshooting, adjustments, service procedures, parts, wiring, and revision boundaries"
+        },
+        {
+          "url": "https://www.sawmillcreek.org/threads/grizzly-g0771z-user-opinions-thoughts.261090/",
+          "title": "Sawmill Creek G0771Z early-owner setup and alignment reports",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-04",
+          "purpose": "bounded 2018 exact-model early-use reports covering setup, cast-iron wing fit, alignment, fence adjustment, replacement-part delay, and differing same-batch experiences; these predate the current July 2024 revision"
         },
         {
           "url": "https://www.reddit.com/r/woodworking/comments/16qco9f/table_saw_lifting_mechanism_problems/",
-          "title": "Reddit: G0771Z blade-lift owner repair report",
+          "title": "G0771Z owner report about a blade-lift failure and replacement-part delay",
           "source_type": "owner-report",
-          "retrieved_date": "2026-09-12",
-          "purpose": "owner-reported repair and parts-delay context"
+          "retrieved_date": "2026-12-04",
+          "purpose": "bounded exact-model owner-reported blade-lift failure and replacement-part delay without purchase date, ownership duration, workload, revision identity, or completed repair outcome"
+        },
+        {
+          "url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
+          "title": "Grizzly current repair service policy",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-04",
+          "purpose": "current Grizzly technical-support and factory-repair route, authorization requirement, no-onsite boundary, freight responsibility, and general non-warranty fee schedule"
+        },
+        {
+          "url": "https://www.grizzly.com/products/grizzly-10-2-hp-120v-hybrid-table-saw-w-t-shaped-fence/g0771z",
+          "title": "Grizzly G0771Z official product page",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-04",
+          "purpose": "current exact-model product identity and official document route"
+        },
+        {
+          "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
+          "title": "Grizzly current house-brand limited warranty policy",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-04",
+          "purpose": "current one-year Grizzly house-brand warranty, original-purchaser requirement, proof-of-purchase requirement, and exclusions"
+        },
+        {
+          "url": "https://support.grizzly.com/hc/en-us/articles/4405505042839-How-can-I-purchase-parts",
+          "title": "Grizzly current parts purchasing and revision-matching guidance",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-04",
+          "purpose": "current parts-search, revision matching, substitution, limited-availability, out-of-stock, and discontinued-part guidance"
+        },
+        {
+          "url": "https://support.grizzly.com/hc/en-us/articles/4404724076951-Do-you-discontinue-parts",
+          "title": "Grizzly current replacement-parts retention policy",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-04",
+          "purpose": "current policy to retain replacement parts during production and for up to five years after discontinuation, subject to remaining stock and substitutes"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B07K7SZPBR",
+          "title": "Amazon exact Grizzly G0771Z destination",
+          "source_type": "other",
+          "retrieved_date": "2026-12-04",
+          "purpose": "exact commercial destination whose indexed product identity matches Grizzly G0771Z; no price, rating, or availability claim"
         },
         {
           "url": "https://www.grizzly.com/products/g0771z/parts",
           "title": "Grizzly G0771Z exact-model parts catalog",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-12",
-          "purpose": "parts availability"
+          "retrieved_date": "2026-12-04",
+          "purpose": "exact-model online parts catalog; current individual stock and successful checkout were not independently verified"
+        },
+        {
+          "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=G0771Z",
+          "title": "SaferProducts exact-title G0771Z recall API query",
+          "source_type": "other",
+          "retrieved_date": "2026-12-04",
+          "purpose": "exact-title recall API query returned an empty result on December 4 2026; not a universal safety clearance"
+        },
+        {
+          "url": "https://cdn2.grizzly.com/specsheets/g0771z_ds.pdf",
+          "title": "Grizzly G0771Z machine data sheet current December 2 2026",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-04",
+          "purpose": "manufacturer specification sheet accurate as of December 2 2026 for current G0771Z dimensions, weight, electrical configuration, capacity, construction, and one-year warranty listing"
         },
         {
           "url": "https://cdn0.grizzly.com/partslists/g0771z_pl.pdf",
-          "title": "Grizzly G0771Z current parts-list update",
+          "title": "Grizzly G0771Z parts list for machines manufactured since July 2024",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-12",
-          "purpose": "revision-specific parts documentation"
-        },
-        {
-          "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "title": "Grizzly current limited-warranty policy",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
-          "purpose": "warranty terms"
+          "retrieved_date": "2026-12-04",
+          "purpose": "revision-specific exact-model component identifiers for machines manufactured since July 2024 plus explicit availability limitation"
         }
       ],
       "fields": [
@@ -10175,9 +10231,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-12",
+          "verified_date": "2026-12-04",
           "reverify_days": 180,
-          "stale_after": "2027-03-11",
+          "stale_after": "2027-06-02",
           "is_stale": false
         },
         {
@@ -10186,53 +10242,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-12",
+          "verified_date": "2026-12-04",
           "reverify_days": 180,
-          "stale_after": "2027-03-11",
+          "stale_after": "2027-06-02",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "G0771Z 10-inch 2 HP hybrid table saw; 120V/240V, prewired for 120V; precision-ground cast-iron table and cabinet-mounted cast-iron trunnions.",
-          "display_value": "G0771Z 10-inch 2 HP 120V/240V hybrid table saw with a precision-ground cast-iron table and cabinet-mounted cast-iron trunnions.",
+          "raw_value": "Grizzly identifies the exact current G0771Z as a 10-inch 2 HP hybrid table saw that can operate on 120V or 240V and is prewired for 120V. The December 2, 2026 specification sheet lists a 286-pound machine, 64 x 40-1/4 x 36-inch overall dimensions, 30-inch right rip capacity, 3-1/4-inch maximum 90-degree cut, a precision-ground cast-iron table and wings, cast-iron trunnions, and a belt-drive TEFC capacitor-start induction motor.",
+          "display_value": "Exact current Grizzly G0771Z 10-inch 2 HP 120V/240V hybrid table saw, prewired for 120V: 286 pounds, 30-inch right rip capacity, precision-ground cast-iron table and wings, cast-iron trunnions, and belt-drive induction motor.",
           "evidence_tier": "T2",
-          "source_url": "https://www.grizzly.com/products/grizzly-10-2-hp-120v-hybrid-table-saw-w-t-shaped-fence/g0771z",
-          "verified_date": "2026-09-12",
-          "reverify_days": 180,
-          "stale_after": "2027-03-11",
+          "source_url": "https://cdn2.grizzly.com/specsheets/g0771z_ds.pdf",
+          "verified_date": "2026-12-04",
+          "reverify_days": 90,
+          "stale_after": "2027-03-04",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "Exact-model catalog and parts-list update provide revision-specific part numbers, replacements, and availability states; Grizzly does not guarantee every shown part remains available.",
-          "display_value": "Partial: exact-model catalog provides revision-specific parts and replacement links, but Grizzly states that every listed part is not guaranteed to remain available.",
+          "raw_value": "The current exact-model manual and parts list identify a revision-specific 2 HP motor, motor fan and cover, run and start capacitors, centrifugal switch and contacts, motor and arbor bearings, arbor, pulleys, poly-V belt, main trunnions, elevation and tilt components, switch assemblies, fence parts, riving knife, blade guard, cabinet, and hardware. The December 2025 update adds revised table and insert parts for machines manufactured since 12/25. Grizzly says its online parts store shows current and legacy parts, substitutes, low supply, out-of-stock status, and revision identifiers, and states that replacement parts are retained during production and for up to five years after discontinuation. The manuals explicitly do not guarantee every shown part is available; current individual stock, successful checkout, compatibility with every production revision, and future supply were not independently verified.",
+          "display_value": "Partial: exact-model revision-aware documentation identifies the motor, capacitors, bearings, arbor, belt, trunnions, switch, fence, and blade-guard components, but the list is not live stock proof and not every shown part is guaranteed available; match the manufacture date before ordering.",
           "evidence_tier": "T2",
-          "source_url": "https://www.grizzly.com/products/g0771z/parts",
-          "verified_date": "2026-09-12",
-          "reverify_days": 180,
-          "stale_after": "2027-03-11",
+          "source_url": "https://cdn0.grizzly.com/partslists/g0771z_pl.pdf",
+          "verified_date": "2026-12-04",
+          "reverify_days": 90,
+          "stale_after": "2027-03-04",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "The official model-specific manual/update documents table-insert adjustment and current revised parts and states that the rest of the owner manual remains applicable.",
-          "display_value": "Official model-specific manual/update documents table-insert adjustment, current parts revisions, and continued applicability of the owner manual.",
+          "raw_value": "The July 2024 exact-model owner manual and December 2025 update provide a maintenance schedule, cast-iron protection, trunnion and leadscrew lubrication, motor and electrical troubleshooting, blade and fence calibration, miter-slot and riving-knife alignment, table-insert adjustment, belt tensioning and replacement, 120V and 240V wiring diagrams, and a revision-specific parts catalog. The 240V conversion and electrical installation are assigned to an electrician or qualified service personnel. The manual is a substantial owner maintenance and service guide, but it is not a complete rebuild manual for every component or production revision.",
+          "display_value": "Substantial exact-model owner's manual: maintenance and service procedures include troubleshooting, lubrication, insert adjustment, belt replacement, alignment, and calibration; qualified personnel are required for voltage conversion and electrical work.",
           "evidence_tier": "T2",
-          "source_url": "https://cdn0.grizzly.com/manuals/g0771z_m.pdf",
-          "verified_date": "2026-09-12",
-          "reverify_days": 180,
-          "stale_after": "2027-03-11",
+          "source_url": "https://cdn1.grizzly.com/manuals/g0771z_m.pdf",
+          "verified_date": "2026-12-04",
+          "reverify_days": 365,
+          "stale_after": "2027-12-04",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "Official documentation provides a user table-insert adjustment procedure and exact-model replacement parts; broader work must follow the manufacture-date manual revision.",
-          "display_value": "User-serviceable for the documented table-insert adjustment and published replacement parts; use the manual revision matching the machine manufacture date.",
+          "raw_value": "Owner-serviceable work includes the documented weekly and monthly cleaning, six-to-twelve-month lubrication, inspection, alignment and calibration procedures, insert adjustment, belt tensioning and replacement, and revision-matched component replacement within the owner's skill level. Grizzly says product specialists can guide minor repairs by phone or email and offers authorized factory repair at its facilities, but no onsite repair. Factory work requires prior authorization. For non-warranty repairs, machines over 70 pounds must be crated and shipped by LTL freight at the owner's expense both ways; the current general policy lists a diagnostic fee and hourly labor plus parts, with an estimate after inspection rather than a G0771Z-specific repair ceiling.",
+          "display_value": "Owner-serviceable for documented maintenance, adjustment, calibration, and belt replacement; Grizzly factory repair has no onsite service, requires prior authorization, and requires owner-arranged LTL freight for this 286-pound machine during non-warranty work.",
           "evidence_tier": "T2",
-          "source_url": "https://cdn0.grizzly.com/manuals/g0771z_m.pdf",
-          "verified_date": "2026-09-12",
-          "reverify_days": 180,
-          "stale_after": "2027-03-11",
+          "source_url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
+          "verified_date": "2026-12-04",
+          "reverify_days": 90,
+          "stale_after": "2027-03-04",
           "is_stale": false
         },
         {
@@ -10241,20 +10297,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-12",
+          "verified_date": "2026-12-04",
           "reverify_days": 30,
-          "stale_after": "2026-10-12",
-          "is_stale": true
+          "stale_after": "2027-01-03",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "Grizzly products carry one-year coverage for the original purchaser from purchase or shipment; proof of purchase is required and published exclusions apply.",
-          "display_value": "1-year limited warranty for the original purchaser, subject to Grizzly's published exclusions and proof-of-purchase requirements.",
+          "raw_value": "Grizzly currently warrants its house-brand products to the original purchaser for one year from purchase. Proof of purchase is required. Current exclusions include misuse, abuse, negligence, accidents, repairs, improper wiring, alterations, lack of maintenance, and consumable parts; third-party repairs, services, and machinery transport expenses are not reimbursed, and liability is limited to the purchase price.",
+          "display_value": "1-year limited warranty for the original purchaser from purchase, with proof of purchase required; misuse, repairs, improper wiring, alterations, lack of maintenance, consumables, third-party repair costs, and transport expenses are excluded or not reimbursed.",
           "evidence_tier": "T2",
           "source_url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "verified_date": "2026-09-12",
-          "reverify_days": 180,
-          "stale_after": "2027-03-11",
+          "verified_date": "2026-12-04",
+          "reverify_days": 90,
+          "stale_after": "2027-03-04",
           "is_stale": false
         }
       ],
@@ -10263,7 +10319,7 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B07K7SZPBR?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-09-12"
+          "verified_date": "2026-12-04"
         }
       ],
       "repairability": {
@@ -10271,18 +10327,18 @@
         "parts_availability": "partial",
         "parts_url": "https://www.grizzly.com/products/g0771z/parts",
         "repair_manual_available": 1,
-        "repair_manual_url": "https://cdn0.grizzly.com/manuals/g0771z_m.pdf",
+        "repair_manual_url": "https://cdn1.grizzly.com/manuals/g0771z_m.pdf",
         "serviceability": "user-serviceable",
         "ifixit_score": null,
-        "source_id": 71,
-        "verified_date": "2026-09-12"
+        "source_id": 251,
+        "verified_date": "2026-12-04"
       },
       "warranty": {
-        "warranty_length": "1 year to the original purchaser from the date of purchase or shipment.",
-        "warranty_coverage": "Defects covered under Grizzly's house-brand limited warranty; proof of purchase is required.",
-        "warranty_exclusions": "Misuse, abuse, negligence, accidents, repairs, improper wiring, alterations, lack of maintenance, consumable parts, third-party repair costs, and transport expenses are excluded or not reimbursed.",
+        "warranty_length": "1-year limited warranty",
+        "warranty_coverage": "Grizzly warrants the house-brand product to the original purchaser for one year from purchase, subject to proof of purchase and the current written terms.",
+        "warranty_exclusions": "Misuse, abuse, negligence, accidents, repairs, improper wiring, alterations, lack of maintenance, consumable parts, third-party repairs or services, and machinery transport expenses are excluded or not reimbursed; liability is limited to the purchase price.",
         "source_url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-        "verified_date": "2026-09-12"
+        "verified_date": "2026-12-04"
       },
       "cost_per_year": null
     },
@@ -10341,23 +10397,23 @@
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4405505042839-How-can-I-purchase-parts",
-          "title": "Grizzly current parts-purchasing and revision policy",
+          "title": "Grizzly current parts purchasing and revision-matching guidance",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "current manufacturer explanation of online diagrams, legacy parts, substitutes, availability labels, and manufacture-date revision matching"
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/4407181257751-Do-your-items-carry-a-warranty",
-          "title": "Grizzly current limited-warranty policy",
+          "title": "Grizzly current house-brand limited warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "current one-year house-brand warranty, proof requirement, liability boundary, and exclusions"
         },
         {
           "url": "https://support.grizzly.com/hc/en-us/articles/23294713462167-Can-you-repair-my-item",
-          "title": "Grizzly current factory-repair policy",
+          "title": "Grizzly current repair service policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-26",
+          "retrieved_date": "2026-12-04",
           "purpose": "current technical-support and factory-repair path, authorization, shipping, diagnostic, labor, and parts-availability boundaries"
         },
         {
@@ -11310,14 +11366,6 @@
   ],
   "freshness_queue": [
     {
-      "slug": "grizzly-g0771z",
-      "field_name": "street_price",
-      "verified_date": "2026-09-12",
-      "reverify_days": 30,
-      "stale_after": "2026-10-12",
-      "is_stale": true
-    },
-    {
       "slug": "bosch-gsr18v-800cn",
       "field_name": "street_price",
       "verified_date": "2026-09-14",
@@ -11926,6 +11974,14 @@
       "is_stale": false
     },
     {
+      "slug": "grizzly-g0771z",
+      "field_name": "street_price",
+      "verified_date": "2026-12-04",
+      "reverify_days": 30,
+      "stale_after": "2027-01-03",
+      "is_stale": false
+    },
+    {
       "slug": "makita-mac5200",
       "field_name": "parts_availability",
       "verified_date": "2026-10-05",
@@ -12375,58 +12431,34 @@
     },
     {
       "slug": "grizzly-g0771z",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-09-12",
-      "reverify_days": 180,
-      "stale_after": "2027-03-11",
-      "is_stale": false
-    },
-    {
-      "slug": "grizzly-g0771z",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-09-12",
-      "reverify_days": 180,
-      "stale_after": "2027-03-11",
-      "is_stale": false
-    },
-    {
-      "slug": "grizzly-g0771z",
       "field_name": "identity",
-      "verified_date": "2026-09-12",
-      "reverify_days": 180,
-      "stale_after": "2027-03-11",
+      "verified_date": "2026-12-04",
+      "reverify_days": 90,
+      "stale_after": "2027-03-04",
       "is_stale": false
     },
     {
       "slug": "grizzly-g0771z",
       "field_name": "parts_availability",
-      "verified_date": "2026-09-12",
-      "reverify_days": 180,
-      "stale_after": "2027-03-11",
-      "is_stale": false
-    },
-    {
-      "slug": "grizzly-g0771z",
-      "field_name": "repair_manual",
-      "verified_date": "2026-09-12",
-      "reverify_days": 180,
-      "stale_after": "2027-03-11",
+      "verified_date": "2026-12-04",
+      "reverify_days": 90,
+      "stale_after": "2027-03-04",
       "is_stale": false
     },
     {
       "slug": "grizzly-g0771z",
       "field_name": "serviceability",
-      "verified_date": "2026-09-12",
-      "reverify_days": 180,
-      "stale_after": "2027-03-11",
+      "verified_date": "2026-12-04",
+      "reverify_days": 90,
+      "stale_after": "2027-03-04",
       "is_stale": false
     },
     {
       "slug": "grizzly-g0771z",
       "field_name": "warranty",
-      "verified_date": "2026-09-12",
-      "reverify_days": 180,
-      "stale_after": "2027-03-11",
+      "verified_date": "2026-12-04",
+      "reverify_days": 90,
+      "stale_after": "2027-03-04",
       "is_stale": false
     },
     {
@@ -14566,6 +14598,22 @@
       "is_stale": false
     },
     {
+      "slug": "grizzly-g0771z",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-04",
+      "reverify_days": 180,
+      "stale_after": "2027-06-02",
+      "is_stale": false
+    },
+    {
+      "slug": "grizzly-g0771z",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-04",
+      "reverify_days": 180,
+      "stale_after": "2027-06-02",
+      "is_stale": false
+    },
+    {
       "slug": "makita-xfd14z",
       "field_name": "repair_manual",
       "verified_date": "2026-11-21",
@@ -14651,6 +14699,14 @@
       "verified_date": "2026-12-03",
       "reverify_days": 365,
       "stale_after": "2027-12-03",
+      "is_stale": false
+    },
+    {
+      "slug": "grizzly-g0771z",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-04",
+      "reverify_days": 365,
+      "stale_after": "2027-12-04",
       "is_stale": false
     }
   ]
