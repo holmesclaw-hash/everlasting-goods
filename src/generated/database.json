@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "8efc66cecb300c7e3addfec307ba2adb39004fb3621df27fdd050465e537f842",
-  "generated_at": "2026-12-05T00:00:00.000Z",
+  "database_sha256": "e3e33e96b14564918a93bfec4093c1bbb61efdf3fe86abf384441f318ed6bd56",
+  "generated_at": "2026-12-06T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -1409,9 +1409,9 @@
       "sources": [
         {
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
-          "title": "Bosch current 18V product warranty",
+          "title": "Bosch current portable and benchtop power-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-05",
+          "retrieved_date": "2026-12-06",
           "purpose": "current 18V tool and battery warranty terms, exclusions, and service route"
         },
         {
@@ -1623,9 +1623,9 @@
         },
         {
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
-          "title": "Bosch current 18V product warranty",
+          "title": "Bosch current portable and benchtop power-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-05",
+          "retrieved_date": "2026-12-06",
           "purpose": "current five-year 18V tool warranty, original-end-user requirement, normal-wear boundary, claim process, and repair exclusions"
         },
         {
@@ -7373,9 +7373,9 @@
         },
         {
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
-          "title": "Bosch current 18V product warranty",
+          "title": "Bosch current portable and benchtop power-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-05",
+          "retrieved_date": "2026-12-06",
           "purpose": "current corded portable power-tool warranty terms"
         },
         {
@@ -7566,9 +7566,9 @@
         },
         {
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
-          "title": "Bosch current 18V product warranty",
+          "title": "Bosch current portable and benchtop power-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-05",
+          "retrieved_date": "2026-12-06",
           "purpose": "current corded portable power-tool warranty terms"
         },
         {
@@ -9533,60 +9533,74 @@
       "slug": "bosch-4100xc-10",
       "brand": "Bosch",
       "model": "4100XC-10",
-      "sku": "4100XC-10",
+      "sku": "0601B13016",
       "category": "table-saws",
       "category_group": "tools-shop",
-      "variant_notes": "The 4100XC-10 package uses saw part number 3601L13015 and includes the GTA47W Gravity-Rise wheeled stand. Parts and service evidence must match the ten-digit part number on the tool.",
+      "variant_notes": "Exact current US 4100XC-10 package, Bosch order number 0601B13016, containing the 4100XC saw with tool number 3601L13015 and the GTA47W Gravity-Rise wheeled stand. Keep this package separate from older Bosch 4100-family saws and stand revisions that appear in the shared manufacturer-hosted review feed.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Manufacturer documentation supports exact-model parts lookup, routine owner maintenance, and authorized repair. One manufacturer-hosted exact-model owner reports that after 2 to 3 years the saw still runs and cuts, but the stand collapsed after five or six uses; Bosch replied that it changed the tubing and offered a replacement part. A single owner report is not representative durability evidence, so expected service life and a buy or repair recommendation remain unverified.",
+      "recommendation_reasoning": "Bosch currently identifies the exact 4100XC-10 package as order number 0601B13016: a 15-amp, 3,650-rpm, 10-inch worksite table saw with 30-inch right rip capacity, 94-pound saw-and-stand weight, soft start, Constant Response circuitry, restart protection, SquareLock fence, Smart Guard system, and the GTA47W Gravity-Rise wheeled stand. The exact tool-number 3601L13015 catalog exposed 219 unique spare-part numbers on December 6, 2026. It explicitly labeled 190 in stock, one nameplate out of stock, and 28 without an in-stock label; listed service parts included the motor, armature, carbon brushes, bearings, gear housing, toothed gears, switch, housings, rails, and hardware. This is a dated catalog-status snapshot, not proof of successful checkout, compatibility with a different production code, or future supply. The exact-model manual supports blade replacement, blade and fence alignment, dust removal, guard maintenance, table waxing, and occasional oiling of the sliding rails and table locking cams. It recommends factory or authorized service after six months to one year depending on use for brushes, cleaning, inspection, relubrication, electrical testing, and repairs, and routes all electrical and mechanical repairs to trained repair personnel. Current exact-model-labeled owner evidence is mixed: one October 2026 report says the saw had worked well for several years but criticizes weak wheel-lift tubing, and a separate two-to-three-year report says the saw still ran and cut while the stand collapsed after five or six uses. Another report explicitly identifies a new 4100XC stand collapse after two weeks. The same hosted feed also contains reports that explicitly describe older 4100-family machines purchased in 2010 or 2011 and an eighteen-year-old saw, so those cannot establish exact 4100XC-10 longevity. The current one-year warranty applies to the original purchaser of Bosch portable and benchtop tools, excludes misuse, careless handling, unauthorized repair, and accessory items such as saw blades, and requires prepaid return of the complete tool for a claim. The exact-title recall query returned an empty result on December 6, 2026, which is not safety clearance. Representative failure rate, expected service life, annual maintenance cost, repair economics, street price, and a Buy-It-for-Life recommendation remain not yet verified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": null,
+      "expected_service_life_basis": "Not yet verified. Current exact-model-labeled owner reports include several years of satisfactory saw operation alongside stand-tubing failures, but the manufacturer-hosted feed commingles older 4100-family machines and the bounded evidence is not representative lifespan data for order number 0601B13016.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-09-19",
+      "last_reviewed_date": "2026-12-06",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
-          "url": "https://www.boschtools.com/ca/en/products/4100xc-10-0601B13016",
-          "title": "Bosch 4100XC-10 parts lookup and manufacturer-hosted owner reviews",
-          "source_type": "other",
-          "retrieved_date": "2026-09-19",
-          "purpose": "exact-model parts lookup, part-number match, and manufacturer-hosted owner evidence"
-        },
-        {
           "url": "https://www.boschtools.com/us/en/products/4100xc-10-0601B13016",
           "title": "Bosch 4100XC-10 official product page",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-19",
-          "purpose": "identity"
-        },
-        {
-          "url": "https://ocsmedia.boschtools.com/binary/manualsmedia/o206944v2_1600A01Z1U_1019_4100XC.pdf",
-          "title": "Bosch 4100XC instruction manual",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-19",
-          "purpose": "manual"
+          "retrieved_date": "2026-12-06",
+          "purpose": "current exact-package identity, order number, specifications, included GTA47W stand, controls, guarding, dimensions, and weight"
         },
         {
           "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/4100xc-10-3601L13015",
-          "title": "Bosch 4100XC-10 spare-parts catalog",
+          "title": "Bosch 4100XC exact-tool-number 3601L13015 spare-parts catalog",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-08-25",
-          "purpose": "parts"
+          "retrieved_date": "2026-12-06",
+          "purpose": "current exact-tool-number 3601L13015 exploded catalog and dated status snapshot for structural, motor, drive, electrical, control, and stand-related parts"
         },
         {
-          "url": "https://www.boschtools.com/us/en/service/product-warranty/",
-          "title": "Bosch warranty policy",
+          "url": "https://www.boschtools.com/us/en/service/product-warranty",
+          "title": "Bosch current portable and benchtop power-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-26",
-          "purpose": "warranty"
+          "retrieved_date": "2026-12-06",
+          "purpose": "current one-year portable and benchtop power-tool warranty, original-purchaser requirement, claim process, and accessory exclusions"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0851KL858",
+          "title": "Amazon exact Bosch 4100XC-10 destination",
+          "source_type": "other",
+          "retrieved_date": "2026-12-06",
+          "purpose": "exact commercial destination for the Bosch 4100XC-10; no price, rating, or availability claim"
+        },
+        {
+          "url": "https://ocsmedia.boschtools.com/binary/manualsmedia/o206944v2_1600A01Z1U_1019_4100XC.pdf",
+          "title": "Bosch 4100XC operating and safety manual dated October 31 2019",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-06",
+          "purpose": "exact-model operating, safety, maintenance, lubrication, troubleshooting, alignment, replacement, and qualified-repair boundaries"
+        },
+        {
+          "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=4100XC-10",
+          "title": "SaferProducts exact-title 4100XC-10 recall API query",
+          "source_type": "other",
+          "retrieved_date": "2026-12-06",
+          "purpose": "exact-title recall API query returned an empty result on December 6 2026; not a universal safety clearance"
+        },
+        {
+          "url": "https://www.boschtools.com/ca/en/products/4100xc-10-0601B13016",
+          "title": "Bosch 4100XC-10 manufacturer-hosted owner review feed",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-06",
+          "purpose": "manufacturer-hosted owner reports, limited to current-model-labeled evidence because the feed also contains explicitly older 4100-family reports"
         }
       ],
       "fields": [
@@ -9596,9 +9610,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-19",
+          "verified_date": "2026-12-06",
           "reverify_days": 180,
-          "stale_after": "2027-03-18",
+          "stale_after": "2027-06-04",
           "is_stale": false
         },
         {
@@ -9607,53 +9621,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-19",
+          "verified_date": "2026-12-06",
           "reverify_days": 180,
-          "stale_after": "2027-03-18",
+          "stale_after": "2027-06-04",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "Bosch 4100XC-10 is a corded 10-inch worksite table saw with a 15-amp motor, 3,650 rpm no-load speed, 30-inch right rip capacity, and included GTA47W Gravity-Rise wheeled stand.",
-          "display_value": "Corded 10-inch worksite table saw with 30-inch right rip capacity and GTA47W wheeled stand.",
+          "raw_value": "Bosch identifies 4100XC-10 as order number 0601B13016, an exact US package containing the 4100XC 10-inch worksite table saw and GTA47W Gravity-Rise wheeled stand. The current page lists a 15-amp motor, 3,650-rpm no-load speed, 30-inch right and 8.5-inch left rip capacities, 3-1/8-inch maximum cut at 90 degrees, 2-1/4-inch maximum cut at 45 degrees, 58-pound bare-saw weight, and 94-pound saw-and-stand weight, plus soft start, Constant Response circuitry, restart protection, SquareLock fence, Smart Guard system, and arbor lock.",
+          "display_value": "Exact 4100XC-10 package (order 0601B13016): 15-amp, 3,650-rpm 10-inch saw with 30-inch right rip capacity, 94-pound saw-and-stand weight, Smart Guard system, SquareLock fence, and included GTA47W Gravity-Rise stand.",
           "evidence_tier": "T2",
           "source_url": "https://www.boschtools.com/us/en/products/4100xc-10-0601B13016",
-          "verified_date": "2026-09-19",
-          "reverify_days": 180,
-          "stale_after": "2027-03-18",
+          "verified_date": "2026-12-06",
+          "reverify_days": 90,
+          "stale_after": "2027-03-06",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "Bosch maps 4100XC-10 part number 3601L13015 to an official spare-parts catalog. The catalog endpoint was temporarily unavailable during review, so individual component availability was not verified.",
-          "display_value": "Partial: 3601L13015 maps to an official spare-parts catalog; individual availability remains unverified.",
+          "raw_value": "The exact tool-number 3601L13015 exploded catalog exposed 219 unique spare-part numbers on December 6, 2026. It explicitly labeled 190 in stock, one nameplate out of stock, and 28 without an in-stock label. Listed service parts included the motor, armature, carbon brushes, ball bearings, gear housing, toothed gears, bearing sleeve, switch, housings, rails, table components, and hardware. This is a volatile dated status snapshot and does not prove successful checkout, every production-code compatibility, or future supply.",
+          "display_value": "Partial: the exact 3601L13015 catalog displayed 219 unique part numbers, including the motor, armature, carbon brushes, bearings, gears, switch, housings, rails, and hardware; 190 were labeled in stock, one out of stock, and 28 had no in-stock label in this dated snapshot.",
           "evidence_tier": "T2",
-          "source_url": "https://www.boschtools.com/ca/en/products/4100xc-10-0601B13016",
-          "verified_date": "2026-09-19",
+          "source_url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/4100xc-10-3601L13015",
+          "verified_date": "2026-12-06",
           "reverify_days": 90,
-          "stale_after": "2026-12-18",
+          "stale_after": "2027-03-06",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "Bosch publishes an exact-model operating and safety manual with setup, alignment, blade replacement, maintenance, lubrication, and troubleshooting instructions. It routes electrical and mechanical repairs to trained repair personnel and is not an owner-repair manual.",
-          "display_value": "Official operating and maintenance manual is available; it is not an owner-repair manual.",
+          "raw_value": "Bosch publishes an exact 4100XC operating and safety manual dated October 31, 2019. It documents assembly, blade and riving-knife replacement, blade and fence alignment, positive-stop adjustment, cleaning, lubrication, maintenance, troubleshooting, guarding, and dust collection. It is not an owner-repair manual: all electrical and mechanical repairs are assigned to trained repair personnel using identical replacement parts.",
+          "display_value": "Exact-model operating, safety, maintenance, alignment, lubrication, and troubleshooting manual is available, but it is not an owner-repair manual and routes electrical and mechanical repairs to trained service.",
           "evidence_tier": "T2",
           "source_url": "https://ocsmedia.boschtools.com/binary/manualsmedia/o206944v2_1600A01Z1U_1019_4100XC.pdf",
-          "verified_date": "2026-09-19",
-          "reverify_days": 180,
-          "stale_after": "2027-03-18",
+          "verified_date": "2026-12-06",
+          "reverify_days": 365,
+          "stale_after": "2027-12-06",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "The exact-model manual documents owner procedures for blade replacement, blade and fence alignment, dust removal, and occasional lubrication of the sliding rails and table locking cams. Electrical and mechanical repairs are routed to trained repair personnel.",
-          "display_value": "User-serviceable for blade replacement, alignment, dust removal, and rail/cam lubrication; repairs are routed to trained service.",
+          "raw_value": "Owner procedures include blade replacement, blade and rip-fence alignment, guard and anti-kickback-device maintenance, frequent dust removal from the cabinet and motor, blade cleaning, table waxing, and occasional oiling of the sliding rails and front and rear table locking cams. The manual advises returning the saw after six months to one year depending on use for brush replacement, cleaning, inspection, fresh lubrication, electrical testing, and repairs. All electrical and mechanical repairs are reserved for trained repair personnel, a Bosch Factory Service Center, an Authorized Service Station, or another competent repair service.",
+          "display_value": "User-maintainable for blade replacement, alignment, dust removal, guard care, table waxing, and oiling the rails and locking cams; Bosch recommends trained service after six months to one year for brushes, inspection, relubrication, electrical testing, and all electrical or mechanical repairs.",
           "evidence_tier": "T2",
           "source_url": "https://ocsmedia.boschtools.com/binary/manualsmedia/o206944v2_1600A01Z1U_1019_4100XC.pdf",
-          "verified_date": "2026-09-19",
-          "reverify_days": 180,
-          "stale_after": "2027-03-18",
+          "verified_date": "2026-12-06",
+          "reverify_days": 365,
+          "stale_after": "2027-12-06",
           "is_stale": false
         },
         {
@@ -9662,20 +9676,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-19",
+          "verified_date": "2026-12-06",
           "reverify_days": 30,
-          "stale_after": "2026-10-19",
-          "is_stale": true
+          "stale_after": "2027-01-05",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "Bosch provides a one-year limited warranty to the original purchaser of corded portable and benchtop power tools for defects in material or workmanship. Current exclusions and claim requirements apply.",
-          "display_value": "1-year limited warranty for the original purchaser; current Bosch terms apply.",
+          "raw_value": "Bosch warrants portable and benchtop power tools to the original purchaser for one year from purchase against defects in material or workmanship. Bosch provides repair or replacement of qualifying defective parts without charge. Misuse, careless handling, and repair by persons other than Bosch or an Authorized Service Station are excluded. Accessory items including circular saw blades are excluded, and a claim requires prepaid return of the complete tool.",
+          "display_value": "1-year limited warranty for the original purchaser; misuse, careless handling, unauthorized repair, and accessories such as saw blades are excluded, and the complete tool must be returned transportation prepaid for a claim.",
           "evidence_tier": "T2",
-          "source_url": "https://www.boschtools.com/us/en/service/product-warranty/",
-          "verified_date": "2026-09-19",
-          "reverify_days": 180,
-          "stale_after": "2027-03-18",
+          "source_url": "https://www.boschtools.com/us/en/service/product-warranty",
+          "verified_date": "2026-12-06",
+          "reverify_days": 90,
+          "stale_after": "2027-03-06",
           "is_stale": false
         }
       ],
@@ -9684,7 +9698,7 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B0851KL858?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-09-19"
+          "verified_date": "2026-12-06"
         }
       ],
       "repairability": {
@@ -9696,14 +9710,14 @@
         "serviceability": "user-serviceable",
         "ifixit_score": null,
         "source_id": 53,
-        "verified_date": "2026-09-19"
+        "verified_date": "2026-12-06"
       },
       "warranty": {
-        "warranty_length": "1-year limited warranty.",
+        "warranty_length": "1-year limited warranty",
         "warranty_coverage": "Defects in material or workmanship for the original purchaser of Bosch corded portable and benchtop power tools.",
-        "warranty_exclusions": "Misuse, careless handling, unauthorized misrepair, and accessory items are excluded; current Bosch terms and claim requirements apply.",
-        "source_url": "https://www.boschtools.com/us/en/service/product-warranty/",
-        "verified_date": "2026-09-19"
+        "warranty_exclusions": "Misuse, careless handling, unauthorized repair, and accessory items such as saw blades are excluded. The complete product must be returned transportation prepaid under Bosch's current claim terms.",
+        "source_url": "https://www.boschtools.com/us/en/service/product-warranty",
+        "verified_date": "2026-12-06"
       },
       "cost_per_year": null
     },
@@ -11394,14 +11408,6 @@
   ],
   "freshness_queue": [
     {
-      "slug": "bosch-4100xc-10",
-      "field_name": "street_price",
-      "verified_date": "2026-09-19",
-      "reverify_days": 30,
-      "stale_after": "2026-10-19",
-      "is_stale": true
-    },
-    {
       "slug": "sawstop-pcs31230-tgp236",
       "field_name": "street_price",
       "verified_date": "2026-09-20",
@@ -11694,14 +11700,6 @@
       "field_name": "parts_availability",
       "verified_date": "2026-11-18",
       "reverify_days": 30,
-      "stale_after": "2026-12-18",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-4100xc-10",
-      "field_name": "parts_availability",
-      "verified_date": "2026-09-19",
-      "reverify_days": 90,
       "stale_after": "2026-12-18",
       "is_stale": false
     },
@@ -12031,6 +12029,14 @@
       "verified_date": "2026-12-05",
       "reverify_days": 30,
       "stale_after": "2027-01-04",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-4100xc-10",
+      "field_name": "street_price",
+      "verified_date": "2026-12-06",
+      "reverify_days": 30,
+      "stale_after": "2027-01-05",
       "is_stale": false
     },
     {
@@ -12523,50 +12529,26 @@
     },
     {
       "slug": "bosch-4100xc-10",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-09-19",
-      "reverify_days": 180,
-      "stale_after": "2027-03-18",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-4100xc-10",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-09-19",
-      "reverify_days": 180,
-      "stale_after": "2027-03-18",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-4100xc-10",
       "field_name": "identity",
-      "verified_date": "2026-09-19",
-      "reverify_days": 180,
-      "stale_after": "2027-03-18",
+      "verified_date": "2026-12-06",
+      "reverify_days": 90,
+      "stale_after": "2027-03-06",
       "is_stale": false
     },
     {
       "slug": "bosch-4100xc-10",
-      "field_name": "repair_manual",
-      "verified_date": "2026-09-19",
-      "reverify_days": 180,
-      "stale_after": "2027-03-18",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-4100xc-10",
-      "field_name": "serviceability",
-      "verified_date": "2026-09-19",
-      "reverify_days": 180,
-      "stale_after": "2027-03-18",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-06",
+      "reverify_days": 90,
+      "stale_after": "2027-03-06",
       "is_stale": false
     },
     {
       "slug": "bosch-4100xc-10",
       "field_name": "warranty",
-      "verified_date": "2026-09-19",
-      "reverify_days": 180,
-      "stale_after": "2027-03-18",
+      "verified_date": "2026-12-06",
+      "reverify_days": 90,
+      "stale_after": "2027-03-06",
       "is_stale": false
     },
     {
@@ -14634,6 +14616,22 @@
       "is_stale": false
     },
     {
+      "slug": "bosch-4100xc-10",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-06",
+      "reverify_days": 180,
+      "stale_after": "2027-06-04",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-4100xc-10",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-06",
+      "reverify_days": 180,
+      "stale_after": "2027-06-04",
+      "is_stale": false
+    },
+    {
       "slug": "makita-xfd14z",
       "field_name": "repair_manual",
       "verified_date": "2026-11-21",
@@ -14735,6 +14733,22 @@
       "verified_date": "2026-12-05",
       "reverify_days": 365,
       "stale_after": "2027-12-05",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-4100xc-10",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-06",
+      "reverify_days": 365,
+      "stale_after": "2027-12-06",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-4100xc-10",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-06",
+      "reverify_days": 365,
+      "stale_after": "2027-12-06",
       "is_stale": false
     }
   ]
