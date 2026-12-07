@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "e3e33e96b14564918a93bfec4093c1bbb61efdf3fe86abf384441f318ed6bd56",
-  "generated_at": "2026-12-06T00:00:00.000Z",
+  "database_sha256": "2572f5806bafc574e879a67d905bf7541ce2bbc50a1b9ea56fe2206e2196a87d",
+  "generated_at": "2026-12-07T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -10881,9 +10881,9 @@
         },
         {
           "url": "https://www.sawstop.com/support/warranty-information/",
-          "title": "SawStop warranty policy",
+          "title": "SawStop current warranty information",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-20",
+          "retrieved_date": "2026-12-07",
           "purpose": "manufacturer warranty information landing page"
         }
       ],
@@ -11032,9 +11032,9 @@
       "sources": [
         {
           "url": "https://www.sawstop.com/support/warranty-information/",
-          "title": "SawStop warranty policy",
+          "title": "SawStop current warranty information",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-20",
+          "retrieved_date": "2026-12-07",
           "purpose": "current Jobsite Saw warranty terms and exclusions"
         },
         {
@@ -11220,71 +11220,106 @@
       "sku": "PCS31230-TGP236",
       "category": "table-saws",
       "category_group": "tools-shop",
-      "variant_notes": "PCS31230 identifies the 3 HP, single-phase, 230V saw body; TGP236 identifies the 36-inch Professional T-Glide fence, rails, and extension-table package. Evidence must match both boundaries when package-specific.",
+      "variant_notes": "PCS31230 identifies the 3 HP, single-phase, 208-240V, 13-amp saw body. TGP236 identifies the 36-inch Professional T-Glide fence, rails, and extension-table package. Keep it separate from PCS175 1.75 HP bodies and TGP252 52-inch packages. Current exact-package documentation conflicts on assembled weight: the product page lists 505 pounds while the February 2024 owner manual lists 426 pounds for the 36-inch T-Glide fence, rails, and table configuration.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Manufacturer documentation supports exact-model maintenance, exploded parts lists, model-compatible replacement components, and a current two-year new-product warranty. A manufacturer-independent owner reports several years with a PCS and continued overall satisfaction while also describing dado-setup interference and other annoyances. That PCS-family anecdote does not independently verify the exact TGP236 rail package, use intensity, or representative durability, so expected service life and a buy or repair recommendation remain unverified.",
+      "recommendation_reasoning": "SawStop currently identifies PCS31230-TGP236 as a 3 HP Professional Cabinet Saw package with a 36-inch Professional T-Glide fence system. The exact PCS31230 manual specifies single-phase 208-240V operation at 13 amps, a 10-inch blade, 36-inch maximum rip to the right, 3-1/8-inch maximum cut at 90 degrees, and owner procedures for cartridge inspection and replacement, alignment, gearing adjustment, belt tension, lubrication, cabinet cleaning, rust prevention, and troubleshooting. Current manufacturer documentation conflicts on assembled weight: the exact product page lists 505 pounds, while the February 2024 manual lists 426 pounds for the 36-inch T-Glide fence, rails, and table configuration, so this record preserves both rather than selecting one. The October 2025 exploded catalog names the 3 HP motor, contactor, switch box, power cable, arbor, bearings, pulleys, belts, brake cartridge, guard, cabinet, table, trunnions, gearing, and other structural and electrical components. SawStop also publishes a current exact PCS31230 motor destination, a PCS parts storefront, and a service procedure for replacing the motor and arbor belts that typically recommends replacing both after two to four years of use. This demonstrates substantial documented maintenance and parts support, but it does not prove current stock for every listed part, successful checkout, compatibility across every serial revision, or future supply. Independent owner evidence includes 13-year and 9-year reports for 3 HP PCS-family saws, plus an exact PCS31230 knocking-noise report without verified ownership duration. The long-duration reports are useful but do not establish the exact TGP236 package, controlled workload, full repair history, or representative failure rate. The current warranty remains two years for a new Professional Cabinet Saw and one year for a refurbished saw for the original retail purchaser through an authorized distributor, subject to exclusions. An exact-title SaferProducts query returned an empty JSON array on December 7, 2026; that narrow result is not safety clearance. The Amazon destination still identifies ASIN B009C7NGTE as PCS31230-TGP236, but no price, rating, or availability claim is made. Expected service life, representative failure rate, annual maintenance cost, repair economics, street price, and a Buy-It-for-Life recommendation remain not yet verified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": null,
+      "expected_service_life_basis": "Not yet verified. Independent reports describe 13-year and 9-year ownership of 3 HP PCS-family saws, but exact TGP236 package identity, controlled workload, complete repair history, and representative sampling are absent; the exact PCS31230 issue report does not state a qualifying ownership duration.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-09-20",
+      "last_reviewed_date": "2026-12-07",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
-          "url": "https://www.sawstop.com/product/main-power-cable-pcs31230-pcs175-and-230v-cns",
-          "title": "SawStop PCS31230 main power cable",
+          "url": "https://www.sawstop.com/wp-content/uploads/2021/10/PCS300_PartsLists_Oct2025.pdf",
+          "title": "SawStop PCS31230 3 HP parts list revised October 2025",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-20",
-          "purpose": "PCS31230-compatible replacement component"
-        },
-        {
-          "url": "https://www.sawstop.com/product/professional-cabinet-saw-pcs31230-tgp236",
-          "title": "SawStop PCS31230-TGP236 official product page",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-20",
-          "purpose": "identity"
-        },
-        {
-          "url": "https://www.sawstop.com/wp-content/uploads/2021/10/Owners-Manual_Feb-2024.pdf",
-          "title": "SawStop PCS31230-TGP236 official manual or downloads",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-20",
-          "purpose": "manual"
-        },
-        {
-          "url": "https://www.sawstop.com/product/pcs-double-pulley-assembly",
-          "title": "SawStop PCS double pulley assembly",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-20",
-          "purpose": "model-compatible replacement component"
+          "retrieved_date": "2026-12-07",
+          "purpose": "October 2025 exact 3 HP PCS exploded parts catalog for cabinet, electrical, motor, drive, arbor, brake, guard, and miter components"
         },
         {
           "url": "https://www.sawstop.com/product-category/parts/pcs",
-          "title": "SawStop PCS replacement-parts storefront",
+          "title": "SawStop Professional Cabinet Saw replacement-parts catalog",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-20",
-          "purpose": "parts"
-        },
-        {
-          "url": "https://lumberjocks.com/threads/my-thoughts-on-the-sawstop-professional-table-saw.323061/page-2",
-          "title": "Several-year SawStop PCS owner report and setup tradeoffs",
-          "source_type": "owner-report",
-          "retrieved_date": "2026-09-20",
-          "purpose": "qualified long-term PCS-family owner evidence"
+          "retrieved_date": "2026-12-07",
+          "purpose": "current PCS replacement-parts storefront; dated catalog access without complete stock or checkout guarantee"
         },
         {
           "url": "https://www.sawstop.com/support/warranty-information/",
-          "title": "SawStop warranty policy",
+          "title": "SawStop current warranty information",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-20",
-          "purpose": "warranty"
+          "retrieved_date": "2026-12-07",
+          "purpose": "current Professional Cabinet Saw warranty duration and claim route"
+        },
+        {
+          "url": "https://www.sawstop.com/product/3hp-1ph-230v-60hz-tefc-motor-pcs31230",
+          "title": "SawStop exact PCS31230 3 HP motor product page",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-07",
+          "purpose": "current exact PCS31230 replacement motor destination"
+        },
+        {
+          "url": "https://www.sawstop.com/product/professional-cabinet-saw-pcs31230-tgp236",
+          "title": "SawStop exact PCS31230-TGP236 product page",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-07",
+          "purpose": "current exact-package identity, 3 HP saw body, 36-inch T-Glide package, capacities, dimensions, and current product-page weight"
+        },
+        {
+          "url": "https://www.sawstop.com/wp-content/uploads/2021/10/Owners-Manual_Feb-2024.pdf",
+          "title": "SawStop PCS31230 owner manual revised February 2024",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-07",
+          "purpose": "exact PCS31230 electrical identity, package boundaries, warranty text, owner maintenance, alignment, adjustment, troubleshooting, specifications, and conflicting manual weight"
+        },
+        {
+          "url": "https://www.reddit.com/r/woodworking/comments/mn1onw/knocking_noise_with_sawstop_pcs31230/",
+          "title": "Exact PCS31230 owner report of knocking after moving the saw",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-07",
+          "purpose": "exact PCS31230 owner issue report without representative failure context or verified ownership duration"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B009C7NGTE",
+          "title": "Amazon exact SawStop PCS31230-TGP236 destination",
+          "source_type": "other",
+          "retrieved_date": "2026-12-07",
+          "purpose": "exact commercial destination for PCS31230-TGP236; no price, rating, or availability claim"
+        },
+        {
+          "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=PCS31230-TGP236",
+          "title": "SaferProducts exact-title PCS31230-TGP236 recall API query",
+          "source_type": "other",
+          "retrieved_date": "2026-12-07",
+          "purpose": "exact-title recall API query returned an empty JSON array on December 7 2026; not a universal safety clearance"
+        },
+        {
+          "url": "https://www.reddit.com/r/woodworking/comments/sabjhm/9_years_with_a_sawstop_3hp_pcs_what_i_have/",
+          "title": "Nine-year 3 HP SawStop PCS owner review",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-07",
+          "purpose": "independent nine-year 3 HP PCS-family owner report with maintenance and component complaints; exact package identity is incomplete"
+        },
+        {
+          "url": "https://www.reddit.com/r/woodworking/comments/16g7t2n/sawstop_professional_cabinet_saw_review_after_13/",
+          "title": "Thirteen-year 3 HP SawStop PCS owner review",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-07",
+          "purpose": "independent thirteen-year 3 HP PCS-family owner report; fence-package identity and workload are incomplete"
+        },
+        {
+          "url": "https://www.sawstop.com/wp-content/uploads/2025/10/Belts-Replacing-Arbor-Motor-Belts-PCS.pdf",
+          "title": "SawStop PCS arbor and motor belt replacement service procedure",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-07",
+          "purpose": "manufacturer service procedure for PCS motor and arbor belt replacement and two-to-four-year replacement guidance"
         }
       ],
       "fields": [
@@ -11294,9 +11329,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-20",
+          "verified_date": "2026-12-07",
           "reverify_days": 180,
-          "stale_after": "2027-03-19",
+          "stale_after": "2027-06-05",
           "is_stale": false
         },
         {
@@ -11305,53 +11340,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-20",
+          "verified_date": "2026-12-07",
           "reverify_days": 180,
-          "stale_after": "2027-03-19",
+          "stale_after": "2027-06-05",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "PCS31230-TGP236 is the 3 HP, single-phase, 230V Professional Cabinet Saw package with a 36-inch Professional T-Glide fence system, rails, and extension table.",
-          "display_value": "3 HP, 230V Professional Cabinet Saw with 36-inch Professional T-Glide fence package.",
+          "raw_value": "PCS31230-TGP236 is the current package combining the PCS31230 3 HP Professional Cabinet Saw body with a 36-inch Professional T-Glide fence, rails, and extension table. The manual specifies single-phase 208-240V operation at 13 amps, a 10-inch blade, 36-inch maximum rip to the right, and 3-1/8-inch maximum cut at 90 degrees. Current exact-package documentation conflicts on assembled weight: the product page lists 505 pounds, while the February 2024 owner manual lists 426 pounds for the 36-inch T-Glide fence, rails, and table configuration.",
+          "display_value": "PCS31230-TGP236: 3 HP, single-phase 208-240V saw with 36-inch Professional T-Glide package, 36-inch right rip capacity, and 3-1/8-inch cut at 90 degrees. The product page lists 505 pounds while the manual lists 426 pounds for the 36-inch package, an unresolved documentation conflict.",
           "evidence_tier": "T2",
           "source_url": "https://www.sawstop.com/product/professional-cabinet-saw-pcs31230-tgp236",
-          "verified_date": "2026-09-20",
-          "reverify_days": 180,
-          "stale_after": "2027-03-19",
+          "verified_date": "2026-12-07",
+          "reverify_days": 90,
+          "stale_after": "2027-03-07",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "The official PCS31230 manual contains cabinet, internal, arbor, blade-guard, and miter-gauge exploded views and parts lists. SawStop also publishes purchasable PCS-compatible components, including the PCS-WA-039 double pulley assembly and PCS-059 230V main power cable; complete current inventory was not verified.",
-          "display_value": "Partial: official exploded parts lists and model-compatible replacement components are published; complete inventory is not verified.",
+          "raw_value": "SawStop publishes an October 2025 exact 3 HP PCS exploded catalog covering the cabinet, table, 230V contactor, switch box, power cable, exact PCS31230 motor, trunnions, gearing, arbor, bearings, pulleys, motor and arbor belts, brake cartridge, guard, and miter gauge. The current storefront also exposes an exact PCS31230 replacement motor and PCS component categories. This is partial current support: complete inventory, successful checkout for every catalog number, serial-revision compatibility, and future supply were not verified.",
+          "display_value": "Partial: the October 2025 exact-model catalog covers the motor, contactor, switch, power cable, arbor, belts, bearings, brake cartridge, guard, trunnions, gearing, cabinet, and table; the current storefront exposes exact-model components, but complete inventory and checkout were not verified.",
           "evidence_tier": "T2",
-          "source_url": "https://www.sawstop.com/wp-content/uploads/2021/10/Owners-Manual_Feb-2024.pdf",
-          "verified_date": "2026-09-20",
+          "source_url": "https://www.sawstop.com/wp-content/uploads/2021/10/PCS300_PartsLists_Oct2025.pdf",
+          "verified_date": "2026-12-07",
           "reverify_days": 90,
-          "stale_after": "2026-12-19",
+          "stale_after": "2027-03-07",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "SawStop publishes an exact PCS31230 owner manual covering operation, adjustment, troubleshooting, maintenance, exploded views, and parts lists. It is not a comprehensive owner-repair manual.",
-          "display_value": "Official owner operating and maintenance manual is available; it is not a comprehensive repair manual.",
+          "raw_value": "SawStop publishes an exact PCS31230 owner manual covering setup, operation, cartridge work, alignment, adjustments, maintenance, troubleshooting, specifications, and illustrated component identification. SawStop separately publishes a detailed service procedure for replacing the motor and arbor belts. These documents materially support owner maintenance and a bounded belt repair, but they are not a comprehensive component-level repair manual.",
+          "display_value": "Exact owner operating and maintenance documentation plus a detailed belt-replacement service procedure are available; they are not a comprehensive component-level repair manual.",
           "evidence_tier": "T2",
           "source_url": "https://www.sawstop.com/wp-content/uploads/2021/10/Owners-Manual_Feb-2024.pdf",
-          "verified_date": "2026-09-20",
-          "reverify_days": 180,
-          "stale_after": "2027-03-19",
+          "verified_date": "2026-12-07",
+          "reverify_days": 365,
+          "stale_after": "2027-12-07",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "The exact-model manual documents owner procedures for brake-cartridge replacement and inspection, blade and table alignment, belt-tension and gearing adjustments, cabinet cleaning, rust prevention, and lubrication. Exploded parts lists support diagnosis, but the manual does not document every component repair.",
-          "display_value": "User-serviceable for brake cartridge work, alignment, belt tension, cleaning, and lubrication; comprehensive repairs are not documented.",
+          "raw_value": "Owner procedures include brake-cartridge inspection after about every 50 hours, cartridge replacement, blade and brake spacing, table and blade alignment, riving-knife and spreader alignment, belt-tension adjustment, gearing adjustment, cabinet cleaning, rust prevention, lubrication of elevation and tilt mechanisms, and troubleshooting. A separate service procedure documents motor and arbor belt replacement and says SawStop typically recommends replacing both belts after two to four years of use. Brake cartridges are sealed with no user-serviceable internal parts, and the published documents do not cover every electrical or structural repair.",
+          "display_value": "User-maintainable for brake-cartridge inspection and replacement, alignment, cleaning, rust prevention, lubrication, gearing and belt adjustment, plus documented belt replacement typically recommended after 2 to 4 years; sealed cartridges and undocumented component repairs remain outside owner service.",
           "evidence_tier": "T2",
-          "source_url": "https://www.sawstop.com/wp-content/uploads/2021/10/Owners-Manual_Feb-2024.pdf",
-          "verified_date": "2026-09-20",
-          "reverify_days": 180,
-          "stale_after": "2027-03-19",
+          "source_url": "https://www.sawstop.com/wp-content/uploads/2025/10/Belts-Replacing-Arbor-Motor-Belts-PCS.pdf",
+          "verified_date": "2026-12-07",
+          "reverify_days": 365,
+          "stale_after": "2027-12-07",
           "is_stale": false
         },
         {
@@ -11360,20 +11395,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-20",
+          "verified_date": "2026-12-07",
           "reverify_days": 30,
-          "stale_after": "2026-10-20",
-          "is_stale": true
+          "stale_after": "2027-01-06",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "SawStop warrants a new Professional Cabinet Saw bought by the original retail purchaser from an authorized distributor against defects in material or workmanship for two years; refurbished saws receive one year. Current exclusions and claim terms apply.",
-          "display_value": "2 years new or 1 year refurbished for the original retail purchaser; current SawStop terms apply.",
+          "raw_value": "SawStop warrants a new Professional Cabinet Saw purchased by the original retail purchaser from an authorized SawStop distributor against defects in material and workmanship for two years; a refurbished Professional Cabinet Saw receives one year. Misuse, abuse, negligence, accidents, normal wear and tear, unauthorized repair or alteration, lack of maintenance, modification without prior written permission, and use outside the country of the authorized distributor are excluded. SawStop directs owners to contact SawStop before returning a saw or part for warranty inspection.",
+          "display_value": "2 years new or 1 year refurbished for the original retail purchaser through an authorized distributor; misuse, wear, unauthorized repair or modification, lack of maintenance, and out-of-country use are excluded.",
           "evidence_tier": "T2",
           "source_url": "https://www.sawstop.com/support/warranty-information/",
-          "verified_date": "2026-09-20",
-          "reverify_days": 180,
-          "stale_after": "2027-03-19",
+          "verified_date": "2026-12-07",
+          "reverify_days": 90,
+          "stale_after": "2027-03-07",
           "is_stale": false
         }
       ],
@@ -11382,7 +11417,7 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B009C7NGTE?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-09-20"
+          "verified_date": "2026-12-07"
         }
       ],
       "repairability": {
@@ -11393,28 +11428,20 @@
         "repair_manual_url": "https://www.sawstop.com/wp-content/uploads/2021/10/Owners-Manual_Feb-2024.pdf",
         "serviceability": "user-serviceable",
         "ifixit_score": null,
-        "source_id": 13,
-        "verified_date": "2026-09-20"
+        "source_id": 502,
+        "verified_date": "2026-12-07"
       },
       "warranty": {
         "warranty_length": "2 years new; 1 year refurbished.",
         "warranty_coverage": "Defects in material or workmanship for the original retail purchaser of a Professional Cabinet Saw purchased from an authorized SawStop distributor.",
-        "warranty_exclusions": "Misuse, abuse, negligence, accidents, normal wear and tear, unauthorized repair or alteration, and lack of maintenance are excluded; current SawStop terms apply.",
+        "warranty_exclusions": "Misuse, abuse, negligence, accidents, normal wear and tear, unauthorized repair or alteration, lack of maintenance, and use outside the authorized distributor's country are excluded; current SawStop terms apply.",
         "source_url": "https://www.sawstop.com/support/warranty-information/",
-        "verified_date": "2026-09-20"
+        "verified_date": "2026-12-07"
       },
       "cost_per_year": null
     }
   ],
   "freshness_queue": [
-    {
-      "slug": "sawstop-pcs31230-tgp236",
-      "field_name": "street_price",
-      "verified_date": "2026-09-20",
-      "reverify_days": 30,
-      "stale_after": "2026-10-20",
-      "is_stale": true
-    },
     {
       "slug": "makita-mac210q",
       "field_name": "street_price",
@@ -11716,14 +11743,6 @@
       "field_name": "street_price",
       "verified_date": "2026-11-19",
       "reverify_days": 30,
-      "stale_after": "2026-12-19",
-      "is_stale": false
-    },
-    {
-      "slug": "sawstop-pcs31230-tgp236",
-      "field_name": "parts_availability",
-      "verified_date": "2026-09-20",
-      "reverify_days": 90,
       "stale_after": "2026-12-19",
       "is_stale": false
     },
@@ -12052,6 +12071,14 @@
       "field_name": "parts_availability",
       "verified_date": "2026-10-08",
       "reverify_days": 90,
+      "stale_after": "2027-01-06",
+      "is_stale": false
+    },
+    {
+      "slug": "sawstop-pcs31230-tgp236",
+      "field_name": "street_price",
+      "verified_date": "2026-12-07",
+      "reverify_days": 30,
       "stale_after": "2027-01-06",
       "is_stale": false
     },
@@ -12553,50 +12580,26 @@
     },
     {
       "slug": "sawstop-pcs31230-tgp236",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-09-20",
-      "reverify_days": 180,
-      "stale_after": "2027-03-19",
-      "is_stale": false
-    },
-    {
-      "slug": "sawstop-pcs31230-tgp236",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-09-20",
-      "reverify_days": 180,
-      "stale_after": "2027-03-19",
-      "is_stale": false
-    },
-    {
-      "slug": "sawstop-pcs31230-tgp236",
       "field_name": "identity",
-      "verified_date": "2026-09-20",
-      "reverify_days": 180,
-      "stale_after": "2027-03-19",
+      "verified_date": "2026-12-07",
+      "reverify_days": 90,
+      "stale_after": "2027-03-07",
       "is_stale": false
     },
     {
       "slug": "sawstop-pcs31230-tgp236",
-      "field_name": "repair_manual",
-      "verified_date": "2026-09-20",
-      "reverify_days": 180,
-      "stale_after": "2027-03-19",
-      "is_stale": false
-    },
-    {
-      "slug": "sawstop-pcs31230-tgp236",
-      "field_name": "serviceability",
-      "verified_date": "2026-09-20",
-      "reverify_days": 180,
-      "stale_after": "2027-03-19",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-07",
+      "reverify_days": 90,
+      "stale_after": "2027-03-07",
       "is_stale": false
     },
     {
       "slug": "sawstop-pcs31230-tgp236",
       "field_name": "warranty",
-      "verified_date": "2026-09-20",
-      "reverify_days": 180,
-      "stale_after": "2027-03-19",
+      "verified_date": "2026-12-07",
+      "reverify_days": 90,
+      "stale_after": "2027-03-07",
       "is_stale": false
     },
     {
@@ -14632,6 +14635,22 @@
       "is_stale": false
     },
     {
+      "slug": "sawstop-pcs31230-tgp236",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-07",
+      "reverify_days": 180,
+      "stale_after": "2027-06-05",
+      "is_stale": false
+    },
+    {
+      "slug": "sawstop-pcs31230-tgp236",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-07",
+      "reverify_days": 180,
+      "stale_after": "2027-06-05",
+      "is_stale": false
+    },
+    {
       "slug": "makita-xfd14z",
       "field_name": "repair_manual",
       "verified_date": "2026-11-21",
@@ -14749,6 +14768,22 @@
       "verified_date": "2026-12-06",
       "reverify_days": 365,
       "stale_after": "2027-12-06",
+      "is_stale": false
+    },
+    {
+      "slug": "sawstop-pcs31230-tgp236",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-07",
+      "reverify_days": 365,
+      "stale_after": "2027-12-07",
+      "is_stale": false
+    },
+    {
+      "slug": "sawstop-pcs31230-tgp236",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-07",
+      "reverify_days": 365,
+      "stale_after": "2027-12-07",
       "is_stale": false
     }
   ]
