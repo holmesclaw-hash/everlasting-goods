@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "2572f5806bafc574e879a67d905bf7541ce2bbc50a1b9ea56fe2206e2196a87d",
-  "generated_at": "2026-12-07T00:00:00.000Z",
+  "database_sha256": "09ad8413fbf21c9ba15b54315cac50bb234c899d59a67e58a7354b3d275483f3",
+  "generated_at": "2026-12-08T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -218,78 +218,85 @@
       "sku": "MAC210Q",
       "category": "air-compressors",
       "category_group": "tools-shop",
-      "variant_notes": "MAC210Q identifies the U.S. 120V, 1 HP, 2-gallon oil-free Quiet Series compressor package with one 1/4-inch universal quick coupler. Evidence for other voltages or renewed MAC210Q-R condition is qualified separately.",
+      "variant_notes": "MAC210Q identifies the U.S. 120V, 1 HP, 2-gallon oil-free Quiet Series compressor package with one universal coupler. Keep it separate from the 1-gallon MAC100Q, 3-gallon MAC320Q, and renewed MAC210Q-R condition. Current manufacturer documents conflict on weight: the product page lists 44 pounds while the instruction manual lists 45.2 pounds.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Manufacturer documentation supports the exact 120V package, a current component-level parts breakdown, routine owner maintenance, authorized service, and a one-year general-product warranty. One exact-model owner reports driving close to 3,500 framing nails while finishing a basement and successful trim-nailer use; a separate renewed-unit owner reports repeated use and correct operation after about one year. Those reports do not establish representative multi-year durability for a new MAC210Q, so expected service life and a buy or repair recommendation remain unverified.",
+      "recommendation_reasoning": "Makita currently identifies MAC210Q as a 120V, 1 HP, 2-gallon oil-free Quiet Series compressor rated at 2 CFM at 90 PSI, 135 PSI maximum pressure, and 60 dBA. Current manufacturer documents conflict on weight: the product page lists 44 pounds while the instruction manual lists 45.2 pounds, so this record preserves both. The exact-model parts list dated May 29, 2025 names the motor assembly, reed-valve head, piston ring, air filter, check valve, switch, power cord, capacitor, tank, safety valve, regulator, gauges, coupler, and drain valve. Makita USA's price list effective October 15, 2026 contains 29 entries whose descriptions explicitly name MAC210Q and marks them REG, including the motor, switch, power cord, capacitor, check valve, air filter, regulator, and tank. That dated price-list presence does not prove live stock, successful checkout, compatibility across every production revision, or future supply. The manual documents tank draining after each use, air-filter inspection, safety-valve checks, leak checks, yearly intake, exhaust, and check-valve inspection, a maximum 50 percent duty cycle, and an authorized-service route for abnormal operation and repair. The current warranty remains one year from original purchase for general Makita products, subject to exclusions. A previously captured exact-model owner report describes driving close to 3,500 framing nails while finishing a basement and successful trim-nailer use but provides no ownership duration; current Reddit retrieval was blocked, and the renewed-product page previously used as a one-year owner source no longer exposes that specific report, so it has been removed from current attribution. A bounded current search found no retrievable qualifying multi-year exact-model owner history. The exact-title SaferProducts query returned an empty JSON array on December 8, 2026, which is not safety clearance. Expected service life, representative failure rate, annual maintenance cost, repair economics, street price, and a Buy-It-for-Life recommendation remain not yet verified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": null,
+      "expected_service_life_basis": "Not yet verified. The accepted exact-model owner evidence is a workload report covering close to 3,500 framing nails without purchase date, ownership duration, controlled workload, complete repair history, or representative sampling; no retrievable qualifying multi-year exact-model owner history was found in the current bounded search.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-09-21",
+      "last_reviewed_date": "2026-12-08",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
-          "url": "https://www.makita.ca/data/upload/parts_breakdown/MAC210Q%20-%20JUN2025.pdf",
-          "title": "Makita MAC210Q May 2025 parts breakdown",
+          "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
+          "title": "Makita USA parts price list effective October 15 2026",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-21",
-          "purpose": "current exact-model component parts breakdown"
-        },
-        {
-          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/MAC/79423a15-98e1-4185-b52b-d513cfbf30ec_MAC100Q_IM.pdf",
-          "title": "Makita Quiet Series MAC100Q/MAC210Q/MAC320Q instruction manual",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-21",
-          "purpose": "exact-model operating and maintenance manual"
-        },
-        {
-          "url": "https://www.makitatools.com/products/details/MAC210Q",
-          "title": "Makita MAC210Q official product page",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-21",
-          "purpose": "identity"
-        },
-        {
-          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/MAC/4ee5e20d-9b00-4a9c-81c3-175c3d0dabb3_MAC210Q_NTFE.pdf",
-          "title": "Makita MAC210Q new-tool overview",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-21",
-          "purpose": "manual"
-        },
-        {
-          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/MAC/e873ff0c-05fb-4bd9-91b6-d0a120917ccb_MAC210Q_PB_Breakdown_MAC210Q_05-20.pdf",
-          "title": "Makita parts or service support",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-21",
-          "purpose": "parts"
+          "retrieved_date": "2026-12-08",
+          "purpose": "October 2026 Makita USA price-list snapshot with 29 MAC210Q-labeled REG entries; not live inventory or checkout proof"
         },
         {
           "url": "https://www.reddit.com/r/Makita/comments/17deniq/choosing_between_compressors",
-          "title": "Exact-model MAC210Q owner workload report",
+          "title": "Exact-model MAC210Q owner workload report without ownership duration",
           "source_type": "owner-report",
           "retrieved_date": "2026-09-21",
-          "purpose": "qualified exact-model owner workload evidence"
+          "purpose": "September 2026 capture of an exact-model owner workload report without purchase date or ownership duration; current Reddit retrieval was blocked"
         },
         {
-          "url": "https://www.amazon.com/dp/B08GYFBQV1",
-          "title": "Renewed MAC210Q owner report after about one year",
-          "source_type": "owner-report",
-          "retrieved_date": "2026-09-21",
-          "purpose": "qualified one-year renewed-unit owner evidence"
+          "url": "https://www.amazon.com/dp/B084GYHQFY",
+          "title": "Amazon exact Makita MAC210Q destination",
+          "source_type": "other",
+          "retrieved_date": "2026-12-08",
+          "purpose": "current exact MAC210Q commercial destination; no price, rating, or availability claim"
+        },
+        {
+          "url": "https://www.makitatools.com/products/details/MAC210Q",
+          "title": "Makita exact MAC210Q product page",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-08",
+          "purpose": "current exact-model identity, specifications, applications, dimensions, and current product-page weight"
         },
         {
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
-          "purpose": "warranty"
+          "retrieved_date": "2026-12-08",
+          "purpose": "current one-year general-product warranty and exclusions"
+        },
+        {
+          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/MAC/79423a15-98e1-4185-b52b-d513cfbf30ec_MAC100Q_IM.pdf",
+          "title": "Makita MAC100Q MAC210Q MAC320Q instruction manual",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-08",
+          "purpose": "exact-family operating manual covering MAC210Q specifications, duty-cycle boundary, maintenance, troubleshooting, and authorized-service route"
+        },
+        {
+          "url": "https://www.makita.ca/data/upload/parts_breakdown/MAC210Q%20-%20JUN2025.pdf",
+          "title": "Makita MAC210Q parts list dated May 29 2025",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-08",
+          "purpose": "exact-model parts breakdown dated May 29 2025 covering structural, pneumatic, electrical, and pump components"
+        },
+        {
+          "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=MAC210Q",
+          "title": "SaferProducts exact-title MAC210Q recall API query",
+          "source_type": "other",
+          "retrieved_date": "2026-12-08",
+          "purpose": "exact-title recall API query returned an empty JSON array on December 8 2026; not universal safety clearance"
+        },
+        {
+          "url": "https://makitatools.com/company/press-releases/2020/makita-launches-new-quiet-series-electric-air-compressors",
+          "title": "Makita Quiet Series compressor launch announcement dated May 2020",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-08",
+          "purpose": "manufacturer launch timing for the MAC210Q Quiet Series family"
         }
       ],
       "fields": [
@@ -299,9 +306,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-21",
+          "verified_date": "2026-12-08",
           "reverify_days": 180,
-          "stale_after": "2027-03-20",
+          "stale_after": "2027-06-06",
           "is_stale": false
         },
         {
@@ -310,53 +317,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-21",
+          "verified_date": "2026-12-08",
           "reverify_days": 180,
-          "stale_after": "2027-03-20",
+          "stale_after": "2027-06-06",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "MAC210Q is the U.S. 120V Quiet Series compressor with a 1 HP induction motor, 2-gallon oil-free dual-piston pump, 2 CFM at 90 PSI, 135 PSI maximum pressure, and one included 1/4-inch universal quick coupler.",
-          "display_value": "120V, 1 HP, 2-gallon oil-free compressor rated at 2 CFM at 90 PSI with one quick coupler.",
+          "raw_value": "MAC210Q is the current U.S. 120V Quiet Series compressor with a 1 HP induction motor, 2-gallon oil-free dual-piston pump, 2 CFM at 90 PSI, 135 PSI maximum pressure, 60 dBA rating, and one universal coupler. Current manufacturer documents conflict on weight: the product page lists 44 pounds while the instruction manual lists 45.2 pounds.",
+          "display_value": "MAC210Q: 120V, 1 HP, 2-gallon oil-free compressor rated at 2 CFM at 90 PSI, 135 PSI maximum, and 60 dBA. The product page lists 44 pounds while the manual lists 45.2 pounds, an unresolved documentation conflict.",
           "evidence_tier": "T2",
           "source_url": "https://www.makitatools.com/products/details/MAC210Q",
-          "verified_date": "2026-09-21",
-          "reverify_days": 180,
-          "stale_after": "2027-03-20",
+          "verified_date": "2026-12-08",
+          "reverify_days": 90,
+          "stale_after": "2027-03-08",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "Makita publishes a May 2025 exact-model breakdown identifying replaceable assemblies and components including the motor assembly, reed-valve head, piston ring, air-filter set, check valve, switch, capacitor, tank, safety valve, regulator, gauges, coupler, and drain valve. The document is a parts list, not proof that every component is currently orderable.",
-          "display_value": "Partial: a May 2025 exact-model parts breakdown identifies component part numbers; current orderability is not verified.",
+          "raw_value": "Makita publishes an exact-model parts list dated May 29, 2025 covering the motor assembly, reed-valve head, piston ring, air-filter set, check valve, switch, power cord, capacitor, tank, safety valve, regulator, gauges, coupler, and drain valve. Makita USA's price list effective October 15, 2026 contains 29 entries whose descriptions explicitly name MAC210Q and marks them REG. This is a dated catalog and price-list snapshot, not proof of live inventory, successful checkout, every production revision, or future supply.",
+          "display_value": "Partial: the May 2025 exact-model list covers the motor, reed-valve head, piston ring, tank, check valve, controls, and fittings; the October 2026 U.S. price list has 29 MAC210Q-labeled REG entries, but REG does not prove live stock or checkout.",
           "evidence_tier": "T2",
-          "source_url": "https://www.makita.ca/data/upload/parts_breakdown/MAC210Q%20-%20JUN2025.pdf",
-          "verified_date": "2026-09-21",
+          "source_url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
+          "verified_date": "2026-12-08",
           "reverify_days": 90,
-          "stale_after": "2026-12-20",
+          "stale_after": "2027-03-08",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "Makita publishes an exact-family instruction manual covering the MAC210Q with setup, operation, tank draining, air-filter care, safety-valve and check-valve inspection, troubleshooting, and storage. It directs abnormal operation and repairs to authorized service and is not a component-repair manual.",
-          "display_value": "Official operating and maintenance manual is available; it is not a component-repair manual.",
+          "raw_value": "Makita publishes an instruction manual explicitly covering MAC210Q operation, setup, tank draining, air-filter care, safety-valve and check-valve inspection, routine maintenance, troubleshooting, and storage. It directs abnormal operation and repairs to authorized service and is not a component-repair manual.",
+          "display_value": "Official operating, maintenance, and troubleshooting documentation covers MAC210Q; it is not a component-repair manual.",
           "evidence_tier": "T2",
           "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/MAC/79423a15-98e1-4185-b52b-d513cfbf30ec_MAC100Q_IM.pdf",
-          "verified_date": "2026-09-21",
-          "reverify_days": 180,
-          "stale_after": "2027-03-20",
+          "verified_date": "2026-12-08",
+          "reverify_days": 365,
+          "stale_after": "2027-12-08",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "The manual documents owner procedures for draining the tank after use, keeping the air filter clean, checking the safety valve, yearly check-valve inspection, and keeping fasteners tight. Abnormal operation and other repair work are routed to Makita authorized service.",
-          "display_value": "User-serviceable for tank draining, air-filter cleaning, and safety/check-valve inspection; repairs go to authorized service.",
+          "raw_value": "Owner procedures include draining the tank daily or after each use, keeping the air filter clean, manually checking safety valves, inspecting air lines and fittings for leaks, checking the pump intake and exhaust valves and the check valve yearly, and keeping fasteners tight. The manual limits operation to no more than a 50 percent duty cycle and routes abnormal operation and repairs to Makita authorized service.",
+          "display_value": "User-maintainable for tank draining after each use, air-filter care, safety-valve and leak checks, and yearly pump and check-valve inspection, within a 50% duty cycle; repairs route to authorized service.",
           "evidence_tier": "T2",
           "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/MAC/79423a15-98e1-4185-b52b-d513cfbf30ec_MAC100Q_IM.pdf",
-          "verified_date": "2026-09-21",
-          "reverify_days": 180,
-          "stale_after": "2027-03-20",
+          "verified_date": "2026-12-08",
+          "reverify_days": 365,
+          "stale_after": "2027-12-08",
           "is_stale": false
         },
         {
@@ -365,20 +372,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-21",
+          "verified_date": "2026-12-08",
           "reverify_days": 30,
-          "stale_after": "2026-10-21",
-          "is_stale": true
+          "stale_after": "2027-01-07",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "Makita covers general products against defects in workmanship and materials for one year from original purchase and may repair or replace after inspection. Current limitations, exclusions, and claim requirements apply.",
-          "display_value": "1-year general-product limited warranty from original purchase; current Makita terms apply.",
+          "raw_value": "Makita covers general products against defects in workmanship and materials for one year from original purchase and may repair or replace after inspection. Repairs made or attempted by others, normal wear and tear, abuse, misuse, improper maintenance or operation, and alterations are excluded under current terms.",
+          "display_value": "1-year general-product limited warranty from original purchase; normal wear, unauthorized repair, abuse, misuse, improper maintenance or operation, and alterations are excluded.",
           "evidence_tier": "T2",
           "source_url": "https://www.makitatools.com/service/warranty",
-          "verified_date": "2026-09-21",
-          "reverify_days": 180,
-          "stale_after": "2027-03-20",
+          "verified_date": "2026-12-08",
+          "reverify_days": 90,
+          "stale_after": "2027-03-08",
           "is_stale": false
         }
       ],
@@ -387,26 +394,26 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B084GYHQFY?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-09-21"
+          "verified_date": "2026-12-08"
         }
       ],
       "repairability": {
         "product_id": 15,
         "parts_availability": "partial",
-        "parts_url": "https://www.makita.ca/data/upload/parts_breakdown/MAC210Q%20-%20JUN2025.pdf",
+        "parts_url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
         "repair_manual_available": 0,
         "repair_manual_url": "https://cdn.makitatools.com/apps/cms/doc/prod/MAC/79423a15-98e1-4185-b52b-d513cfbf30ec_MAC100Q_IM.pdf",
         "serviceability": "user-serviceable",
         "ifixit_score": null,
-        "source_id": 96,
-        "verified_date": "2026-09-21"
+        "source_id": 394,
+        "verified_date": "2026-12-08"
       },
       "warranty": {
-        "warranty_length": "1-year limited warranty.",
-        "warranty_coverage": "Defects in workmanship and materials for Makita products; Makita may repair or replace after inspection.",
+        "warranty_length": "1-year general-product limited warranty.",
+        "warranty_coverage": "Defects in workmanship and materials from the date of original purchase; Makita may repair or replace after inspection.",
         "warranty_exclusions": "Repairs made or attempted by others, normal wear and tear, abuse, misuse, improper maintenance or operation, and alterations are excluded; current Makita terms apply.",
         "source_url": "https://www.makitatools.com/service/warranty",
-        "verified_date": "2026-09-21"
+        "verified_date": "2026-12-08"
       },
       "cost_per_year": null
     },
@@ -439,7 +446,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -3007,7 +3014,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current Makita lithium-ion tool warranty term and exclusions"
         },
         {
@@ -3219,16 +3226,16 @@
         },
         {
           "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
-          "title": "Makita USA parts pricing effective October 15 2026",
+          "title": "Makita USA parts price list effective October 15 2026",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current manufacturer workbook snapshot with 11 XFD15-labeled rows across 10 distinct descriptions, including major electronic and mechanical assemblies"
         },
         {
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current three-year lithium-ion tool warranty, repair-or-replace remedy, and published exclusions"
         },
         {
@@ -5505,14 +5512,14 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current general-product one-year coverage, authorized-service path, and published limitations and exclusions"
         },
         {
           "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
-          "title": "Makita USA parts pricing effective October 15 2026",
+          "title": "Makita USA parts price list effective October 15 2026",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "dated U.S. component-listing snapshot for 38 exact VC4210 entries and their discontinued-marker status"
         },
         {
@@ -5684,7 +5691,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current lithium-ion tool warranty terms"
         },
         {
@@ -5870,7 +5877,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current lithium-ion tool, battery, and charger warranty terms"
         },
         {
@@ -6077,7 +6084,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current lithium-ion tool, battery, and charger warranty terms"
         },
         {
@@ -6519,7 +6526,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6726,7 +6733,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6961,7 +6968,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -8140,7 +8147,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current warranty terms"
         },
         {
@@ -8333,14 +8340,14 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current corded-tool warranty term and exclusions"
         },
         {
           "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Oct%202026%20Parts%20Price%20List_2026_10_16_0637AM.xlsx",
-          "title": "Makita USA parts pricing effective October 15 2026",
+          "title": "Makita USA parts price list effective October 15 2026",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-08",
           "purpose": "current manufacturer parts-list status for structural, electrical, and wear components"
         },
         {
@@ -11443,14 +11450,6 @@
   ],
   "freshness_queue": [
     {
-      "slug": "makita-mac210q",
-      "field_name": "street_price",
-      "verified_date": "2026-09-21",
-      "reverify_days": 30,
-      "stale_after": "2026-10-21",
-      "is_stale": true
-    },
-    {
       "slug": "dewalt-dcd800d1e1",
       "field_name": "street_price",
       "verified_date": "2026-09-22",
@@ -11759,14 +11758,6 @@
       "field_name": "street_price",
       "verified_date": "2026-11-20",
       "reverify_days": 30,
-      "stale_after": "2026-12-20",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-mac210q",
-      "field_name": "parts_availability",
-      "verified_date": "2026-09-21",
-      "reverify_days": 90,
       "stale_after": "2026-12-20",
       "is_stale": false
     },
@@ -12087,6 +12078,14 @@
       "field_name": "parts_availability",
       "verified_date": "2026-10-09",
       "reverify_days": 90,
+      "stale_after": "2027-01-07",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-mac210q",
+      "field_name": "street_price",
+      "verified_date": "2026-12-08",
+      "reverify_days": 30,
       "stale_after": "2027-01-07",
       "is_stale": false
     },
@@ -12604,50 +12603,26 @@
     },
     {
       "slug": "makita-mac210q",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-09-21",
-      "reverify_days": 180,
-      "stale_after": "2027-03-20",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-mac210q",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-09-21",
-      "reverify_days": 180,
-      "stale_after": "2027-03-20",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-mac210q",
       "field_name": "identity",
-      "verified_date": "2026-09-21",
-      "reverify_days": 180,
-      "stale_after": "2027-03-20",
+      "verified_date": "2026-12-08",
+      "reverify_days": 90,
+      "stale_after": "2027-03-08",
       "is_stale": false
     },
     {
       "slug": "makita-mac210q",
-      "field_name": "repair_manual",
-      "verified_date": "2026-09-21",
-      "reverify_days": 180,
-      "stale_after": "2027-03-20",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-mac210q",
-      "field_name": "serviceability",
-      "verified_date": "2026-09-21",
-      "reverify_days": 180,
-      "stale_after": "2027-03-20",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-08",
+      "reverify_days": 90,
+      "stale_after": "2027-03-08",
       "is_stale": false
     },
     {
       "slug": "makita-mac210q",
       "field_name": "warranty",
-      "verified_date": "2026-09-21",
-      "reverify_days": 180,
-      "stale_after": "2027-03-20",
+      "verified_date": "2026-12-08",
+      "reverify_days": 90,
+      "stale_after": "2027-03-08",
       "is_stale": false
     },
     {
@@ -14651,6 +14626,22 @@
       "is_stale": false
     },
     {
+      "slug": "makita-mac210q",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-08",
+      "reverify_days": 180,
+      "stale_after": "2027-06-06",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-mac210q",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-08",
+      "reverify_days": 180,
+      "stale_after": "2027-06-06",
+      "is_stale": false
+    },
+    {
       "slug": "makita-xfd14z",
       "field_name": "repair_manual",
       "verified_date": "2026-11-21",
@@ -14784,6 +14775,22 @@
       "verified_date": "2026-12-07",
       "reverify_days": 365,
       "stale_after": "2027-12-07",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-mac210q",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-08",
+      "reverify_days": 365,
+      "stale_after": "2027-12-08",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-mac210q",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-08",
+      "reverify_days": 365,
+      "stale_after": "2027-12-08",
       "is_stale": false
     }
   ]
