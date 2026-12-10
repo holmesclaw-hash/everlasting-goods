@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "9978733c20643990fd52ce1d1c346a1e6bd298331d8f0144fbeee4b190c6a9a0",
-  "generated_at": "2026-12-09T00:00:00.000Z",
+  "database_sha256": "79cf8b09dab8ad37087221bc63878e703b82870a1dbdf297ef8b038b17e1e7f7",
+  "generated_at": "2026-12-10T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -267,7 +267,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current one-year general-product warranty and exclusions"
         },
         {
@@ -446,7 +446,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -493,9 +493,9 @@
         },
         {
           "url": "https://www.makitatools.com/service/directrepair",
-          "title": "Makita Direct Repair service route",
+          "title": "Makita Direct Repair",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-10",
           "purpose": "factory repair path and 100-pound packaged-shipment limit"
         },
         {
@@ -2565,7 +2565,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-09",
+          "retrieved_date": "2026-12-10",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -2991,9 +2991,9 @@
       "sources": [
         {
           "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Nov%202026%20Parts%20Price%20List_2026_11_16_0956AM.xlsx",
-          "title": "Makita USA November 2026 parts price list effective November 16, 2026",
+          "title": "Makita USA parts price list effective November 16 2026",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-21",
+          "retrieved_date": "2026-12-10",
           "purpose": "November 2026 manufacturer parts-list entries and alternate-part chains for breakdown components"
         },
         {
@@ -3021,7 +3021,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current Makita lithium-ion tool warranty term and exclusions"
         },
         {
@@ -3219,9 +3219,9 @@
         },
         {
           "url": "https://www.makitatools.com/service/directrepair",
-          "title": "Makita Direct Repair service route",
+          "title": "Makita Direct Repair",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-10",
           "purpose": "current direct-repair route with free inbound FedEx shipping, factory technicians, warranty handling, and estimate option for non-warranty repairs"
         },
         {
@@ -3242,7 +3242,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current three-year lithium-ion tool warranty, repair-or-replace remedy, and published exclusions"
         },
         {
@@ -5519,7 +5519,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current general-product one-year coverage, authorized-service path, and published limitations and exclusions"
         },
         {
@@ -5698,7 +5698,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current lithium-ion tool warranty terms"
         },
         {
@@ -5884,7 +5884,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current lithium-ion tool, battery, and charger warranty terms"
         },
         {
@@ -6091,7 +6091,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current lithium-ion tool, battery, and charger warranty terms"
         },
         {
@@ -6533,7 +6533,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6573,9 +6573,9 @@
         },
         {
           "url": "https://www.makitatools.com/service/directrepair",
-          "title": "Makita Direct Repair service route",
+          "title": "Makita Direct Repair",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-10",
           "purpose": "general factory mail-in repair terms; exact-model eligibility was not independently confirmed"
         },
         {
@@ -6740,7 +6740,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6754,7 +6754,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-09",
+          "retrieved_date": "2026-12-10",
           "purpose": "current public recall-dataset check; no LS0816F text match found, which is not safety clearance"
         },
         {
@@ -6794,9 +6794,9 @@
         },
         {
           "url": "https://www.makitatools.com/service/directrepair",
-          "title": "Makita Direct Repair service route",
+          "title": "Makita Direct Repair",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-02",
+          "retrieved_date": "2026-12-10",
           "purpose": "factory mail-in repair path and current terms"
         }
       ],
@@ -6975,7 +6975,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6989,7 +6989,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-09",
+          "retrieved_date": "2026-12-10",
           "purpose": "current public recall-dataset check; no LS1219L text match found, which is not safety clearance"
         },
         {
@@ -8133,71 +8133,92 @@
       "sku": "RF1101",
       "category": "routers",
       "category_group": "tools-shop",
-      "variant_notes": "Standalone fixed-base package with RF1101 motor, 1/4-inch and 1/2-inch collets, and wrench. It is not RF1101KIT2, the separate kit that adds a plunge base. The product page also contains a conflicting Base: Plunge specification line, so that line is not treated as package evidence.",
+      "variant_notes": "RF1101 is the standalone U.S. fixed-base package with the RF1101 motor, 1/4-inch and 1/2-inch collets, and wrenches. It is not RF1101KIT2, the separate kit that adds a plunge base. The current product page still contains a conflicting Base: Plunge specification line, so that line is not treated as package evidence.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Manufacturer documentation establishes exact identity, an operating manual with an owner carbon-brush procedure, an exact parts breakdown, factory and authorized service routes, and current warranty terms. Exact-model owner reports include several years without problems and a separate speed-control fault after seven years and substantial router-table use; those anecdotes do not establish representative service life, so expected lifespan and a buy or repair recommendation remain unverified.",
+      "recommendation_reasoning": "Makita currently identifies RF1101 as a corded fixed-base router with an 11-amp motor, 8,000 to 24,000 RPM variable speed, soft start, electronic speed control, aluminum motor housing, all-ball-bearing construction, externally accessible brushes, and 1/4-inch and 1/2-inch collets. The standalone package includes both collets and wrenches; RF1101KIT2 is the separate package that adds a plunge base, despite a conflicting Base: Plunge line on the current RF1101 page. The exact parts breakdown exposes 65 unique identifiers. Makita USA's price list effective November 16, 2026 matches 49 of those identifiers: 44 are unstarred, five are marked discontinued, four of the five name alternatives, and 16 breakdown identifiers are absent. The workbook is a dated catalog and price-list snapshot, not proof of live stock, successful checkout, revision compatibility, or future supply. The manual documents regular inspection and paired replacement of the externally accessible carbon brushes, while directing every other repair, maintenance task, or adjustment to Makita Authorized or Factory Service Centers. Direct Repair remains available with no user cost for covered warranty work and an estimate option for non-warranty repairs. Current general warranty terms provide one year against defects in workmanship and materials from original purchase, subject to normal-wear, attempted-repair, abuse, misuse, improper-maintenance, improper-operation, and alteration exclusions; the prior 30-day guarantee language is not retained because the current warranty page does not publish it. Exact-model owner evidence remains mixed and anecdotal: one owner reported a six- or seven-year-old RF1101 with smooth and accurate plunge action and no slop, while a separate preserved report describes speed surging after seven years and suspected controller trouble. These reports do not establish representative service life or failure rate. The 10,157-row CPSC downloadable recall listing, current through November 25, 2026, returned no exact RF1101, B00004YN3N, or 088381032568 text match; this bounded search is not safety clearance. Expected service life, representative failure rate, annual maintenance cost, repair economics, street price, and a buy-or-repair recommendation remain not yet verified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": null,
+      "expected_service_life_basis": "Not yet verified. The accepted exact-model evidence consists of one six- or seven-year positive owner report and one seven-year speed-control failure report rather than controlled workload, complete repair history, or representative sampling.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-09-23",
+      "last_reviewed_date": "2026-12-10",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
-          "url": "https://www.makitatools.com/service/warranty",
-          "title": "Makita USA current warranty policy",
+          "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Nov%202026%20Parts%20Price%20List_2026_11_16_0956AM.xlsx",
+          "title": "Makita USA parts price list effective November 16 2026",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
-          "purpose": "current warranty terms"
+          "retrieved_date": "2026-12-10",
+          "purpose": "November 2026 comparison against the exact breakdown: 49 identifiers present, 44 unstarred, five marked discontinued, four of those with alternatives, and 16 absent; not live-stock or checkout proof"
         },
         {
-          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/RF1/d592ab2b-3110-437b-b4b1-963239e0f331_RF1101_PB.pdf",
-          "title": "Makita RF1101 parts breakdown",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-23",
-          "purpose": "exact-model parts identification"
+          "url": "https://www.sawdustzone.org/forum/discussions/project-related-discussions/52941-shelf-pin-jig/page2",
+          "title": "RF1101 owner report after six or seven years",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-10",
+          "purpose": "anecdotal RF1101 report after six or seven years describing smooth and accurate plunge action without slop"
         },
         {
-          "url": "https://www.makitatools.com/service/service-centers",
-          "title": "Makita USA factory and authorized service-center page",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-11-21",
-          "purpose": "factory and authorized service path"
+          "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
+          "title": "CPSC recall listing CSV",
+          "source_type": "first-party",
+          "retrieved_date": "2026-12-10",
+          "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B00004YN3N",
+          "title": "Amazon exact Makita RF1101 destination",
+          "source_type": "other",
+          "retrieved_date": "2026-12-10",
+          "purpose": "current exact RF1101 commercial destination; no price, rating, or availability claim"
         },
         {
           "url": "https://www.makitatools.com/products/details/RF1101",
           "title": "Makita RF1101 official product page",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-23",
-          "purpose": "identity, package, construction, and current accessories"
+          "retrieved_date": "2026-12-10",
+          "purpose": "current exact-model identity, package boundary, specifications, construction, and linked documentation"
         },
         {
-          "url": "https://www.lumberjocks.com/threads/makita-router-question-rf1101-varible-speed.42433/",
-          "title": "Seven-year Makita RF1101 speed-control report",
-          "source_type": "owner-report",
-          "retrieved_date": "2026-09-23",
-          "purpose": "negative exact-model owner evidence"
+          "url": "https://www.makitatools.com/service/directrepair",
+          "title": "Makita Direct Repair",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-10",
+          "purpose": "current factory repair path, estimate option, and warranty-cost boundary"
+        },
+        {
+          "url": "https://www.makitatools.com/service/warranty",
+          "title": "Makita USA current warranty policy",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-10",
+          "purpose": "current one-year general-product warranty and exclusions"
+        },
+        {
+          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/RF1/d592ab2b-3110-437b-b4b1-963239e0f331_RF1101_PB.pdf",
+          "title": "Makita RF1101 parts breakdown",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-10",
+          "purpose": "exact-model 65-identifier parts breakdown"
         },
         {
           "url": "https://cdn.makitatools.com/apps/cms/doc/prod/RF1/71c406df-49e6-4f04-8ffa-2fe5cf660011_RF1101_IM.pdf",
           "title": "Makita RF1101 instruction manual",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-23",
-          "purpose": "operating, maintenance, brush replacement, and safety instructions"
+          "retrieved_date": "2026-12-10",
+          "purpose": "exact-model operation, safety, carbon-brush maintenance, and authorized-service instructions"
         },
         {
-          "url": "https://mimf.com/phpbb/viewtopic.php?t=2845",
-          "title": "Several-year Makita RF1101 owner report",
+          "url": "https://sawmillcreek.org/threads/warning-about-routers.274839/page-5",
+          "title": "RF1101 seven-year speed-control report",
           "source_type": "owner-report",
-          "retrieved_date": "2026-09-23",
-          "purpose": "positive exact-model owner evidence"
+          "retrieved_date": "2026-12-10",
+          "purpose": "retrievable discussion preserving an anecdotal RF1101 speed-surging report after seven years and suspected controller failure"
         }
       ],
       "fields": [
@@ -8207,9 +8228,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-23",
+          "verified_date": "2026-12-10",
           "reverify_days": 180,
-          "stale_after": "2027-03-22",
+          "stale_after": "2027-06-08",
           "is_stale": false
         },
         {
@@ -8218,53 +8239,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-23",
+          "verified_date": "2026-12-10",
           "reverify_days": 180,
-          "stale_after": "2027-03-22",
+          "stale_after": "2027-06-08",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "RF1101 is a corded fixed-base router with an 11-amp motor, 2-1/4 maximum horsepower, variable speed from 8,000 to 24,000 RPM, aluminum motor housing, all-ball-bearing construction, and 1/4-inch and 1/2-inch collet capacity.",
-          "display_value": "Corded fixed-base 2-1/4 HP maximum router with 8,000–24,000 RPM variable speed and 1/4-inch and 1/2-inch collets.",
+          "raw_value": "RF1101 is a corded fixed-base router with an 11-amp motor, 2-1/4 maximum horsepower, 8,000 to 24,000 RPM variable speed, soft start, electronic speed control, aluminum motor housing, all-ball-bearing construction, externally accessible brushes, and 1/4-inch and 1/2-inch collets. The standalone package includes both collets and wrenches; RF1101KIT2 separately adds a plunge base.",
+          "display_value": "RF1101 fixed-base 11-amp router with 8,000-24,000 RPM variable speed, soft start, and 1/4-inch and 1/2-inch collets; RF1101KIT2 is the separate plunge-base kit.",
           "evidence_tier": "T2",
           "source_url": "https://www.makitatools.com/products/details/RF1101",
-          "verified_date": "2026-09-23",
+          "verified_date": "2026-12-10",
           "reverify_days": 180,
-          "stale_after": "2027-03-22",
+          "stale_after": "2027-06-08",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "Makita publishes an exact RF1101 parts breakdown with identifiers for the controller, switch, armature, bearings, carbon brushes, collets, base components, cord, and hardware. The current product page links several compatible accessories, but individual repair-part orderability was not verified.",
-          "display_value": "Partial: exact RF1101 parts breakdown is published, but individual repair-part orderability is not verified.",
+          "raw_value": "The exact RF1101 parts breakdown exposes 65 unique identifiers for electrical, structural, control, bearing, brush, collet, cord, and hardware components. Makita USA's price list effective November 16, 2026 matches 49 of those identifiers: 44 are unstarred, five are marked discontinued, four discontinued rows name alternatives, and 16 breakdown identifiers are absent. This dated workbook does not prove live stock, successful checkout, compatibility with every production revision, or future supply.",
+          "display_value": "Partial: the exact breakdown has 65 identifiers; the November 2026 U.S. workbook matches 49, with 44 unstarred, five marked discontinued, four alternatives, and 16 absent. It is not live-stock or checkout proof.",
           "evidence_tier": "T2",
-          "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/RF1/d592ab2b-3110-437b-b4b1-963239e0f331_RF1101_PB.pdf",
-          "verified_date": "2026-09-23",
-          "reverify_days": 180,
-          "stale_after": "2027-03-22",
+          "source_url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Nov%202026%20Parts%20Price%20List_2026_11_16_0956AM.xlsx",
+          "verified_date": "2026-12-10",
+          "reverify_days": 30,
+          "stale_after": "2027-01-09",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "Makita publishes an operating and safety manual that documents inspection and replacement of both externally accessible carbon brushes. It directs all other repairs, maintenance, or adjustment to Makita Authorized or Factory Service Centers and is not a full owner-repair manual.",
-          "display_value": "Official operating manual documents carbon-brush replacement; it is not a full owner-repair manual.",
+          "raw_value": "Makita publishes an RF1100, RF1101, RD1100, and RD1101 operating and safety manual. It documents regular inspection and paired replacement of the externally accessible carbon brushes, but it directs every other repair, maintenance task, or adjustment to Makita Authorized or Factory Service Centers and is not a component-repair manual.",
+          "display_value": "Official operating manual documents paired carbon-brush replacement; it is not a component-repair manual.",
           "evidence_tier": "T2",
           "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/RF1/71c406df-49e6-4f04-8ffa-2fe5cf660011_RF1101_IM.pdf",
-          "verified_date": "2026-09-23",
-          "reverify_days": 180,
-          "stale_after": "2027-03-22",
+          "verified_date": "2026-12-10",
+          "reverify_days": 365,
+          "stale_after": "2027-12-10",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "The manual gives an owner procedure for replacing both carbon brushes. It reserves all other repairs, maintenance, and adjustments for Makita Authorized or Factory Service Centers, and Makita maintains current factory and authorized service routes.",
-          "display_value": "User-serviceable for documented carbon-brush replacement; deeper work is directed to authorized service.",
+          "raw_value": "Owners can inspect and replace both externally accessible carbon brushes together using the documented procedure. The manual routes every other repair, maintenance task, or adjustment to Makita Authorized or Factory Service Centers. Makita Direct Repair remains available; covered warranty repairs cost the user nothing, while non-warranty work can be estimated before authorization.",
+          "display_value": "User-serviceable for paired carbon brushes; other work routes to authorized or factory service, including Makita Direct Repair.",
           "evidence_tier": "T2",
           "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/RF1/71c406df-49e6-4f04-8ffa-2fe5cf660011_RF1101_IM.pdf",
-          "verified_date": "2026-09-23",
+          "verified_date": "2026-12-10",
           "reverify_days": 180,
-          "stale_after": "2027-03-22",
+          "stale_after": "2027-06-08",
           "is_stale": false
         },
         {
@@ -8273,20 +8294,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-23",
+          "verified_date": "2026-12-10",
           "reverify_days": 30,
-          "stale_after": "2026-10-23",
-          "is_stale": true
+          "stale_after": "2027-01-09",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "The exact product page displays Makita 1 Year-30 Day Warranty; the current general policy provides a one-year limited warranty against defects in workmanship and materials and a 30-day return or replacement guarantee, subject to published limitations.",
-          "display_value": "1-year general product limited warranty and 30-day return or replacement guarantee; current Makita terms apply.",
+          "raw_value": "Makita's current general-product warranty covers defects in workmanship and materials for one year from original purchase and may provide repair or replacement after inspection. Repairs made or attempted by others, normal wear and tear, abuse, misuse, improper maintenance or operation, and alterations are excluded. The current warranty page does not publish the previously recorded 30-day guarantee.",
+          "display_value": "1-year general-product limited warranty; normal wear, attempted repair, abuse, misuse, improper maintenance or operation, and alterations are excluded.",
           "evidence_tier": "T2",
           "source_url": "https://www.makitatools.com/service/warranty",
-          "verified_date": "2026-09-23",
-          "reverify_days": 180,
-          "stale_after": "2027-03-22",
+          "verified_date": "2026-12-10",
+          "reverify_days": 90,
+          "stale_after": "2027-03-10",
           "is_stale": false
         }
       ],
@@ -8295,26 +8316,26 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B00004YN3N?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-09-23"
+          "verified_date": "2026-12-10"
         }
       ],
       "repairability": {
         "product_id": 22,
         "parts_availability": "partial",
-        "parts_url": "https://cdn.makitatools.com/apps/cms/doc/prod/RF1/d592ab2b-3110-437b-b4b1-963239e0f331_RF1101_PB.pdf",
+        "parts_url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Nov%202026%20Parts%20Price%20List_2026_11_16_0956AM.xlsx",
         "repair_manual_available": 0,
         "repair_manual_url": "https://cdn.makitatools.com/apps/cms/doc/prod/RF1/71c406df-49e6-4f04-8ffa-2fe5cf660011_RF1101_IM.pdf",
         "serviceability": "user-serviceable",
         "ifixit_score": null,
-        "source_id": 109,
-        "verified_date": "2026-09-23"
+        "source_id": 447,
+        "verified_date": "2026-12-10"
       },
       "warranty": {
-        "warranty_length": "1-year general product limited warranty; 30-day return or replacement guarantee.",
-        "warranty_coverage": "Defects in workmanship and materials during the one-year period, with repair or replacement after inspection through a Makita Factory or Authorized Service Center.",
-        "warranty_exclusions": "Published exclusions include attempted third-party repair, normal wear, abuse, misuse, improper maintenance, and alteration; current terms and jurisdictional rights control.",
+        "warranty_length": "1-year general-product limited warranty.",
+        "warranty_coverage": "Defects in workmanship and materials from the date of original purchase; Makita may repair or replace after inspection.",
+        "warranty_exclusions": "Repairs made or attempted by others, normal wear and tear, abuse, misuse, improper maintenance or operation, and alterations are excluded; current Makita terms apply.",
         "source_url": "https://www.makitatools.com/service/warranty",
-        "verified_date": "2026-09-23"
+        "verified_date": "2026-12-10"
       },
       "cost_per_year": null
     },
@@ -8347,7 +8368,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-08",
+          "retrieved_date": "2026-12-10",
           "purpose": "current corded-tool warranty term and exclusions"
         },
         {
@@ -11457,14 +11478,6 @@
   ],
   "freshness_queue": [
     {
-      "slug": "makita-rf1101",
-      "field_name": "street_price",
-      "verified_date": "2026-09-23",
-      "reverify_days": 30,
-      "stale_after": "2026-10-23",
-      "is_stale": true
-    },
-    {
       "slug": "bosch-gkf125cen",
       "field_name": "street_price",
       "verified_date": "2026-09-24",
@@ -12145,6 +12158,22 @@
       "is_stale": false
     },
     {
+      "slug": "makita-rf1101",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-10",
+      "reverify_days": 30,
+      "stale_after": "2027-01-09",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-rf1101",
+      "field_name": "street_price",
+      "verified_date": "2026-12-10",
+      "reverify_days": 30,
+      "stale_after": "2027-01-09",
+      "is_stale": false
+    },
+    {
       "slug": "grizzly-g0548zp",
       "field_name": "annual_maintenance_cost",
       "verified_date": "2026-10-12",
@@ -12642,58 +12671,10 @@
     },
     {
       "slug": "makita-rf1101",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-09-23",
-      "reverify_days": 180,
-      "stale_after": "2027-03-22",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-rf1101",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-09-23",
-      "reverify_days": 180,
-      "stale_after": "2027-03-22",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-rf1101",
-      "field_name": "identity",
-      "verified_date": "2026-09-23",
-      "reverify_days": 180,
-      "stale_after": "2027-03-22",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-rf1101",
-      "field_name": "parts_availability",
-      "verified_date": "2026-09-23",
-      "reverify_days": 180,
-      "stale_after": "2027-03-22",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-rf1101",
-      "field_name": "repair_manual",
-      "verified_date": "2026-09-23",
-      "reverify_days": 180,
-      "stale_after": "2027-03-22",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-rf1101",
-      "field_name": "serviceability",
-      "verified_date": "2026-09-23",
-      "reverify_days": 180,
-      "stale_after": "2027-03-22",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-rf1101",
       "field_name": "warranty",
-      "verified_date": "2026-09-23",
-      "reverify_days": 180,
-      "stale_after": "2027-03-22",
+      "verified_date": "2026-12-10",
+      "reverify_days": 90,
+      "stale_after": "2027-03-10",
       "is_stale": false
     },
     {
@@ -14649,6 +14630,38 @@
       "is_stale": false
     },
     {
+      "slug": "makita-rf1101",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-10",
+      "reverify_days": 180,
+      "stale_after": "2027-06-08",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-rf1101",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-10",
+      "reverify_days": 180,
+      "stale_after": "2027-06-08",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-rf1101",
+      "field_name": "identity",
+      "verified_date": "2026-12-10",
+      "reverify_days": 180,
+      "stale_after": "2027-06-08",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-rf1101",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-10",
+      "reverify_days": 180,
+      "stale_after": "2027-06-08",
+      "is_stale": false
+    },
+    {
       "slug": "makita-xfd14z",
       "field_name": "repair_manual",
       "verified_date": "2026-11-21",
@@ -14798,6 +14811,14 @@
       "verified_date": "2026-12-08",
       "reverify_days": 365,
       "stale_after": "2027-12-08",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-rf1101",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-10",
+      "reverify_days": 365,
+      "stale_after": "2027-12-10",
       "is_stale": false
     }
   ]
