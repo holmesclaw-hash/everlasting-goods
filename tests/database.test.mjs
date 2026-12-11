@@ -30,7 +30,7 @@ test("generated database is synchronized to the tracked SQLite source", async ()
 
 test("database generation is deterministic for a fixed migration", async () => {
   const generated = await loadGeneratedDatabase();
-  assert.equal(generated.generated_at, "2026-12-10T00:00:00.000Z");
+  assert.equal(generated.generated_at, "2026-12-11T00:00:00.000Z");
 });
 
 test("category one contains at least fifteen publishable T1 or T2 tool records", async () => {
@@ -221,7 +221,7 @@ test("affiliate destinations are exact-model Amazon links for every published re
       : product.slug === "milwaukee-2904-20"
         ? "2026-09-25"
       : product.slug === "bosch-gkf125cen"
-        ? "2026-09-24"
+        ? "2026-12-11"
       : product.slug === "dewalt-dcs7485b"
         ? "2026-09-29"
       : product.slug === "sawstop-cns175-tgp236"

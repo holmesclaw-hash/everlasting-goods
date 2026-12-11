@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "79cf8b09dab8ad37087221bc63878e703b82870a1dbdf297ef8b038b17e1e7f7",
-  "generated_at": "2026-12-10T00:00:00.000Z",
+  "database_sha256": "cfb282fe911d0f875a7cfff845ec9f013ab92d53bb6d34d7a56860cf995d108e",
+  "generated_at": "2026-12-11T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -1416,9 +1416,9 @@
       "sources": [
         {
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
-          "title": "Bosch current portable and benchtop power-tool warranty",
+          "title": "Bosch current corded-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-06",
+          "retrieved_date": "2026-12-11",
           "purpose": "current 18V tool and battery warranty terms, exclusions, and service route"
         },
         {
@@ -1609,9 +1609,9 @@
       "sources": [
         {
           "url": "https://www.boschtools.com/us/en/service/service-and-support-programs",
-          "title": "Bosch current MaxVantagePRO service program",
+          "title": "Bosch current service and support programs",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-05",
+          "retrieved_date": "2026-12-11",
           "purpose": "current Bosch MaxVantagePRO factory-service process, inspection, cleaning, lubrication, testing, replacement boundary, and one-year repair warranty"
         },
         {
@@ -1630,9 +1630,9 @@
         },
         {
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
-          "title": "Bosch current portable and benchtop power-tool warranty",
+          "title": "Bosch current corded-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-06",
+          "retrieved_date": "2026-12-11",
           "purpose": "current five-year 18V tool warranty, original-end-user requirement, normal-wear boundary, claim process, and repair exclusions"
         },
         {
@@ -2565,7 +2565,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-11",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -6754,7 +6754,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-11",
           "purpose": "current public recall-dataset check; no LS0816F text match found, which is not safety clearance"
         },
         {
@@ -6989,7 +6989,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-11",
           "purpose": "current public recall-dataset check; no LS1219L text match found, which is not safety clearance"
         },
         {
@@ -7361,71 +7361,106 @@
       "sku": "0601628010",
       "category": "routers",
       "category_group": "tools-shop",
-      "variant_notes": "Standalone fixed-base GKF125CEN package with GKF125CE motor, PR101 base, 1/4-inch self-releasing collet, and collet wrench. Evidence from the GKF125CEK fixed-base kit and GKF125CEPK combination kit is not transferred to this record.",
+      "variant_notes": "GKF125CEN is the standalone U.S. fixed-base package with the GKF125CE motor, PR101 aluminum base, 1/4-inch self-releasing collet, and collet wrench. Evidence from the GKF125CEK fixed-base kit and GKF125CEPK combination kit is not transferred to this record.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Bosch documentation establishes exact identity, an official operating and maintenance manual, an exact spare-parts route keyed to service number 3601F28110, current replacement-parts support, and a one-year corded-tool warranty. One exact-model owner reports liking the router after three years; another described a very lightly used example after a few home-DIY projects. These reports are anecdotal and do not establish representative service life, so expected lifespan and a buy or repair recommendation remain unverified.",
+      "recommendation_reasoning": "Bosch currently identifies GKF125CEN, order number 0601628010, as a corded fixed-base palm-router package with the GKF125CE motor, PR101 aluminum base, 1/4-inch self-releasing collet, and wrench. The 7-amp, 1.25-maximum-horsepower motor runs from 16,000 to 35,000 RPM and includes soft start, Constant Response circuitry, and separate power and speed controls. The product page still links service number 3601F28110 to an obsolete route that returned HTTP 404, but a current Bosch service-number search resolves to a GKF125CE motor catalog. Its December 11, 2026 API snapshot exposed 42 line items representing 37 unique identifiers. Every row was cart-enabled, 41 reported a positive stock level, and the power-supply cord reported zero stock; listed assemblies included the base, electronic assembly, armature, field, housing, bearings, switch, speed governor, brush holders, collet-area hardware, and fasteners. This is a volatile dated catalog snapshot, not proof of successful checkout, compatibility with every production revision, or future supply. The manual documents collet cleaning, carbon-brush inspection every two to six months, cleaning, and bearing replacement when noisy, while routing tool service and power-cord work to Bosch Factory or Authorized Service. Bosch's current MaxVantagePRO page links an August 7, 2024 rate sheet that lists GKF125CE at a $97 ceiling; this is not a current individualized quote and does not establish shipping, tax, turnaround, replacement availability, or the economics of every failure. Current corded-tool warranty terms provide one year from purchase to the original purchaser for defects in material or workmanship, subject to misuse, careless handling, unauthorized-repair, accessory, prepaid-return, and other published boundaries; California residents receive the later of purchase or delivery as the start date when applicable. Exact-listing owner evidence is mixed and anecdotal: one owner described the router as great after five to six years, another reported that it stopped powering on under two years, and another reported two switch replacements in about a year and a half. These reports do not establish representative service life or failure rate. The 10,157-row CPSC downloadable listing, current through November 25, 2026, returned no exact GKF125CEN, GKF125CE, 3601F28110, 0601628010, or B01AX4A95S text match; that bounded result is not safety clearance. Amazon returned an exact GKF125CEN destination at B01AX4A95S, but no Amazon price, rating, or availability is published. Expected service life, representative failure rate, annual maintenance cost, current street price, complete repair economics, and a Buy-It-for-Life recommendation remain not yet verified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": null,
+      "expected_service_life_basis": "Not yet verified. Exact-listing owner evidence includes one positive five-to-six-year report, one stopped-powering-on report under two years, and one report of two switch replacements in about a year and a half rather than controlled workload, complete repair history, or representative sampling.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-09-24",
+      "last_reviewed_date": "2026-12-11",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
-          "url": "https://www.boschtools.com/us/en/service/replacement-parts",
-          "title": "Bosch replacement-parts support",
+          "url": "https://ocsmedia.boschtools.com/binary/manualsmedia/o200941v2_2610052572_0918_GKF125CE.pdf",
+          "title": "Bosch GKF125CE operating and safety manual",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-24",
-          "purpose": "current Bosch original-parts ordering path"
+          "retrieved_date": "2026-12-11",
+          "purpose": "GKF125CE-family operation, collet care, carbon-brush inspection, bearing, cleaning, and authorized-service boundaries; exact GKF125CEN included-accessory table"
         },
         {
-          "url": "https://www.boschtools.com/us/en/service/product-warranty",
-          "title": "Bosch current portable and benchtop power-tool warranty",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-12-06",
-          "purpose": "current corded portable power-tool warranty terms"
+          "url": "https://toolup.com/products/bosch-gkf125cen-colt-1-25-hp-max-variable-speed-palm-router-1",
+          "title": "GKF125CEN five-to-six-year owner report",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-11",
+          "purpose": "anecdotal exact-listing owner report describing the router as great after five to six years"
         },
         {
-          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/gkf125cen-3601F28110",
-          "title": "Bosch GKF125CEN exact spare-parts route",
+          "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
+          "title": "CPSC recall listing CSV",
+          "source_type": "first-party",
+          "retrieved_date": "2026-12-11",
+          "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
+        },
+        {
+          "url": "https://www.boschtools.com/us/en/service/service-and-support-programs",
+          "title": "Bosch current service and support programs",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-24",
-          "purpose": "exact-model spare-parts route; temporarily unavailable at retrieval"
+          "retrieved_date": "2026-12-11",
+          "purpose": "current MaxVantagePRO program description and repair-or-replace boundary"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B01AX4A95S",
+          "title": "Amazon exact Bosch GKF125CEN destination",
+          "source_type": "other",
+          "retrieved_date": "2026-12-11",
+          "purpose": "current exact GKF125CEN commercial destination; no price, rating, or availability claim"
         },
         {
           "url": "https://www.boschtools.com/us/en/products/gkf125cen-0601628010",
           "title": "Bosch GKF125CEN official product page",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-24",
-          "purpose": "identity, standalone package, construction, and exact service identifier"
+          "retrieved_date": "2026-12-11",
+          "purpose": "current exact-package identity, order number, specifications, included PR101 base, and manufacturer-linked service number 3601F28110"
         },
         {
-          "url": "https://www.reddit.com/r/Tools/comments/gwrtmo/bosch_resale_value/",
-          "title": "Light-use Bosch GKF125CEN owner report",
-          "source_type": "owner-report",
-          "retrieved_date": "2026-09-24",
-          "purpose": "light-use exact-model owner evidence without duration"
-        },
-        {
-          "url": "https://ocsmedia.boschtools.com/binary/manualsmedia/o200941v2_2610052572_0918_GKF125CE.pdf",
-          "title": "Bosch GKF125CE operating and safety manual",
+          "url": "https://www.boschtools.com/us/en/service/product-warranty",
+          "title": "Bosch current corded-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-24",
-          "purpose": "operating, collet-care, brush-inspection, bearing, and authorized-service boundaries"
+          "retrieved_date": "2026-12-11",
+          "purpose": "current one-year corded portable power-tool warranty, original-purchaser boundary, exclusions, and prepaid-return claim requirement"
         },
         {
-          "url": "https://www.reddit.com/r/BeginnerWoodWorking/comments/1oucjav/router_choice/",
-          "title": "Three-year Bosch GKF125CEN owner report",
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/motor-gkf125ce-3601F28110",
+          "title": "Bosch GKF125CE motor spare-parts catalog for service number 3601F28110",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-11",
+          "purpose": "current service-number 3601F28110 catalog route for the GKF125CE motor and PR101 fixed-base assembly"
+        },
+        {
+          "url": "https://www.boschtools.com/us/media/service/after_sales_service/service_and_support_programs/mvp_update080724.pdf",
+          "title": "Bosch MaxVantagePRO rate sheet effective August 7 2024",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-11",
+          "purpose": "current support page-linked rate sheet dated August 7 2024 listing GKF125CE at a $97 MaxVantagePRO ceiling; not a current individualized quote"
+        },
+        {
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/api/product/explosionDiagram/24475",
+          "title": "Bosch GKF125CE explosion-diagram and spare-parts API",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-11",
+          "purpose": "dated exact service-number snapshot with 42 line items, 37 unique identifiers, cart controls, and reported stock levels"
+        },
+        {
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/gkf125cen-3601F28110",
+          "title": "Bosch manufacturer-linked GKF125CEN spare-parts route returning HTTP 404",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-11",
+          "purpose": "manufacturer-linked exact-package route returned HTTP 404 on December 11 2026 and is not treated as current component evidence"
+        },
+        {
+          "url": "https://www.lowes.com/pd/Bosch-Colt-1-25-HP-Max-Variable-Speed-Palm-Router/5000026027",
+          "title": "GKF125CEN mixed owner reports",
           "source_type": "owner-report",
-          "retrieved_date": "2026-09-24",
-          "purpose": "three-year exact-model owner evidence"
+          "retrieved_date": "2026-12-11",
+          "purpose": "manufacturer-syndicated exact-listing owner reports including stopped powering on under two years and two switch replacements in about a year and a half"
         }
       ],
       "fields": [
@@ -7435,9 +7470,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-24",
+          "verified_date": "2026-12-11",
           "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "stale_after": "2027-06-09",
           "is_stale": false
         },
         {
@@ -7446,53 +7481,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-24",
+          "verified_date": "2026-12-11",
           "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "stale_after": "2027-06-09",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "GKF125CEN order number 0601628010 is a 120V corded fixed-base palm router with a 7.0-amp 1.25 maximum-horsepower motor, 16,000 to 35,000 RPM variable speed, aluminum PR101 base, and 1/4-inch collet.",
-          "display_value": "Corded fixed-base 1.25 HP maximum palm router with 16,000–35,000 RPM variable speed and a 1/4-inch collet.",
+          "raw_value": "GKF125CEN, order number 0601628010, is the standalone U.S. fixed-base package containing the GKF125CE motor, PR101 aluminum base, 1/4-inch self-releasing collet, and collet wrench. Bosch lists a 7-amp, 1.25-maximum-horsepower motor, 16,000 to 35,000 RPM variable speed, soft start, Constant Response circuitry, separate power and speed controls, and a 4.4-pound package weight.",
+          "display_value": "GKF125CEN fixed-base package: 7-amp, 1.25 HP maximum motor, 16,000-35,000 RPM variable speed, PR101 aluminum base, and 1/4-inch collet.",
           "evidence_tier": "T2",
           "source_url": "https://www.boschtools.com/us/en/products/gkf125cen-0601628010",
-          "verified_date": "2026-09-24",
+          "verified_date": "2026-12-11",
           "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "stale_after": "2027-06-09",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "Bosch links GKF125CEN service identifier 3601F28110 to an exact spare-parts route and maintains a current original replacement-parts ordering program. The exact catalog returned a maintenance page at retrieval, so individual component availability was not verified.",
-          "display_value": "Partial: exact 3601F28110 spare-parts route is linked, but the catalog was temporarily unavailable and individual component availability is unverified.",
+          "raw_value": "Bosch's current service-number 3601F28110 catalog API exposes 42 line items representing 37 unique identifiers. All 42 rows are cart-enabled; 41 report positive stock levels and the power-supply cord reports zero stock. Listed parts include the PR101 base, base plate, electronic assembly, armature, field, motor housing, bearings, bearing flange, switch, speed governor, brush holders, edge guide, cord, and hardware. The product page's older exact-package route returned HTTP 404. This is a volatile dated snapshot and does not prove successful checkout, every production-revision compatibility, or future supply.",
+          "display_value": "Partial: current 3601F28110 data has 42 rows and 37 unique identifiers; all 42 are cart-enabled, 41 show positive stock, and the power cord shows zero. This dated snapshot is not future-supply proof.",
           "evidence_tier": "T2",
-          "source_url": "https://www.boschtools.com/us/en/products/gkf125cen-0601628010",
-          "verified_date": "2026-09-24",
-          "reverify_days": 90,
-          "stale_after": "2026-12-23",
+          "source_url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/api/product/explosionDiagram/24475",
+          "verified_date": "2026-12-11",
+          "reverify_days": 30,
+          "stale_after": "2027-01-10",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "Bosch publishes an exact GKF125CE-family operating, safety, and maintenance manual that names GKF125CEN in its included-accessory table. It documents collet cleaning and brush inspection but recommends that all tool service be performed by a Bosch Factory Service Center or Authorized Bosch Service Station.",
-          "display_value": "Official operating and maintenance manual is available; it is not an owner-repair manual.",
+          "raw_value": "Bosch publishes a GKF125CE-family operating, safety, and maintenance manual that identifies the PR101 fixed base and names GKF125CEN in the included-accessory table. It documents collet care, carbon-brush inspection, cleaning, bearings, operation, and accessory setup. It is not an owner-repair manual and recommends Bosch Factory or Authorized Service for tool service.",
+          "display_value": "Official operating and maintenance manual documents collet care and brush inspection; it is not an owner-repair manual.",
           "evidence_tier": "T2",
           "source_url": "https://ocsmedia.boschtools.com/binary/manualsmedia/o200941v2_2610052572_0918_GKF125CE.pdf",
-          "verified_date": "2026-09-24",
-          "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "verified_date": "2026-12-11",
+          "reverify_days": 365,
+          "stale_after": "2027-12-11",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "The manual documents collet cleaning and examination of carbon brushes every two to six months. It recommends Bosch Factory or Authorized Service for tool service and immediate bearing replacement when noisy, so internal repair is not characterized as owner-serviceable.",
-          "display_value": "Shop-serviceable: owner collet care and brush inspection are documented; internal work is directed to authorized service.",
+          "raw_value": "Owners can clean the collet and taper, keep ventilation openings and switch levers clean, inspect carbon brushes every two to six months, and replace worn collets. Bosch routes tool service, power-cord work, and noisy-bearing replacement to Factory or Authorized Service. The current MaxVantagePRO page links a rate sheet effective August 7, 2024 that lists GKF125CE at a $97 ceiling, but it is not a current individualized quote and replacement is subject to availability.",
+          "display_value": "Owner collet care and brush inspection are documented; internal work routes to authorized service, while MaxVantagePRO links a dated GKF125CE repair ceiling.",
           "evidence_tier": "T2",
           "source_url": "https://ocsmedia.boschtools.com/binary/manualsmedia/o200941v2_2610052572_0918_GKF125CE.pdf",
-          "verified_date": "2026-09-24",
+          "verified_date": "2026-12-11",
           "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "stale_after": "2027-06-09",
           "is_stale": false
         },
         {
@@ -7501,20 +7536,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-24",
+          "verified_date": "2026-12-11",
           "reverify_days": 30,
-          "stale_after": "2026-10-24",
-          "is_stale": true
+          "stale_after": "2027-01-10",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "Bosch currently warrants corded portable power tools to the original purchaser against defects in material or workmanship for one year from purchase, with repair or replacement through Bosch or an authorized service station and published exclusions.",
-          "display_value": "1-year limited warranty for Bosch corded portable power tools; current Bosch terms apply.",
+          "raw_value": "Bosch warrants corded portable power tools to the original purchaser for one year from purchase against defects in material or workmanship, with repair or replacement of qualifying parts without charge. Misuse, careless handling, repair by anyone other than Bosch or an Authorized Service Station, and accessory items including router bits are excluded. The complete tool must be returned transportation prepaid. For qualifying California purchases on or after July 1, 2023, the start date is the later of purchase or delivery.",
+          "display_value": "1-year limited warranty for the original purchaser; misuse, careless handling, unauthorized repair, and accessories are excluded, and current Bosch claim terms apply.",
           "evidence_tier": "T2",
           "source_url": "https://www.boschtools.com/us/en/service/product-warranty",
-          "verified_date": "2026-09-24",
-          "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "verified_date": "2026-12-11",
+          "reverify_days": 90,
+          "stale_after": "2027-03-11",
           "is_stale": false
         }
       ],
@@ -7523,26 +7558,26 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B01AX4A95S?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-09-24"
+          "verified_date": "2026-12-11"
         }
       ],
       "repairability": {
         "product_id": 25,
         "parts_availability": "partial",
-        "parts_url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/gkf125cen-3601F28110",
+        "parts_url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/motor-gkf125ce-3601F28110",
         "repair_manual_available": 0,
         "repair_manual_url": "https://ocsmedia.boschtools.com/binary/manualsmedia/o200941v2_2610052572_0918_GKF125CE.pdf",
         "serviceability": "shop-serviceable",
         "ifixit_score": null,
-        "source_id": 125,
-        "verified_date": "2026-09-24"
+        "source_id": 516,
+        "verified_date": "2026-12-11"
       },
       "warranty": {
         "warranty_length": "1-year limited warranty for corded portable power tools.",
-        "warranty_coverage": "Repair or replacement of parts defective in material or workmanship for the original purchaser during the one-year period.",
-        "warranty_exclusions": "Published terms exclude misuse, careless handling, improper third-party repair, accessories, and consequential damages; current terms and jurisdictional rights control.",
+        "warranty_coverage": "Repair or replacement without charge for defects in material or workmanship for the original purchaser during the one-year period.",
+        "warranty_exclusions": "Misuse, careless handling, repair by anyone other than Bosch or an authorized service station, accessory items, and current Bosch terms apply.",
         "source_url": "https://www.boschtools.com/us/en/service/product-warranty",
-        "verified_date": "2026-09-24"
+        "verified_date": "2026-12-11"
       },
       "cost_per_year": null
     },
@@ -7580,9 +7615,9 @@
         },
         {
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
-          "title": "Bosch current portable and benchtop power-tool warranty",
+          "title": "Bosch current corded-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-06",
+          "retrieved_date": "2026-12-11",
           "purpose": "current corded portable power-tool warranty terms"
         },
         {
@@ -8168,7 +8203,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-11",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -9604,9 +9639,9 @@
         },
         {
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
-          "title": "Bosch current portable and benchtop power-tool warranty",
+          "title": "Bosch current corded-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-06",
+          "retrieved_date": "2026-12-11",
           "purpose": "current one-year portable and benchtop power-tool warranty, original-purchaser requirement, claim process, and accessory exclusions"
         },
         {
@@ -11478,14 +11513,6 @@
   ],
   "freshness_queue": [
     {
-      "slug": "bosch-gkf125cen",
-      "field_name": "street_price",
-      "verified_date": "2026-09-24",
-      "reverify_days": 30,
-      "stale_after": "2026-10-24",
-      "is_stale": true
-    },
-    {
       "slug": "bosch-pr20evs",
       "field_name": "street_price",
       "verified_date": "2026-09-24",
@@ -11803,14 +11830,6 @@
       "verified_date": "2026-11-22",
       "reverify_days": 30,
       "stale_after": "2026-12-22",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-gkf125cen",
-      "field_name": "parts_availability",
-      "verified_date": "2026-09-24",
-      "reverify_days": 90,
-      "stale_after": "2026-12-23",
       "is_stale": false
     },
     {
@@ -12171,6 +12190,22 @@
       "verified_date": "2026-12-10",
       "reverify_days": 30,
       "stale_after": "2027-01-09",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-gkf125cen",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-11",
+      "reverify_days": 30,
+      "stale_after": "2027-01-10",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-gkf125cen",
+      "field_name": "street_price",
+      "verified_date": "2026-12-11",
+      "reverify_days": 30,
+      "stale_after": "2027-01-10",
       "is_stale": false
     },
     {
@@ -12679,50 +12714,10 @@
     },
     {
       "slug": "bosch-gkf125cen",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-gkf125cen",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-gkf125cen",
-      "field_name": "identity",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-gkf125cen",
-      "field_name": "repair_manual",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-gkf125cen",
-      "field_name": "serviceability",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-gkf125cen",
       "field_name": "warranty",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
+      "verified_date": "2026-12-11",
+      "reverify_days": 90,
+      "stale_after": "2027-03-11",
       "is_stale": false
     },
     {
@@ -14662,6 +14657,38 @@
       "is_stale": false
     },
     {
+      "slug": "bosch-gkf125cen",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-11",
+      "reverify_days": 180,
+      "stale_after": "2027-06-09",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-gkf125cen",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-11",
+      "reverify_days": 180,
+      "stale_after": "2027-06-09",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-gkf125cen",
+      "field_name": "identity",
+      "verified_date": "2026-12-11",
+      "reverify_days": 180,
+      "stale_after": "2027-06-09",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-gkf125cen",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-11",
+      "reverify_days": 180,
+      "stale_after": "2027-06-09",
+      "is_stale": false
+    },
+    {
       "slug": "makita-xfd14z",
       "field_name": "repair_manual",
       "verified_date": "2026-11-21",
@@ -14819,6 +14846,14 @@
       "verified_date": "2026-12-10",
       "reverify_days": 365,
       "stale_after": "2027-12-10",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-gkf125cen",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-11",
+      "reverify_days": 365,
+      "stale_after": "2027-12-11",
       "is_stale": false
     }
   ]
