@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "2a031b2edd141d2617d31dff69ba61f6b54f17b37045638f83ad35efa20a421f",
-  "generated_at": "2026-12-12T00:00:00.000Z",
+  "database_sha256": "27356cf1bb2add7d92f9dadca6a218b3580ee91e48e6bb4940a26a31c8b3f9f0",
+  "generated_at": "2026-12-13T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -267,7 +267,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current one-year general-product warranty and exclusions"
         },
         {
@@ -446,7 +446,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -495,7 +495,7 @@
           "url": "https://www.makitatools.com/service/directrepair",
           "title": "Makita Direct Repair",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "factory repair path and 100-pound packaged-shipment limit"
         },
         {
@@ -2565,7 +2565,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-13",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -2993,7 +2993,7 @@
           "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Nov%202026%20Parts%20Price%20List_2026_11_16_0956AM.xlsx",
           "title": "Makita USA parts price list effective November 16 2026",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "November 2026 manufacturer parts-list entries and alternate-part chains for breakdown components"
         },
         {
@@ -3021,7 +3021,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current Makita lithium-ion tool warranty term and exclusions"
         },
         {
@@ -3221,7 +3221,7 @@
           "url": "https://www.makitatools.com/service/directrepair",
           "title": "Makita Direct Repair",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current direct-repair route with free inbound FedEx shipping, factory technicians, warranty handling, and estimate option for non-warranty repairs"
         },
         {
@@ -3242,7 +3242,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current three-year lithium-ion tool warranty, repair-or-replace remedy, and published exclusions"
         },
         {
@@ -5519,7 +5519,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current general-product one-year coverage, authorized-service path, and published limitations and exclusions"
         },
         {
@@ -5670,64 +5670,99 @@
       "sku": "XCV11Z",
       "category": "dust-extractors",
       "category_group": "tools-shop",
-      "variant_notes": "Standalone XCV11Z tool-only package with flexible hose, wide nozzle, crevice nozzle, HEPA filter, and pre-filter. Battery, charger, and shoulder strap are not included. Evidence from the XCV11T two-battery kit and ADCV11Z Outdoor Adventure variant is not transferred to this record.",
+      "variant_notes": "XCV11Z is the standalone U.S. 18V LXT tool-only package with a round wet/dry HEPA filter, pre-filter set, upholstery nozzle, crevice nozzle, and 1-inch by 6.5-foot anti-static hose. Battery, charger, and shoulder strap are not included. Evidence from the XCV11T two-battery kit and ADCV11Z Outdoor Adventure variant is not transferred to this record.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Makita documentation establishes exact tool-only identity, owner filter and tank maintenance, an exact parts breakdown with numbered components, factory and authorized service routes, and a three-year lithium-ion tool warranty. Exact-model owner reports conflict: one reports six years of frequent use and useful planer collection while acknowledging limited saw extraction, another reports years of hard use without complaint, and the thread author returned the unit immediately because of poor suction. These reports are anecdotal and do not establish representative service life or performance, so expected lifespan and a buy or repair recommendation remain unverified.",
+      "recommendation_reasoning": "Makita currently identifies XCV11Z as an 18V LXT brushless two-gallon HEPA portable wet/dry dust extractor and vacuum sold as a tool-only package. The product page lists 57 CFM, 27 inches of water lift, and up to 60 minutes of run time with a separately sold 5.0Ah BL1850B battery. The exact package includes a round wet/dry HEPA filter, pre-filter set, upholstery nozzle, crevice nozzle, and 1-inch by 6.5-foot anti-static hose; battery, charger, and shoulder strap are not included. The exact four-page parts breakdown dated January 2019 contains 44 unique extracted part identifiers covering the controller, indicator circuit, switch, stator, rotor, fan, housings, seals, filter, tank, hose, and nozzles. Makita USA's parts price list effective November 16, 2026 contains 37 of those identifiers: 36 are categorized REG, one is categorized OPE, none is marked discontinued, and seven are absent. REG and OPE are catalog categories, not stock states. The workbook is a dated catalog and price-list snapshot, not proof of live inventory, successful checkout, production-revision compatibility, or future supply. The manual tells owners to empty the tank at least daily depending on dust volume, clean a clogged HEPA filter from time to time, wash it occasionally in water, dry it thoroughly in shade, and replace worn filters; it routes repairs and other maintenance or adjustment to Makita Authorized or Factory Service Centers. Direct Repair remains available with no user cost for covered warranty work and an estimate option for non-warranty repairs, but no XCV11Z-specific ceiling or complete repair economics are published. Current lithium-ion-tool warranty terms provide three years from original purchase against defects in workmanship and materials, with repair or replacement after inspection, subject to exclusions for repair attempts by others, normal wear, abuse, misuse, improper maintenance or operation, and alterations. Exact-model owner evidence remains mixed and anecdotal: one owner reported six years of use several times a week on different Makita tools, a truck driver reported almost three years without an issue, another owner reported about three years and continued frequent use while noting that the HEPA filter clogs fairly quickly in woodworking, and the first thread's author returned the unit after one use because suction was inadequate for that application. These reports do not establish representative service life, failure rate, or universal extraction performance. The 10,157-row CPSC downloadable recall listing, current through November 25, 2026, returned no exact XCV11Z, XCV11, or B07M8JTDNS text match; that bounded search is not safety clearance. Amazon currently identifies ASIN B07M8JTDNS as the exact XCV11Z tool-only package, but this record publishes no Amazon price, rating, seller, or availability claim. Expected service life, representative failure rate, annual maintenance cost, complete repair economics, current street price, and a Buy-It-for-Life recommendation remain not yet verified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": null,
+      "expected_service_life_basis": "Not yet verified. Accepted exact-model owner evidence includes individual reports at about three years, almost three years, and six years, plus an immediate return for inadequate suction; none supplies controlled workload, complete repair history, or representative sampling.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-09-24",
+      "last_reviewed_date": "2026-12-13",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
-          "url": "https://www.reddit.com/r/Makita/comments/1jhmkwv/bought_the_xcv11z_wetdry_vac_returned_it_less/",
-          "title": "Mixed exact-model Makita XCV11Z owner reports",
+          "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Nov%202026%20Parts%20Price%20List_2026_11_16_0956AM.xlsx",
+          "title": "Makita USA parts price list effective November 16 2026",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-13",
+          "purpose": "November 2026 comparison against the exact breakdown: 37 identifiers present, 36 categorized REG, one categorized OPE, none marked discontinued, and seven absent; not live-stock or checkout proof"
+        },
+        {
+          "url": "https://www.reddit.com/r/Makita/comments/1efx04r/owners_of_the_2_gallon_18v_vacuum_would_you/",
+          "title": "Makita XCV11Z three-year owner report and filter-clogging limitation",
           "source_type": "owner-report",
-          "retrieved_date": "2026-09-24",
-          "purpose": "conflicting exact-model owner evidence including six-year use and an immediate return"
+          "retrieved_date": "2026-12-13",
+          "purpose": "anecdotal exact-model three-year report noting frequent continued use and fairly quick HEPA clogging in woodworking"
         },
         {
-          "url": "https://www.makitatools.com/service/warranty",
-          "title": "Makita USA current warranty policy",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
-          "purpose": "current lithium-ion tool warranty terms"
+          "url": "https://www.reddit.com/r/Truckers/comments/1j49kl6/which_portable_vacuum_do_you_use/",
+          "title": "Makita XCV11Z truck-use report after almost three years",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-13",
+          "purpose": "anecdotal exact-model truck-use report after almost three years without an issue"
         },
         {
-          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/XCV/45b60f26-d035-407f-959f-112510220571_XCV11_PB_Breakdown_XCV11Z_01-19.pdf",
-          "title": "Makita XCV11Z parts breakdown",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-24",
-          "purpose": "exact-model exploded diagrams and numbered parts list"
+          "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
+          "title": "CPSC recall listing CSV",
+          "source_type": "first-party",
+          "retrieved_date": "2026-12-13",
+          "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
-          "url": "https://www.makitatools.com/service/service-centers",
-          "title": "Makita USA factory and authorized service-center page",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-11-21",
-          "purpose": "factory, authorized, and direct-repair service paths"
+          "url": "https://www.amazon.com/dp/B07M8JTDNS",
+          "title": "Amazon exact Makita XCV11Z destination",
+          "source_type": "other",
+          "retrieved_date": "2026-12-13",
+          "purpose": "current exact XCV11Z commercial destination; no price, rating, seller, or availability claim"
         },
         {
           "url": "https://www.makitatools.com/products/details/XCV11Z",
           "title": "Makita XCV11Z official product page",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-24",
-          "purpose": "identity, tool-only package, included accessories, and current specifications"
+          "retrieved_date": "2026-12-13",
+          "purpose": "current exact tool-only package identity, included accessories, performance specifications, and linked documentation"
+        },
+        {
+          "url": "https://www.makitatools.com/service/directrepair",
+          "title": "Makita Direct Repair",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-13",
+          "purpose": "current factory repair path, warranty-cost boundary, estimate option, and shipping limits"
+        },
+        {
+          "url": "https://www.makitatools.com/service/warranty",
+          "title": "Makita USA current warranty policy",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-13",
+          "purpose": "current three-year lithium-ion-tool warranty, repair-or-replace remedy, and exclusions"
+        },
+        {
+          "url": "https://cdn.makitatools.com/apps/cms/doc/prod/XCV/45b60f26-d035-407f-959f-112510220571_XCV11_PB_Breakdown_XCV11Z_01-19.pdf",
+          "title": "Makita XCV11Z parts breakdown dated January 2019",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-13",
+          "purpose": "exact-model four-page parts breakdown dated January 2019 with 44 unique extracted identifiers"
         },
         {
           "url": "https://cdn.makitatools.com/apps/cms/doc/prod/XCV/db17dbf5-e6dc-42f4-bed4-ee2ed457e129_XCV11_IM_885666A942_C6977.pdf",
           "title": "Makita XCV11 instruction manual",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-24",
-          "purpose": "owner maintenance, filter care, operating limits, and authorized-service boundary"
+          "retrieved_date": "2026-12-13",
+          "purpose": "exact-model operation, tank and HEPA-filter maintenance, operating limits, and authorized-service boundary"
+        },
+        {
+          "url": "https://www.reddit.com/r/Makita/comments/1jhmkwv/bought_the_xcv11z_wetdry_vac_returned_it_less/",
+          "title": "Mixed exact-model Makita XCV11Z owner reports including six-year use and an immediate return",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-13",
+          "purpose": "mixed anecdotal exact-model evidence including six years of several-times-weekly use and an immediate return for poor suction"
         }
       ],
       "fields": [
@@ -5737,9 +5772,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-24",
+          "verified_date": "2026-12-13",
           "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "stale_after": "2027-06-11",
           "is_stale": false
         },
         {
@@ -5748,53 +5783,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-24",
+          "verified_date": "2026-12-13",
           "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "stale_after": "2027-06-11",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "XCV11Z is an 18V LXT brushless cordless two-gallon HEPA portable wet/dry dust extractor and vacuum sold as a tool-only package. Makita specifies 57 CFM, 27 inches of water lift, and included hose, wide nozzle, crevice nozzle, HEPA filter, and pre-filter; battery and charger are not included.",
-          "display_value": "18V LXT brushless 2-gallon HEPA portable wet/dry vacuum, tool-only, with 57 CFM and 27-inch water lift.",
+          "raw_value": "XCV11Z is an 18V LXT brushless two-gallon HEPA portable wet/dry dust extractor and vacuum sold as a tool-only package. Makita lists 57 CFM, 27 inches of water lift, and up to 60 minutes of run time with a separately sold 5.0Ah BL1850B battery. The package includes a round wet/dry HEPA filter, pre-filter set, upholstery nozzle, crevice nozzle, and 1-inch by 6.5-foot anti-static hose; battery, charger, and shoulder strap are not included.",
+          "display_value": "18V LXT brushless 2-gallon HEPA wet/dry vacuum: 57 CFM, 27-inch water lift, tool-only, with filter, pre-filter, nozzles, and hose.",
           "evidence_tier": "T2",
           "source_url": "https://www.makitatools.com/products/details/XCV11Z",
-          "verified_date": "2026-09-24",
+          "verified_date": "2026-12-13",
           "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "stale_after": "2027-06-11",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "Makita publishes an exact XCV11Z parts breakdown with part numbers for the switch, controller, stator, rotor, fan, seals, filter, tank, hose, and nozzles. The current product page identifies filter and accessory part numbers, but individual internal repair-part orderability was not verified.",
-          "display_value": "Partial: exact XCV11Z parts breakdown and part numbers are published, but individual repair-part orderability is not verified.",
+          "raw_value": "The exact XCV11Z four-page parts breakdown dated January 2019 contains 44 unique extracted part identifiers. Makita USA's price list effective November 16, 2026 contains 37 of those identifiers: 36 are categorized REG, one is categorized OPE, none is marked discontinued, and seven are absent. REG and OPE are catalog categories rather than stock states. This dated workbook does not prove live inventory, successful checkout, compatibility with every production revision, or future supply.",
+          "display_value": "Partial: 44 breakdown identifiers; the November 2026 price list contains 37, with 36 REG, one OPE, none marked discontinued, and seven absent. This dated catalog is not live stock or future-supply proof.",
           "evidence_tier": "T2",
-          "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/XCV/45b60f26-d035-407f-959f-112510220571_XCV11_PB_Breakdown_XCV11Z_01-19.pdf",
-          "verified_date": "2026-09-24",
-          "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "source_url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Nov%202026%20Parts%20Price%20List_2026_11_16_0956AM.xlsx",
+          "verified_date": "2026-12-13",
+          "reverify_days": 30,
+          "stale_after": "2027-01-12",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "Makita publishes an exact XCV11 operating, safety, and maintenance manual. It documents tank emptying and HEPA filter removal, cleaning, washing, drying, and replacement, but directs repairs and other maintenance or adjustment to Makita Authorized or Factory Service Centers and is not an owner-repair manual.",
-          "display_value": "Official operating and maintenance manual is available; it is not an owner-repair manual.",
+          "raw_value": "Makita publishes an exact XCV11 operating, safety, and maintenance manual. It documents daily tank emptying depending on dust volume, periodic HEPA-filter cleaning, occasional water washing, thorough shade drying, and worn-filter replacement. It directs repairs and other maintenance or adjustment to Makita Authorized or Factory Service Centers and is not an owner-repair manual.",
+          "display_value": "Official manual covers tank and HEPA-filter maintenance; it is not an owner-repair manual.",
           "evidence_tier": "T2",
           "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/XCV/db17dbf5-e6dc-42f4-bed4-ee2ed457e129_XCV11_IM_885666A942_C6977.pdf",
-          "verified_date": "2026-09-24",
-          "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "verified_date": "2026-12-13",
+          "reverify_days": 365,
+          "stale_after": "2027-12-13",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "The manual documents owner tank emptying and HEPA filter cleaning and replacement. It directs internal repair and other maintenance or adjustment to Makita Authorized or Factory Service Centers, and Makita maintains current factory, authorized, and direct-repair routes.",
-          "display_value": "Owner maintenance covers the tank and filters; internal repair is directed to authorized service.",
+          "raw_value": "Owners can empty the tank at least daily depending on dust volume, clean and occasionally wash the HEPA filter, dry it thoroughly, and replace it when worn. Internal repairs and other maintenance or adjustment route to Makita Authorized or Factory Service Centers. Makita Direct Repair offers free shipping within its published limits, no user cost for covered warranty repairs, and an estimate option for non-warranty work.",
+          "display_value": "Owner care covers daily tank emptying and HEPA maintenance; internal repairs route to authorized service, with Makita Direct Repair available.",
           "evidence_tier": "T2",
           "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/XCV/db17dbf5-e6dc-42f4-bed4-ee2ed457e129_XCV11_IM_885666A942_C6977.pdf",
-          "verified_date": "2026-09-24",
+          "verified_date": "2026-12-13",
           "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "stale_after": "2027-06-11",
           "is_stale": false
         },
         {
@@ -5803,20 +5838,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-24",
+          "verified_date": "2026-12-13",
           "reverify_days": 30,
-          "stale_after": "2026-10-24",
-          "is_stale": true
+          "stale_after": "2027-01-12",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "Makita classifies XCV11Z as a lithium-ion tool and currently warrants lithium-ion tools against defects in workmanship and materials for three years from original purchase, subject to published limitations and exclusions.",
-          "display_value": "3-year limited warranty for Makita lithium-ion tools; current Makita terms apply.",
+          "raw_value": "Makita's current lithium-ion-tool warranty covers defects in workmanship and materials for three years from original purchase and provides repair or replacement after inspection when the trouble qualifies. Repairs made or attempted by others, normal wear and tear, abuse, misuse, improper maintenance or operation, and alterations are excluded.",
+          "display_value": "3-year limited warranty against defects; normal wear, misuse, unauthorized repair, improper maintenance or operation, and alterations are excluded.",
           "evidence_tier": "T2",
           "source_url": "https://www.makitatools.com/service/warranty",
-          "verified_date": "2026-09-24",
-          "reverify_days": 180,
-          "stale_after": "2027-03-23",
+          "verified_date": "2026-12-13",
+          "reverify_days": 90,
+          "stale_after": "2027-03-13",
           "is_stale": false
         }
       ],
@@ -5825,26 +5860,26 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B07M8JTDNS?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-09-24"
+          "verified_date": "2026-12-13"
         }
       ],
       "repairability": {
         "product_id": 24,
         "parts_availability": "partial",
-        "parts_url": "https://cdn.makitatools.com/apps/cms/doc/prod/XCV/45b60f26-d035-407f-959f-112510220571_XCV11_PB_Breakdown_XCV11Z_01-19.pdf",
+        "parts_url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Nov%202026%20Parts%20Price%20List_2026_11_16_0956AM.xlsx",
         "repair_manual_available": 0,
         "repair_manual_url": "https://cdn.makitatools.com/apps/cms/doc/prod/XCV/db17dbf5-e6dc-42f4-bed4-ee2ed457e129_XCV11_IM_885666A942_C6977.pdf",
         "serviceability": "shop-serviceable",
         "ifixit_score": null,
-        "source_id": 121,
-        "verified_date": "2026-09-24"
+        "source_id": 447,
+        "verified_date": "2026-12-13"
       },
       "warranty": {
         "warranty_length": "3-year limited warranty for Makita lithium-ion tools.",
-        "warranty_coverage": "Repair or replacement after inspection when trouble during the three-year period is caused by defective workmanship or material.",
-        "warranty_exclusions": "Published exclusions include third-party repair attempts, normal wear, abuse, misuse, improper maintenance, non-genuine batteries, and alteration; current terms and jurisdictional rights control.",
+        "warranty_coverage": "Repair or replacement without charge for defects in workmanship or materials during the three-year period from original purchase.",
+        "warranty_exclusions": "Repairs by others, normal wear, abuse, misuse, improper maintenance or operation, alterations, and current Makita terms apply.",
         "source_url": "https://www.makitatools.com/service/warranty",
-        "verified_date": "2026-09-24"
+        "verified_date": "2026-12-13"
       },
       "cost_per_year": null
     },
@@ -5884,7 +5919,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current lithium-ion tool, battery, and charger warranty terms"
         },
         {
@@ -6091,7 +6126,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current lithium-ion tool, battery, and charger warranty terms"
         },
         {
@@ -6533,7 +6568,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6575,7 +6610,7 @@
           "url": "https://www.makitatools.com/service/directrepair",
           "title": "Makita Direct Repair",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "general factory mail-in repair terms; exact-model eligibility was not independently confirmed"
         },
         {
@@ -6740,7 +6775,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6754,7 +6789,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-13",
           "purpose": "current public recall-dataset check; no LS0816F text match found, which is not safety clearance"
         },
         {
@@ -6796,7 +6831,7 @@
           "url": "https://www.makitatools.com/service/directrepair",
           "title": "Makita Direct Repair",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "factory mail-in repair path and current terms"
         }
       ],
@@ -6975,7 +7010,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current general-product warranty coverage and exclusions"
         },
         {
@@ -6989,7 +7024,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-13",
           "purpose": "current public recall-dataset check; no LS1219L text match found, which is not safety clearance"
         },
         {
@@ -7396,7 +7431,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-13",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -7631,7 +7666,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-13",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -8224,7 +8259,7 @@
           "url": "https://cdn.makitatools.com/apps/PriceManagement/upload/Nov%202026%20Parts%20Price%20List_2026_11_16_0956AM.xlsx",
           "title": "Makita USA parts price list effective November 16 2026",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "November 2026 comparison against the exact breakdown: 49 identifiers present, 44 unstarred, five marked discontinued, four of those with alternatives, and 16 absent; not live-stock or checkout proof"
         },
         {
@@ -8238,7 +8273,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-13",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -8259,14 +8294,14 @@
           "url": "https://www.makitatools.com/service/directrepair",
           "title": "Makita Direct Repair",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current factory repair path, estimate option, and warranty-cost boundary"
         },
         {
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current one-year general-product warranty and exclusions"
         },
         {
@@ -8438,7 +8473,7 @@
           "url": "https://www.makitatools.com/service/warranty",
           "title": "Makita USA current warranty policy",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-10",
+          "retrieved_date": "2026-12-13",
           "purpose": "current corded-tool warranty term and exclusions"
         },
         {
@@ -11548,14 +11583,6 @@
   ],
   "freshness_queue": [
     {
-      "slug": "makita-xcv11z",
-      "field_name": "street_price",
-      "verified_date": "2026-09-24",
-      "reverify_days": 30,
-      "stale_after": "2026-10-24",
-      "is_stale": true
-    },
-    {
       "slug": "milwaukee-2904-20",
       "field_name": "street_price",
       "verified_date": "2026-09-25",
@@ -12340,6 +12367,22 @@
       "is_stale": false
     },
     {
+      "slug": "makita-xcv11z",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-13",
+      "reverify_days": 30,
+      "stale_after": "2027-01-12",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xcv11z",
+      "field_name": "street_price",
+      "verified_date": "2026-12-13",
+      "reverify_days": 30,
+      "stale_after": "2027-01-12",
+      "is_stale": false
+    },
+    {
       "slug": "merkur-34c",
       "field_name": "annual_maintenance_cost",
       "verified_date": "2026-10-14",
@@ -12765,58 +12808,10 @@
     },
     {
       "slug": "makita-xcv11z",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xcv11z",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xcv11z",
-      "field_name": "identity",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xcv11z",
-      "field_name": "parts_availability",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xcv11z",
-      "field_name": "repair_manual",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xcv11z",
-      "field_name": "serviceability",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
-      "is_stale": false
-    },
-    {
-      "slug": "makita-xcv11z",
       "field_name": "warranty",
-      "verified_date": "2026-09-24",
-      "reverify_days": 180,
-      "stale_after": "2027-03-23",
+      "verified_date": "2026-12-13",
+      "reverify_days": 90,
+      "stale_after": "2027-03-13",
       "is_stale": false
     },
     {
@@ -14716,6 +14711,38 @@
       "is_stale": false
     },
     {
+      "slug": "makita-xcv11z",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-13",
+      "reverify_days": 180,
+      "stale_after": "2027-06-11",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xcv11z",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-13",
+      "reverify_days": 180,
+      "stale_after": "2027-06-11",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xcv11z",
+      "field_name": "identity",
+      "verified_date": "2026-12-13",
+      "reverify_days": 180,
+      "stale_after": "2027-06-11",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xcv11z",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-13",
+      "reverify_days": 180,
+      "stale_after": "2027-06-11",
+      "is_stale": false
+    },
+    {
       "slug": "makita-xfd14z",
       "field_name": "repair_manual",
       "verified_date": "2026-11-21",
@@ -14889,6 +14916,14 @@
       "verified_date": "2026-12-12",
       "reverify_days": 365,
       "stale_after": "2027-12-12",
+      "is_stale": false
+    },
+    {
+      "slug": "makita-xcv11z",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-13",
+      "reverify_days": 365,
+      "stale_after": "2027-12-13",
       "is_stale": false
     }
   ]
