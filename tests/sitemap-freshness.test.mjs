@@ -16,8 +16,8 @@ async function generatedProducts() {
 test("database discovery pages inherit the newest review date in their product scope", async () => {
   const products = await generatedProducts();
 
-  assert.equal(latestReviewDate(products), "2026-12-13");
-  assert.equal(latestCategoryReviewDate(products, "drill-drivers"), "2026-12-09");
+  assert.equal(latestReviewDate(products), "2026-12-14");
+  assert.equal(latestCategoryReviewDate(products, "drill-drivers"), "2026-12-14");
   assert.equal(latestCategoryReviewDate(products, "routers"), "2026-12-12");
   assert.equal(latestCategoryReviewDate(products, "dust-extractors"), "2026-12-13");
   assert.equal(latestCategoryReviewDate(products, "table-saws"), "2026-12-07");
