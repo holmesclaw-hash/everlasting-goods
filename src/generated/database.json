@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "ac99408a0279735d1e5d602911a214a8234a580b160ae3c57909bafa40df6250",
-  "generated_at": "2026-12-14T00:00:00.000Z",
+  "database_sha256": "e5e1eeccb6b4b7f2358a5ba148eaefe65f712cab77b56cf0ce5ee8d324de90e5",
+  "generated_at": "2026-12-15T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -1418,7 +1418,7 @@
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
           "title": "Bosch current corded-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-15",
           "purpose": "current 18V tool and battery warranty terms, exclusions, and service route"
         },
         {
@@ -1611,7 +1611,7 @@
           "url": "https://www.boschtools.com/us/en/service/service-and-support-programs",
           "title": "Bosch current service and support programs",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-15",
           "purpose": "current Bosch MaxVantagePRO factory-service process, inspection, cleaning, lubrication, testing, replacement boundary, and one-year repair warranty"
         },
         {
@@ -1632,7 +1632,7 @@
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
           "title": "Bosch current corded-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-15",
           "purpose": "current five-year 18V tool warranty, original-end-user requirement, normal-wear boundary, claim process, and repair exclusions"
         },
         {
@@ -2565,7 +2565,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-14",
+          "retrieved_date": "2026-12-15",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -3477,7 +3477,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-14",
+          "retrieved_date": "2026-12-15",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -5740,7 +5740,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-14",
+          "retrieved_date": "2026-12-15",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -6817,7 +6817,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-14",
+          "retrieved_date": "2026-12-15",
           "purpose": "current public recall-dataset check; no LS0816F text match found, which is not safety clearance"
         },
         {
@@ -7052,7 +7052,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-14",
+          "retrieved_date": "2026-12-15",
           "purpose": "current public recall-dataset check; no LS1219L text match found, which is not safety clearance"
         },
         {
@@ -7217,85 +7217,141 @@
       "sku": "1617EVSPK",
       "category": "routers",
       "category_group": "tools-shop",
-      "variant_notes": "Bosch identifies 1617EVSPK as the 2.25 HP variable-speed combination kit with fixed and plunge bases. The current catalog page displays part number 06016176A1; the 0601617577 value in the page URL is not presented as the current part number.",
+      "variant_notes": "Bosch identifies 1617EVSPK under current part number 06016176A1 as the U.S. 2.25 HP variable-speed combination kit with the 1617 EVS motor, RA1161 fixed base, RA1166 plunge base, 1/4-inch and 1/2-inch self-releasing collets, two wrenches, carrying case, chip shields, height-adjustment wrench, and table-mounting screws. Evidence from motor-only, alternate-base, and other package variants is not transferred beyond the included components.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Manufacturer documentation supports the exact fixed-base and plunge-base package, owner cleaning and bit or collet procedures, authorized service, a one-year limited warranty, and an exact-model spare-parts ordering entry. The current manufacturer-linked outbound parts catalog remains unavailable: it returned HTTP 404 on 2026-11-18, so individual component orderability remains unverified. In one exact-combo discussion, individual owners report about 15 to more than 20 years of use; another exact-model owner reported stiff plunge action on first use. These anecdotes do not establish representative service life or repair economics, so expected service life and a buy or repair recommendation remain unverified.",
+      "recommendation_reasoning": "Bosch currently identifies the 1617EVSPK, part number 06016176A1, as a 2.25 HP, 12-amp corded variable-speed router kit running from 8,000 to 25,000 RPM with the 1617 EVS motor, RA1161 fixed base, RA1166 plunge base, two collets, wrenches, carrying case, chip shields, height-adjustment wrench, and mounting screws. The product page's linked exact-package parts route returned HTTP 404, but the current Bosch catalog search resolves the included motor and both bases separately. Their December 15, 2026 API snapshots expose 106 rows representing 85 unique part numbers; every row is cart-enabled, 91 report positive stock, and 15 report zero stock. This is a volatile dated snapshot, not proof of successful checkout, compatibility with every production revision, complete kit coverage, or future supply. The manual documents collet cleaning, carbon-brush inspection every two to six months, bearing replacement after about 300 to 400 operating hours or every second brush change, gear lubrication at brush changes, and compressed-air cleaning while routing internal work to Bosch Factory or Authorized Service. Bosch's current support page links an August 7, 2024 rate sheet listing a $123 MaxVantagePRO ceiling for 1617EVS, $45 for RA1161, and $90 for RA1166, but no package-specific 1617EVSPK ceiling; the dated figures are not current individualized quotes and do not establish shipping, tax, turnaround, replacement availability, or complete repair economics. Current corded-tool warranty terms provide one year from purchase to the original purchaser for defects in material or workmanship, subject to misuse, careless handling, unauthorized repair, accessory, prepaid-return, and other published boundaries. Exact-combo owner evidence is mixed and anecdotal: one owner reported 15 years with the combo, another reported over 20 years, a third reported three units across 25 years without establishing any one unit's duration, and another exact-model owner reported stiff plunge action on first use. These reports do not establish representative service life, failure rate, annual maintenance cost, or repair economics. Expected service life, current street price, and a Buy-It-for-Life recommendation remain unverified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": null,
+      "expected_service_life_basis": "Not yet verified. Exact-combo anecdotes include one 15-year report, one over-20-year report, three units used across 25 years without individual-unit duration, and a separate first-use stiff-plunge report rather than controlled workload, complete repair histories, or representative sampling.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-11-18",
+      "last_reviewed_date": "2026-12-15",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
-          "url": "https://www.boschtools.com/us/en/service/product-warranty/",
-          "title": "Bosch warranty policy",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-26",
-          "purpose": "current Bosch corded-tool warranty terms"
+          "url": "https://www.reddit.com/r/woodworking/comments/1iudoea/good_purchase_bosch_router_1617evspk_combo/",
+          "title": "Bosch 1617EVSPK owner discussion with long-ownership reports",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-15",
+          "purpose": "anecdotal exact-combo reports describing one unit at 15 years, another over 20 years, and three units across 25 years"
         },
         {
-          "url": "https://www.boschtools.com/us/en/products/1617evspk-0601617577",
-          "title": "Bosch 1617EVSPK official product page",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-11-18",
-          "purpose": "current catalog identity, performance range, current part number, and package contents"
+          "url": "https://www.reddit.com/r/woodworking/comments/2tuf2a/bosch_1617evspk_plunge_router_plunging_is_not/",
+          "title": "Bosch 1617EVSPK owner report describing stiff plunge action on first use",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-15",
+          "purpose": "anecdotal exact-model report describing stiff plunge action on first use"
         },
         {
-          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/1617evspk-06016176A1",
-          "title": "Bosch 1617EVSPK current outbound spare-parts catalog route",
+          "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
+          "title": "CPSC recall listing CSV",
+          "source_type": "first-party",
+          "retrieved_date": "2026-12-15",
+          "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
+        },
+        {
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/router-1617-evs-06016176A1",
+          "title": "Bosch 1617 EVS motor spare-parts catalog for 06016176A1",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-18",
-          "purpose": "current manufacturer-linked exact-model catalog route; returned HTTP 404 on 2026-11-18"
+          "retrieved_date": "2026-12-15",
+          "purpose": "current 06016176A1 catalog route resolving to the included 1617 EVS router motor"
+        },
+        {
+          "url": "https://www.boschtools.com/us/en/service/service-and-support-programs",
+          "title": "Bosch current service and support programs",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-15",
+          "purpose": "current MaxVantagePRO program description and repair-or-replace boundary"
+        },
+        {
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/router-ra1161-2610927569",
+          "title": "Bosch RA1161 fixed-base spare-parts catalog",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-15",
+          "purpose": "current catalog route for the included RA1161 fixed base"
+        },
+        {
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/router-ra1166-2610919881",
+          "title": "Bosch RA1166 plunge-base spare-parts catalog",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-15",
+          "purpose": "current catalog route for the included RA1166 plunge base"
         },
         {
           "url": "https://www.amazon.com/dp/B00005RHPD",
           "title": "Amazon exact Bosch 1617EVSPK destination",
           "source_type": "other",
-          "retrieved_date": "2026-11-18",
-          "purpose": "exact-model commercial destination"
+          "retrieved_date": "2026-12-15",
+          "purpose": "current exact 1617EVSPK commercial destination; no price, rating, seller, or availability claim"
         },
         {
-          "url": "https://www.boschtools.com/us/en/service/replacement-parts/",
-          "title": "Bosch replacement-parts service page",
+          "url": "https://www.boschtools.com/us/en/products/1617evspk-0601617577",
+          "title": "Bosch 1617EVSPK official product page",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-11-18",
-          "purpose": "manufacturer replacement-parts ordering policy and support path"
+          "retrieved_date": "2026-12-15",
+          "purpose": "current exact-package identity, order number, specifications, included motor, RA1161 fixed base, RA1166 plunge base, collets, wrenches, case, shields, and mounting hardware"
+        },
+        {
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/search",
+          "title": "Bosch spare-parts catalog search",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-15",
+          "purpose": "current manufacturer parts search used to resolve the included motor, fixed base, and plunge base catalogs"
+        },
+        {
+          "url": "https://www.boschtools.com/us/en/service/product-warranty",
+          "title": "Bosch current corded-tool warranty",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-15",
+          "purpose": "current one-year corded portable power-tool warranty, original-purchaser boundary, exclusions, and prepaid-return requirement"
+        },
+        {
+          "url": "https://www.boschtools.com/us/media/service/after_sales_service/service_and_support_programs/mvp_update080724.pdf",
+          "title": "Bosch MaxVantagePRO rate sheet effective August 7 2024",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-15",
+          "purpose": "current support-page-linked rate sheet dated August 7 2024 listing 1617EVS, RA1161, and RA1166 ceilings but no 1617EVSPK package ceiling"
+        },
+        {
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/api/product/explosionDiagram/20486",
+          "title": "Bosch RA1161 fixed-base explosion-diagram and spare-parts API",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-15",
+          "purpose": "dated included-fixed-base snapshot with 25 rows, 21 unique part numbers, cart controls, and reported stock levels"
+        },
+        {
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/api/product/explosionDiagram/35024",
+          "title": "Bosch 1617 EVS motor explosion-diagram and spare-parts API",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-15",
+          "purpose": "dated included-motor snapshot with 36 rows, 31 unique part numbers, cart controls, and reported stock levels"
+        },
+        {
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/api/product/explosionDiagram/20482",
+          "title": "Bosch RA1166 plunge-base explosion-diagram and spare-parts API",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-15",
+          "purpose": "dated included-plunge-base snapshot with 45 rows, 38 unique part numbers, cart controls, and reported stock levels"
+        },
+        {
+          "url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/1617evspk-06016176A1",
+          "title": "Bosch manufacturer-linked 1617EVSPK spare-parts route returning HTTP 404",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-15",
+          "purpose": "manufacturer-linked exact-package route returned HTTP 404 on December 15 2026 and is not treated as component evidence"
         },
         {
           "url": "https://www.boschtools.com/us/en/ocsmedia/2610051825_1617_0518.pdf",
-          "title": "Bosch 1617EVSPK official manual or downloads",
+          "title": "Bosch 1617, 1617EVS, 1617EVSPK, and 1618EVS operating and safety manual",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-26",
-          "purpose": "operating, cleaning, bit and collet, maintenance, and authorized-service boundaries"
-        },
-        {
-          "url": "https://www.reddit.com/r/woodworking/comments/1iudoea/good_purchase_bosch_router_1617evspk_combo/",
-          "title": "Bosch 1617EVSPK owner discussion: long ownership reports",
-          "source_type": "owner-report",
-          "retrieved_date": "2026-09-26",
-          "purpose": "qualified exact-combo long-ownership anecdotes"
-        },
-        {
-          "url": "https://www.reddit.com/r/woodworking/comments/2tuf2a/bosch_1617evspk_plunge_router_plunging_is_not/",
-          "title": "Bosch 1617EVSPK owner report: stiff plunge action on first use",
-          "source_type": "owner-report",
-          "retrieved_date": "2026-09-26",
-          "purpose": "qualified exact-model first-use plunge-action report"
-        },
-        {
-          "url": "https://slickdeals.net/f/19861437-bosch-router-1617evspk-2-25-hp-combination-plunge-and-fixed-base-woodworking-router-179-free-s-h-at-amazon",
-          "title": "August 2026 Bosch 1617EVSPK commercial identity corroboration",
-          "source_type": "other",
-          "retrieved_date": "2026-09-26",
-          "purpose": "recent exact-model commercial identity corroboration"
+          "retrieved_date": "2026-12-15",
+          "purpose": "operation, base compatibility, collet care, brush and bearing intervals, cleaning, lubrication, and authorized-service boundaries"
         }
       ],
       "fields": [
@@ -7305,9 +7361,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-26",
+          "verified_date": "2026-12-15",
           "reverify_days": 180,
-          "stale_after": "2027-03-25",
+          "stale_after": "2027-06-13",
           "is_stale": false
         },
         {
@@ -7316,53 +7372,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-26",
+          "verified_date": "2026-12-15",
           "reverify_days": 180,
-          "stale_after": "2027-03-25",
+          "stale_after": "2027-06-13",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "Bosch identifies 1617EVSPK as a 2.25 HP corded variable-speed router combination kit with fixed and plunge bases, 8,000 to 25,000 rpm speed control, and current part number 06016176A1.",
-          "display_value": "2.25 HP corded variable-speed router kit, 8,000–25,000 RPM, with fixed and plunge bases.",
+          "raw_value": "Bosch identifies 1617EVSPK, current part number 06016176A1, as a 2.25 HP, 12-amp corded variable-speed combination router kit operating from 8,000 to 25,000 RPM. The package includes the 1617 EVS motor, RA1161 fixed base, RA1166 plunge base, 1/4-inch and 1/2-inch self-releasing collets, shaft and collet wrenches, carrying case, fixed- and plunge-base chip shields, a T-handle height-adjustment wrench, and table-mounting screws.",
+          "display_value": "2.25 HP, 12-amp corded variable-speed router kit, 8,000-25,000 RPM, with RA1161 fixed and RA1166 plunge bases.",
           "evidence_tier": "T2",
           "source_url": "https://www.boschtools.com/us/en/products/1617evspk-0601617577",
-          "verified_date": "2026-09-26",
+          "verified_date": "2026-12-15",
           "reverify_days": 180,
-          "stale_after": "2027-03-25",
+          "stale_after": "2027-06-13",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "Bosch's exact 1617EVSPK page identifies current part number 06016176A1 and presents a spare-parts ordering entry. Bosch's replacement-parts page states that genuine replacement parts can be ordered online or by phone. The current manufacturer-linked exact-model catalog route for 06016176A1 returned HTTP 404 on 2026-11-18, so individual component orderability remains unverified.",
-          "display_value": "Partial: Bosch's exact product page exposes spare-parts ordering, but the outbound catalog is currently unavailable; individual component availability remains unverified.",
+          "raw_value": "The product page's linked 1617EVSPK route for 06016176A1 returned HTTP 404 on December 15, 2026. Bosch's current parts search resolves the included 1617 EVS motor to a catalog with 36 rows and 31 unique part numbers, the included RA1161 fixed base to 25 rows and 21 unique part numbers, and the included RA1166 plunge base to 45 rows and 38 unique part numbers. Across the three snapshots there are 106 rows and 85 unique part numbers; all 106 rows are cart-enabled, 91 report positive stock, and 15 report zero stock. This is a dated catalog snapshot, not proof of successful checkout, compatibility with every production revision, complete kit coverage, or future supply.",
+          "display_value": "Partial: three included-component catalogs expose 106 rows and 85 unique part numbers; all 106 are cart-enabled, 91 show positive stock, and 15 show zero stock. This dated snapshot is not complete or future-supply proof.",
           "evidence_tier": "T2",
-          "source_url": "https://www.boschtools.com/us/en/products/1617evspk-0601617577",
-          "verified_date": "2026-11-18",
+          "source_url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/api/product/explosionDiagram/35024",
+          "verified_date": "2026-12-15",
           "reverify_days": 30,
-          "stale_after": "2026-12-18",
+          "stale_after": "2027-01-14",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "Bosch publishes an operating and safety manual for the 1617EVS and 1617EVSPK covering setup, operation, cleaning, ventilation, bit and collet handling, maintenance, and service. It is not an owner-repair manual and routes service to Bosch factory or authorized service facilities.",
-          "display_value": "Official operating and maintenance manual is available; it is not an owner-repair manual.",
+          "raw_value": "Bosch publishes an operating, safety, and maintenance manual covering the 1617EVSPK and its included RA1161 and RA1166 bases. It documents bit and collet procedures, collet cleaning, carbon-brush inspection, bearing and lubrication intervals, base adjustments, and compressed-air cleaning. It is not an owner-repair manual and routes internal service to Bosch Factory or Authorized Service.",
+          "display_value": "Official operating and maintenance manual documents collet care and brush inspection; it is not an owner-repair manual.",
           "evidence_tier": "T2",
           "source_url": "https://www.boschtools.com/us/en/ocsmedia/2610051825_1617_0518.pdf",
-          "verified_date": "2026-09-26",
-          "reverify_days": 180,
-          "stale_after": "2027-03-25",
+          "verified_date": "2026-12-15",
+          "reverify_days": 365,
+          "stale_after": "2027-12-15",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "The official manual documents owner cleaning with compressed air, ventilation upkeep, bit installation and removal, and collet care. It routes internal service to Bosch factory or authorized service facilities rather than documenting owner disassembly and repair.",
-          "display_value": "Owner care covers cleaning, ventilation, bit changes, and collet care; internal repair is routed to authorized service.",
+          "raw_value": "Owners can clean the collet and taper, inspect carbon brushes every two to six months, keep ventilation openings and switch levers clean, and use compressed air without disassembling the tool. The manual calls for bearing replacement after about 300 to 400 operating hours or every second brush change, recommends gear lubrication at brush changes, and routes internal work to Bosch Factory or Authorized Service. Bosch's current support page links a rate sheet effective August 7, 2024 that lists MaxVantagePRO ceilings of $123 for 1617EVS, $45 for RA1161, and $90 for RA1166, but no package-specific 1617EVSPK ceiling; these are dated program figures rather than current individualized quotes.",
+          "display_value": "Owner collet care and brush inspection every two to six months are documented; bearing work at 300-400 hours routes to authorized service, and Bosch links dated component repair ceilings rather than a kit ceiling.",
           "evidence_tier": "T2",
           "source_url": "https://www.boschtools.com/us/en/ocsmedia/2610051825_1617_0518.pdf",
-          "verified_date": "2026-09-26",
+          "verified_date": "2026-12-15",
           "reverify_days": 180,
-          "stale_after": "2027-03-25",
+          "stale_after": "2027-06-13",
           "is_stale": false
         },
         {
@@ -7371,20 +7427,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-26",
+          "verified_date": "2026-12-15",
           "reverify_days": 30,
-          "stale_after": "2026-10-26",
-          "is_stale": true
+          "stale_after": "2027-01-14",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "Bosch provides a one-year limited warranty to the original purchaser of corded portable and benchtop power tools for defects in material or workmanship. Current exclusions and claim requirements apply.",
-          "display_value": "1-year limited warranty for the original purchaser; current Bosch terms apply.",
+          "raw_value": "Bosch warrants corded portable power tools to the original purchaser for one year from purchase against defects in material or workmanship, with repair or replacement of qualifying parts without charge. Misuse, careless handling, repair by anyone other than Bosch or an Authorized Service Station, and accessory items including router bits are excluded. The complete tool must be returned transportation prepaid. For qualifying California purchases on or after July 1, 2023, the start date is the later of purchase or delivery.",
+          "display_value": "1-year limited warranty for the original purchaser; misuse, careless handling, unauthorized repair, and accessories are excluded, and current Bosch claim terms apply.",
           "evidence_tier": "T2",
-          "source_url": "https://www.boschtools.com/us/en/service/product-warranty/",
-          "verified_date": "2026-09-26",
-          "reverify_days": 180,
-          "stale_after": "2027-03-25",
+          "source_url": "https://www.boschtools.com/us/en/service/product-warranty",
+          "verified_date": "2026-12-15",
+          "reverify_days": 90,
+          "stale_after": "2027-03-15",
           "is_stale": false
         }
       ],
@@ -7393,26 +7449,26 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B00005RHPD?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-11-18"
+          "verified_date": "2026-12-15"
         }
       ],
       "repairability": {
         "product_id": 9,
         "parts_availability": "partial",
-        "parts_url": "https://www.boschtools.com/us/en/products/1617evspk-0601617577",
+        "parts_url": "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/search",
         "repair_manual_available": 0,
         "repair_manual_url": "https://www.boschtools.com/us/en/ocsmedia/2610051825_1617_0518.pdf",
         "serviceability": "shop-serviceable",
         "ifixit_score": null,
-        "source_id": 20,
-        "verified_date": "2026-11-18"
+        "source_id": 533,
+        "verified_date": "2026-12-15"
       },
       "warranty": {
-        "warranty_length": "1-year limited warranty.",
-        "warranty_coverage": "Defects in material or workmanship for the original purchaser of Bosch corded portable and benchtop power tools.",
-        "warranty_exclusions": "Misuse, careless handling, unauthorized misrepair, and accessory items are excluded; current Bosch terms and claim requirements apply.",
-        "source_url": "https://www.boschtools.com/us/en/service/product-warranty/",
-        "verified_date": "2026-09-26"
+        "warranty_length": "1-year limited warranty for corded portable power tools.",
+        "warranty_coverage": "Repair or replacement without charge for defects in material or workmanship for the original purchaser during the one-year period.",
+        "warranty_exclusions": "Misuse, careless handling, unauthorized repair, accessory items including router bits, prepaid return, and current Bosch terms apply.",
+        "source_url": "https://www.boschtools.com/us/en/service/product-warranty",
+        "verified_date": "2026-12-15"
       },
       "cost_per_year": null
     },
@@ -7459,14 +7515,14 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-14",
+          "retrieved_date": "2026-12-15",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
           "url": "https://www.boschtools.com/us/en/service/service-and-support-programs",
           "title": "Bosch current service and support programs",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-15",
           "purpose": "current MaxVantagePRO program description and repair-or-replace boundary"
         },
         {
@@ -7487,7 +7543,7 @@
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
           "title": "Bosch current corded-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-15",
           "purpose": "current one-year corded portable power-tool warranty, original-purchaser boundary, exclusions, and prepaid-return claim requirement"
         },
         {
@@ -7501,7 +7557,7 @@
           "url": "https://www.boschtools.com/us/media/service/after_sales_service/service_and_support_programs/mvp_update080724.pdf",
           "title": "Bosch MaxVantagePRO rate sheet effective August 7 2024",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-15",
           "purpose": "current support page-linked rate sheet dated August 7 2024 listing GKF125CE at a $97 MaxVantagePRO ceiling; not a current individualized quote"
         },
         {
@@ -7694,14 +7750,14 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-14",
+          "retrieved_date": "2026-12-15",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
           "url": "https://www.boschtools.com/us/en/service/service-and-support-programs",
           "title": "Bosch current service and support programs",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-15",
           "purpose": "current MaxVantagePRO program description and repair-or-replace boundary"
         },
         {
@@ -7715,7 +7771,7 @@
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
           "title": "Bosch current corded-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-15",
           "purpose": "current one-year corded portable power-tool warranty, original-purchaser boundary, exclusions, and prepaid-return claim requirement"
         },
         {
@@ -7736,7 +7792,7 @@
           "url": "https://www.boschtools.com/us/media/service/after_sales_service/service_and_support_programs/mvp_update080724.pdf",
           "title": "Bosch MaxVantagePRO rate sheet effective August 7 2024",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-15",
           "purpose": "current support page-linked rate sheet dated August 7 2024 listing PR20EVS at an $84 MaxVantagePRO ceiling; not a current individualized quote"
         },
         {
@@ -8301,7 +8357,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-14",
+          "retrieved_date": "2026-12-15",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -9739,7 +9795,7 @@
           "url": "https://www.boschtools.com/us/en/service/product-warranty",
           "title": "Bosch current corded-tool warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-12",
+          "retrieved_date": "2026-12-15",
           "purpose": "current one-year portable and benchtop power-tool warranty, original-purchaser requirement, claim process, and accessory exclusions"
         },
         {
@@ -11611,14 +11667,6 @@
   ],
   "freshness_queue": [
     {
-      "slug": "bosch-1617evspk",
-      "field_name": "street_price",
-      "verified_date": "2026-09-26",
-      "reverify_days": 30,
-      "stale_after": "2026-10-26",
-      "is_stale": true
-    },
-    {
       "slug": "dewalt-dcs7485b",
       "field_name": "street_price",
       "verified_date": "2026-09-29",
@@ -11833,14 +11881,6 @@
       "reverify_days": 30,
       "stale_after": "2026-11-27",
       "is_stale": true
-    },
-    {
-      "slug": "bosch-1617evspk",
-      "field_name": "parts_availability",
-      "verified_date": "2026-11-18",
-      "reverify_days": 30,
-      "stale_after": "2026-12-18",
-      "is_stale": false
     },
     {
       "slug": "dewalt-dcw600b",
@@ -12483,6 +12523,22 @@
       "is_stale": false
     },
     {
+      "slug": "bosch-1617evspk",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-15",
+      "reverify_days": 30,
+      "stale_after": "2027-01-14",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-1617evspk",
+      "field_name": "street_price",
+      "verified_date": "2026-12-15",
+      "reverify_days": 30,
+      "stale_after": "2027-01-14",
+      "is_stale": false
+    },
+    {
       "slug": "grizzly-g0925",
       "field_name": "annual_maintenance_cost",
       "verified_date": "2026-10-16",
@@ -12852,50 +12908,10 @@
     },
     {
       "slug": "bosch-1617evspk",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-09-26",
-      "reverify_days": 180,
-      "stale_after": "2027-03-25",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-1617evspk",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-09-26",
-      "reverify_days": 180,
-      "stale_after": "2027-03-25",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-1617evspk",
-      "field_name": "identity",
-      "verified_date": "2026-09-26",
-      "reverify_days": 180,
-      "stale_after": "2027-03-25",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-1617evspk",
-      "field_name": "repair_manual",
-      "verified_date": "2026-09-26",
-      "reverify_days": 180,
-      "stale_after": "2027-03-25",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-1617evspk",
-      "field_name": "serviceability",
-      "verified_date": "2026-09-26",
-      "reverify_days": 180,
-      "stale_after": "2027-03-25",
-      "is_stale": false
-    },
-    {
-      "slug": "bosch-1617evspk",
       "field_name": "warranty",
-      "verified_date": "2026-09-26",
-      "reverify_days": 180,
-      "stale_after": "2027-03-25",
+      "verified_date": "2026-12-15",
+      "reverify_days": 90,
+      "stale_after": "2027-03-15",
       "is_stale": false
     },
     {
@@ -14763,6 +14779,38 @@
       "is_stale": false
     },
     {
+      "slug": "bosch-1617evspk",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-15",
+      "reverify_days": 180,
+      "stale_after": "2027-06-13",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-1617evspk",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-15",
+      "reverify_days": 180,
+      "stale_after": "2027-06-13",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-1617evspk",
+      "field_name": "identity",
+      "verified_date": "2026-12-15",
+      "reverify_days": 180,
+      "stale_after": "2027-06-13",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-1617evspk",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-15",
+      "reverify_days": 180,
+      "stale_after": "2027-06-13",
+      "is_stale": false
+    },
+    {
       "slug": "makita-xfd14z",
       "field_name": "repair_manual",
       "verified_date": "2026-11-21",
@@ -14952,6 +15000,14 @@
       "verified_date": "2026-12-14",
       "reverify_days": 365,
       "stale_after": "2027-12-14",
+      "is_stale": false
+    },
+    {
+      "slug": "bosch-1617evspk",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-15",
+      "reverify_days": 365,
+      "stale_after": "2027-12-15",
       "is_stale": false
     }
   ]
