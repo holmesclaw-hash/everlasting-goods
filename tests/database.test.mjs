@@ -30,7 +30,7 @@ test("generated database is synchronized to the tracked SQLite source", async ()
 
 test("database generation is deterministic for a fixed migration", async () => {
   const generated = await loadGeneratedDatabase();
-  assert.equal(generated.generated_at, "2026-12-16T00:00:00.000Z");
+  assert.equal(generated.generated_at, "2026-12-17T00:00:00.000Z");
 });
 
 test("category one contains at least fifteen publishable T1 or T2 tool records", async () => {
@@ -225,7 +225,7 @@ test("affiliate destinations are exact-model Amazon links for every published re
       : product.slug === "dewalt-dcs7485b"
         ? "2026-12-16"
       : product.slug === "sawstop-cns175-tgp236"
-        ? "2026-09-30"
+        ? "2026-12-17"
       : product.slug === "sawstop-jss-120a60"
         ? "2026-10-02"
       : product.slug === "metabo-hpt-c10rjs"
@@ -301,7 +301,7 @@ test("manufacturer research is reconciled to exact manuals and only verified par
     "bosch-pr20evs": ["https://ocsmedia.boschtools.com/binary/manualsmedia/o18973v2_2610021461_0612_PR1020E.pdf", "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/pr20evs-3601F0A710"],
     "bosch-gkf125cen": ["https://ocsmedia.boschtools.com/binary/manualsmedia/o200941v2_2610052572_0918_GKF125CE.pdf", "https://www.boschtoolservice.com/us/en/bosch-pt/spareparts/gkf125cen-3601F28110"],
     "dewalt-dcs7485b": ["https://assets.dewalt.com/GLOBALBOM/QU/DCS7485B/1/Instruction_Manual/EN/N492099_DCS7485.pdf", "https://assets.dewalt.com/GLOBALBOM/QU/DCS7485B/3/Instruction_Manual/EN/N785278_DCS7485_NA.pdf", "https://assets.dewalt.com/GLOBALBOM/QU/DCS7485B/10/Instruction_Manual/EN/NA136581_DCS7485_NA.pdf", "https://www.toolservicenet.com/b2b/en/Dewalt/WOODWORKING/BENCH-SAWS/p/DCS7485B_1", "https://www.toolservicenet.com/b2b/en/Dewalt/WOODWORKING/BENCH-SAWS/p/DCS7485B_3", "https://www.toolservicenet.com/b2b/en/Dewalt/WOODWORKING/BENCH-SAWS/p/DCS7485B_10"],
-    "sawstop-cns175-tgp236": ["https://www.sawstop.com/wp-content/uploads/2026/04/Contractor-Saw-Owners-Manual_US_EN-3-1.pdf", "https://www.sawstop.com/wp-content/uploads/2026/04/Parts_Lists_CNS.pdf", "https://sawstop.com/product-category/parts/cns"],
+    "sawstop-cns175-tgp236": ["https://www.sawstop.com/wp-content/uploads/2026/04/Contractor-Saw-Owners-Manual_US_EN-3-1.pdf", "https://www.sawstop.com/wp-content/uploads/2026/04/Parts_Lists_CNS.pdf", "https://www.sawstop.com/product-category/parts/cns"],
     "sawstop-jss-120a60": ["https://www.sawstop.com/wp-content/uploads/2026/04/Jobsite-Saw-Pro-Owners-Manual.pdf", "https://www.sawstop.com/wp-content/uploads/2026/04/Parts-Lists-JSS-Pro-WEB-1.pdf", "https://www.sawstop.com/product-category/parts/jss/jss-120a60/", "https://www.sawstop.com/wp-content/uploads/2025/10/Switchbox-JSS-Switchbox-Replacement.pdf"],
     "metabo-hpt-c10rjs": ["https://www.metabo-hpt.com/docs/default-source/product-owners-manuals/c10rj(s)-instruction-manual-071320.pdf?sfvrsn=4a65d267_1", "https://www.metabo-hpt.com/docs/default-source/product-parts-lists/c10rjs_e3_bd.pdf?sfvrsn=5c64e2db_1", "https://www.metabo-hpt.com/support/parts"],
     "makita-xcv22ptu": ["https://cdn.makitatools.com/apps/cms/doc/prod/XCV/327ba01a-87b8-469b-b38e-6be962ae4f80_XCV22,XCV25_IM.pdf", "https://cdn.makitatools.com/apps/cms/doc/prod/XCV/0334bc58-3f68-4102-9b70-b4ea1c4be548_XCV22_PB_Breakdown_XCV22PTU,ZU_03-22.pdf", "https://www.makitatools.com/service/service-centers"],

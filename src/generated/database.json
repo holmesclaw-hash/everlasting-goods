@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "df532eea981cddc3dbb40cb9c35fb273fc712e1682d9e7ba52e05988f75702b4",
-  "generated_at": "2026-12-16T00:00:00.000Z",
+  "database_sha256": "ec4593f84fd59c4008cf7bf7d6662729b83d5e83412eef8713463d561bda91ed",
+  "generated_at": "2026-12-17T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -2565,7 +2565,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-16",
+          "retrieved_date": "2026-12-17",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -3477,7 +3477,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-16",
+          "retrieved_date": "2026-12-17",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -5740,7 +5740,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-16",
+          "retrieved_date": "2026-12-17",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -6817,7 +6817,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-16",
+          "retrieved_date": "2026-12-17",
           "purpose": "current public recall-dataset check; no LS0816F text match found, which is not safety clearance"
         },
         {
@@ -7052,7 +7052,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-16",
+          "retrieved_date": "2026-12-17",
           "purpose": "current public recall-dataset check; no LS1219L text match found, which is not safety clearance"
         },
         {
@@ -7252,7 +7252,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-16",
+          "retrieved_date": "2026-12-17",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -7515,7 +7515,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-16",
+          "retrieved_date": "2026-12-17",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -7750,7 +7750,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-16",
+          "retrieved_date": "2026-12-17",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -8357,7 +8357,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-16",
+          "retrieved_date": "2026-12-17",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -10016,7 +10016,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC recall listing CSV",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-16",
+          "retrieved_date": "2026-12-17",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -11114,19 +11114,19 @@
       "sku": "CNS175-TGP236",
       "category": "table-saws",
       "category_group": "tools-shop",
-      "variant_notes": "CNS175-TGP236 is the 1.75-hp CNS175 Contractor Saw configuration with the 36-inch Professional T-Glide fence and rail system. It is separate from the 30-inch Premium Fence, 52-inch T-Glide, T-Glide Advance, Professional Cabinet Saw, and Industrial Cabinet Saw configurations.",
+      "variant_notes": "CNS175-TGP236 is the 1.75-hp, 10-inch CNS175 Contractor Saw configuration with the 36-inch Professional T-Glide fence and rail system and two steel extension wings. It remains separate from the 30-inch Premium Fence, 52-inch T-Glide, 36-inch and 52-inch T-Glide Advance, Professional Cabinet Saw, and Industrial Cabinet Saw configurations.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "SawStop documentation establishes the exact CNS175-TGP236 configuration, a CNS175 owner maintenance manual, detailed CNS parts lists, a current official CNS parts store, and official CNS175 warranty terms. No qualifying exact-SKU duration evidence was verified, so expected service life and a buy or repair recommendation remain unverified.",
+      "recommendation_reasoning": "SawStop currently identifies CNS175-TGP236 as the 1.75-hp Contractor Saw with the 36-inch Professional T-Glide fence, two steel extension wings, and the listed safety and setup components. The current 20-page CNS parts document contains 251 CNS-format part-number occurrences representing 249 distinct CNS-format codes, and the current manufacturer parts route exposes 13 CNS category links including contactor boxes, motor components, brake cartridges, fence and table parts, blade guards, replacement parts, and belts. These documents and category routes do not prove live stock, successful checkout, complete coverage, production-revision compatibility, or future supply. The owner manual documents brake-cartridge inspection after approximately 50 hours, gearing cleaning and lubrication, table rust prevention, and motor-belt inspection and replacement, but it is not a comprehensive internal repair manual. Current online warranty terms require product registration for the two-year new-saw warranty and provide six months for a refurbished Contractor Saw; the April 2026 manual omits the registration condition and says one year for a refurbished saw, so the record uses the current warranty page and exposes the conflict. Owner evidence remains anecdotal and family-level: one CNS175 owner reported moving the saw on a mobile base for years without issue, while another CNS175 owner described stock dust collection as plentiful. Neither report establishes the exact TGP236 package, controlled workload, representative service life, failure rate, annual maintenance cost, repair economics, or a buy-or-repair recommendation, so those conclusions remain unverified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
-      "expected_service_life_basis": null,
+      "expected_service_life_basis": "Not yet verified. Accepted owner evidence consists of one CNS175-family report of mobile-base use for years without issue and one separate CNS175-family dust-collection complaint, neither of which establishes exact CNS175-TGP236 package identity, workload, repair history, representative lifespan, or failure rate.",
       "annual_maintenance_cost_cents": null,
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-09-30",
+      "last_reviewed_date": "2026-12-17",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
@@ -11135,50 +11135,85 @@
           "url": "https://www.sawstop.com/wp-content/uploads/2026/04/Parts_Lists_CNS.pdf",
           "title": "SawStop CNS175 Contractor Saw parts lists",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-30",
-          "purpose": "CNS175 exploded assemblies and part numbers"
+          "retrieved_date": "2026-12-17",
+          "purpose": "20-page CNS175 exploded parts document with 251 CNS-format occurrences representing 249 distinct CNS-format part numbers"
         },
         {
           "url": "https://www.sawstop.com/wp-content/uploads/2026/04/Contractor-Saw-Owners-Manual_US_EN-3-1.pdf",
           "title": "SawStop CNS175 Contractor Saw owner's manual",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-30",
-          "purpose": "CNS175 operation, safety, adjustment, maintenance, and service boundaries"
+          "retrieved_date": "2026-12-17",
+          "purpose": "CNS175 operation, adjustment, troubleshooting, cartridge inspection, gearing lubrication, table care, motor-belt maintenance, and older warranty wording"
         },
         {
-          "url": "https://sawstop.com/product-category/parts/cns",
-          "title": "SawStop CNS Contractor Saw official parts store",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-09-30",
-          "purpose": "current official CNS replacement-part listings"
+          "url": "https://www.reddit.com/r/BeginnerWoodWorking/comments/1f769r5/did_the_thing/ll5hkml/",
+          "title": "CNS175 dust-collection owner report",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-17",
+          "purpose": "anecdotal CNS175-family owner report describing stock dust collection as plentiful"
+        },
+        {
+          "url": "https://www.reddit.com/r/woodworking/comments/6xw1xd/in_the_last_year_i_lost_a_job_and_decided_to/dmlaz5j/",
+          "title": "CNS175 multi-year mobile-base owner report",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-17",
+          "purpose": "anecdotal CNS175-family owner report of mobile-base use for years without issue"
+        },
+        {
+          "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
+          "title": "CPSC recall listing CSV",
+          "source_type": "first-party",
+          "retrieved_date": "2026-12-17",
+          "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
           "url": "https://www.amazon.com/dp/B006G36VHG",
           "title": "Amazon exact SawStop CNS175-TGP236 destination",
           "source_type": "other",
-          "retrieved_date": "2026-09-30",
-          "purpose": "exact Amazon model-to-ASIN destination"
+          "retrieved_date": "2026-12-17",
+          "purpose": "current exact CNS175-TGP236 destination without Amazon price, rating, seller, or availability claims"
         },
         {
           "url": "https://www.sawstop.com/product/contractor-saw-cns175-tgp236",
           "title": "SawStop CNS175-TGP236 official product page",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-09-30",
-          "purpose": "exact configuration, specifications, included items, and warranty statement"
+          "retrieved_date": "2026-12-17",
+          "purpose": "current exact configuration, fence choice, dimensions, included items, conflicting price copy, and registration-dependent warranty summary"
+        },
+        {
+          "url": "https://api.pullpush.io/reddit/search/comment/?ids=ll5hkml",
+          "title": "Current retrieval of CNS175 dust-collection owner report",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-17",
+          "purpose": "current exact retrieval of the CNS175-family dust-collection report"
+        },
+        {
+          "url": "https://api.pullpush.io/reddit/search/comment/?ids=dmlaz5j",
+          "title": "Current retrieval of CNS175 multi-year mobile-base owner report",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-17",
+          "purpose": "current exact retrieval of the CNS175-family multi-year mobile-base report"
+        },
+        {
+          "url": "https://www.sawstop.com/product-category/parts/cns",
+          "title": "SawStop CNS Contractor Saw official parts store",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-17",
+          "purpose": "current manufacturer route exposing 13 CNS parts-category links without universal live-stock proof"
+        },
+        {
+          "url": "https://www.sawstop.com/support/warranty-information/",
+          "title": "SawStop current Contractor Saw warranty information",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-17",
+          "purpose": "current two-year registered-new and six-month refurbished Contractor Saw warranty terms, eligibility, remedy, and exclusions"
         },
         {
           "url": "https://www.toolnut.com/products/sawstop-cns175-tgp236-110v-single-phase-1-75-hp-15-amp-10-contractor-saw-with-36-professional-series-t-glide-fence-system",
           "title": "Tool Nut SawStop CNS175-TGP236 commercial corroboration",
           "source_type": "other",
-          "retrieved_date": "2026-09-30",
-          "purpose": "independent exact-SKU commercial corroboration"
-        },
-        {
-          "url": "https://www.sawstop.com/support/warranty-information/",
-          "title": "SawStop current warranty information",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-12-07",
-          "purpose": "manufacturer warranty information landing page"
+          "retrieved_date": "2026-12-17",
+          "purpose": "independent exact-SKU commercial corroboration without using retailer price or availability"
         }
       ],
       "fields": [
@@ -11188,9 +11223,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-30",
+          "verified_date": "2026-12-17",
           "reverify_days": 180,
-          "stale_after": "2027-03-29",
+          "stale_after": "2027-06-15",
           "is_stale": false
         },
         {
@@ -11199,53 +11234,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-30",
+          "verified_date": "2026-12-17",
           "reverify_days": 180,
-          "stale_after": "2027-03-29",
+          "stale_after": "2027-06-15",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "SawStop identifies CNS175-TGP236 as the 1.75-hp 10-inch Contractor Saw configuration with the 36-inch Professional T-Glide fence system, two steel extension wings, blade, standard brake cartridge, riving knife, blade guard, miter gauge, push stick, and setup hardware.",
+          "raw_value": "SawStop identifies CNS175-TGP236 as the 1.75-hp, 10-inch Contractor Saw configuration with the 36-inch Professional T-Glide fence, two steel extension wings, miter gauge, micro blade guard, riving knife, blade wrenches, push stick, 10-inch blade, standard lockdown insert, standard brake cartridge, manuals, hardware, hex keys, and blade-spacing gauge. The current page lists dimensions of 69 1/8 inches wide, 45 inches deep, and 34 3/4 inches high.",
           "display_value": "1.75-hp 10-inch CNS175 Contractor Saw with the 36-inch Professional T-Glide fence system.",
           "evidence_tier": "T2",
           "source_url": "https://www.sawstop.com/product/contractor-saw-cns175-tgp236",
-          "verified_date": "2026-09-30",
-          "reverify_days": 180,
-          "stale_after": "2027-03-29",
+          "verified_date": "2026-12-17",
+          "reverify_days": 90,
+          "stale_after": "2027-03-17",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "SawStop publishes detailed CNS175 exploded parts lists and a current official CNS parts store with orderable assemblies and components including motors, contactor boxes, brake cartridges, and 36-inch T-Glide rail and table parts. Current orderability was not confirmed for every item in the parts lists.",
-          "display_value": "Partial: official exploded parts lists and a current CNS parts store cover major assemblies and components, but not every listed part was confirmed orderable.",
+          "raw_value": "The current 20-page CNS parts-list extraction contains 251 CNS-format part-number occurrences representing 249 distinct CNS-format codes. The current official CNS parts route exposes 13 category links including arbor hardware, keys, rulers, contactor boxes, motor components, manuals, inserts, dust-collection parts, brake cartridges, fence/rail/table parts, blade guards, other replacement parts, and belts. This supports partial documented parts availability but does not prove live stock, successful checkout, complete coverage, production-revision compatibility, or future supply.",
+          "display_value": "Partial: the parts document contains 249 distinct CNS-format codes and the current store exposes 13 CNS parts categories; neither source proves universal live stock or future supply.",
           "evidence_tier": "T2",
-          "source_url": "https://sawstop.com/product-category/parts/cns",
-          "verified_date": "2026-09-30",
-          "reverify_days": 90,
-          "stale_after": "2026-12-29",
+          "source_url": "https://www.sawstop.com/product-category/parts/cns",
+          "verified_date": "2026-12-17",
+          "reverify_days": 30,
+          "stale_after": "2027-01-16",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "SawStop publishes a CNS175 owner's manual with operating, adjustment, troubleshooting, cartridge replacement, and maintenance procedures. It is an owner operation and maintenance manual, not a comprehensive internal repair manual.",
+          "raw_value": "SawStop publishes a CNS175 owner manual covering operation, setup, adjustment, troubleshooting, brake-cartridge replacement, maintenance, motor-voltage conversion, and motor-belt replacement. It is an owner operation and maintenance manual, not a comprehensive internal repair manual.",
           "display_value": "Official CNS175 owner operation and maintenance manual is available; it is not a comprehensive repair manual.",
           "evidence_tier": "T2",
           "source_url": "https://www.sawstop.com/wp-content/uploads/2026/04/Contractor-Saw-Owners-Manual_US_EN-3-1.pdf",
-          "verified_date": "2026-09-30",
-          "reverify_days": 180,
-          "stale_after": "2027-03-29",
+          "verified_date": "2026-12-17",
+          "reverify_days": 365,
+          "stale_after": "2027-12-17",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "The CNS175 manual documents owner inspection and replacement of the brake cartridge, cleaning and lubrication of elevation and tilt gearing, table rust prevention, and inspection and replacement of a worn or damaged motor belt. These procedures do not establish unrestricted internal owner repair.",
-          "display_value": "User-serviceable for documented brake-cartridge, gearing, table, and motor-belt maintenance; broader internal repair is not established.",
+          "raw_value": "The manual tells owners to inspect the sealed brake cartridge after approximately every 50 hours and replace it if the seal is compromised, keep the elevation and tilt gearing clean and lubricated, prevent or remove table rust, and inspect and replace a worn or damaged motor belt. It states there are no user-serviceable parts inside the brake cartridge and does not establish unrestricted internal owner repair.",
+          "display_value": "Owner service covers cartridge inspection at roughly 50 hours, gearing lubrication, table care, and motor-belt replacement; broader internal repair is not established.",
           "evidence_tier": "T2",
           "source_url": "https://www.sawstop.com/wp-content/uploads/2026/04/Contractor-Saw-Owners-Manual_US_EN-3-1.pdf",
-          "verified_date": "2026-09-30",
+          "verified_date": "2026-12-17",
           "reverify_days": 180,
-          "stale_after": "2027-03-29",
+          "stale_after": "2027-06-15",
           "is_stale": false
         },
         {
@@ -11254,20 +11289,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-09-30",
+          "verified_date": "2026-12-17",
           "reverify_days": 30,
-          "stale_after": "2026-10-30",
-          "is_stale": true
+          "stale_after": "2027-01-16",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "The CNS175 owner manual warrants a new Contractor Saw purchased by the original retail purchaser from an authorized distributor against defects in material and workmanship for two years from purchase. It excludes normal wear, unauthorized repair or alteration, misuse, abuse, negligence, accidents, and lack of maintenance.",
-          "display_value": "Two-year limited warranty for the eligible original retail purchaser; official SawStop terms apply.",
+          "raw_value": "The current warranty page provides the original retail purchaser of a new Contractor Saw from an authorized SawStop distributor a two-year defect warranty from purchase with product registration and provides six months for a refurbished Contractor Saw. The April 2026 owner manual says two years for a new saw without stating a registration requirement and one year for a refurbished saw. Because the current warranty page and manual conflict, the record publishes the current page terms and preserves the conflict. Misuse, abuse, negligence, accidents, normal wear, unauthorized repair or alteration, lack of maintenance, unauthorized modification, and operation outside the distributor country are excluded.",
+          "display_value": "Two-year limited warranty for a registered new Contractor Saw and six-month warranty for a refurbished saw; the current page conflicts with the April 2026 manual.",
           "evidence_tier": "T2",
-          "source_url": "https://www.sawstop.com/wp-content/uploads/2026/04/Contractor-Saw-Owners-Manual_US_EN-3-1.pdf",
-          "verified_date": "2026-09-30",
-          "reverify_days": 180,
-          "stale_after": "2027-03-29",
+          "source_url": "https://www.sawstop.com/support/warranty-information/",
+          "verified_date": "2026-12-17",
+          "reverify_days": 90,
+          "stale_after": "2027-03-17",
           "is_stale": false
         }
       ],
@@ -11276,26 +11311,26 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B006G36VHG?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-09-30"
+          "verified_date": "2026-12-17"
         }
       ],
       "repairability": {
         "product_id": 27,
         "parts_availability": "partial",
-        "parts_url": "https://sawstop.com/product-category/parts/cns",
+        "parts_url": "https://www.sawstop.com/product-category/parts/cns",
         "repair_manual_available": 0,
         "repair_manual_url": "https://www.sawstop.com/wp-content/uploads/2026/04/Contractor-Saw-Owners-Manual_US_EN-3-1.pdf",
         "serviceability": "user-serviceable",
         "ifixit_score": null,
-        "source_id": 150,
-        "verified_date": "2026-09-30"
+        "source_id": 549,
+        "verified_date": "2026-12-17"
       },
       "warranty": {
-        "warranty_length": "Two years from purchase for an eligible new Contractor Saw.",
-        "warranty_coverage": "Original retail purchaser of a new Contractor Saw from an authorized SawStop distributor, subject to the official manual terms and proof of purchase.",
-        "warranty_exclusions": "Misuse, abuse, negligence, accidents, normal wear, unauthorized repair or alteration, lack of maintenance, unauthorized modification, and operation outside the distributor country are excluded under the official manual terms.",
-        "source_url": "https://www.sawstop.com/wp-content/uploads/2026/04/Contractor-Saw-Owners-Manual_US_EN-3-1.pdf",
-        "verified_date": "2026-09-30"
+        "warranty_length": "Two years for a registered new Contractor Saw; six months for a refurbished Contractor Saw.",
+        "warranty_coverage": "Original retail purchaser buying from an authorized SawStop distributor, subject to current registration and proof-of-purchase requirements.",
+        "warranty_exclusions": "Misuse, abuse, negligence, accidents, normal wear, unauthorized repair or alteration, lack of maintenance, unauthorized modification, and operation outside the distributor country are excluded.",
+        "source_url": "https://www.sawstop.com/support/warranty-information/",
+        "verified_date": "2026-12-17"
       },
       "cost_per_year": null
     },
@@ -11326,9 +11361,9 @@
       "sources": [
         {
           "url": "https://www.sawstop.com/support/warranty-information/",
-          "title": "SawStop current warranty information",
+          "title": "SawStop current Contractor Saw warranty information",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-07",
+          "retrieved_date": "2026-12-17",
           "purpose": "current Jobsite Saw warranty terms and exclusions"
         },
         {
@@ -11547,9 +11582,9 @@
         },
         {
           "url": "https://www.sawstop.com/support/warranty-information/",
-          "title": "SawStop current warranty information",
+          "title": "SawStop current Contractor Saw warranty information",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-12-07",
+          "retrieved_date": "2026-12-17",
           "purpose": "current Professional Cabinet Saw warranty duration and claim route"
         },
         {
@@ -11736,14 +11771,6 @@
     }
   ],
   "freshness_queue": [
-    {
-      "slug": "sawstop-cns175-tgp236",
-      "field_name": "street_price",
-      "verified_date": "2026-09-30",
-      "reverify_days": 30,
-      "stale_after": "2026-10-30",
-      "is_stale": true
-    },
     {
       "slug": "festool-ct-26-ei-hepa",
       "field_name": "street_price",
@@ -12117,14 +12144,6 @@
       "field_name": "street_price",
       "verified_date": "2026-11-29",
       "reverify_days": 30,
-      "stale_after": "2026-12-29",
-      "is_stale": false
-    },
-    {
-      "slug": "sawstop-cns175-tgp236",
-      "field_name": "parts_availability",
-      "verified_date": "2026-09-30",
-      "reverify_days": 90,
       "stale_after": "2026-12-29",
       "is_stale": false
     },
@@ -12633,6 +12652,22 @@
       "is_stale": false
     },
     {
+      "slug": "sawstop-cns175-tgp236",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-17",
+      "reverify_days": 30,
+      "stale_after": "2027-01-16",
+      "is_stale": false
+    },
+    {
+      "slug": "sawstop-cns175-tgp236",
+      "field_name": "street_price",
+      "verified_date": "2026-12-17",
+      "reverify_days": 30,
+      "stale_after": "2027-01-16",
+      "is_stale": false
+    },
+    {
       "slug": "bosch-gsr18v-535fcb15",
       "field_name": "parts_availability",
       "verified_date": "2026-10-21",
@@ -13002,50 +13037,18 @@
     },
     {
       "slug": "sawstop-cns175-tgp236",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-09-30",
-      "reverify_days": 180,
-      "stale_after": "2027-03-29",
-      "is_stale": false
-    },
-    {
-      "slug": "sawstop-cns175-tgp236",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-09-30",
-      "reverify_days": 180,
-      "stale_after": "2027-03-29",
-      "is_stale": false
-    },
-    {
-      "slug": "sawstop-cns175-tgp236",
       "field_name": "identity",
-      "verified_date": "2026-09-30",
-      "reverify_days": 180,
-      "stale_after": "2027-03-29",
-      "is_stale": false
-    },
-    {
-      "slug": "sawstop-cns175-tgp236",
-      "field_name": "repair_manual",
-      "verified_date": "2026-09-30",
-      "reverify_days": 180,
-      "stale_after": "2027-03-29",
-      "is_stale": false
-    },
-    {
-      "slug": "sawstop-cns175-tgp236",
-      "field_name": "serviceability",
-      "verified_date": "2026-09-30",
-      "reverify_days": 180,
-      "stale_after": "2027-03-29",
+      "verified_date": "2026-12-17",
+      "reverify_days": 90,
+      "stale_after": "2027-03-17",
       "is_stale": false
     },
     {
       "slug": "sawstop-cns175-tgp236",
       "field_name": "warranty",
-      "verified_date": "2026-09-30",
-      "reverify_days": 180,
-      "stale_after": "2027-03-29",
+      "verified_date": "2026-12-17",
+      "reverify_days": 90,
+      "stale_after": "2027-03-17",
       "is_stale": false
     },
     {
@@ -14873,6 +14876,30 @@
       "is_stale": false
     },
     {
+      "slug": "sawstop-cns175-tgp236",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-17",
+      "reverify_days": 180,
+      "stale_after": "2027-06-15",
+      "is_stale": false
+    },
+    {
+      "slug": "sawstop-cns175-tgp236",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-17",
+      "reverify_days": 180,
+      "stale_after": "2027-06-15",
+      "is_stale": false
+    },
+    {
+      "slug": "sawstop-cns175-tgp236",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-17",
+      "reverify_days": 180,
+      "stale_after": "2027-06-15",
+      "is_stale": false
+    },
+    {
       "slug": "makita-xfd14z",
       "field_name": "repair_manual",
       "verified_date": "2026-11-21",
@@ -15078,6 +15105,14 @@
       "verified_date": "2026-12-16",
       "reverify_days": 365,
       "stale_after": "2027-12-16",
+      "is_stale": false
+    },
+    {
+      "slug": "sawstop-cns175-tgp236",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-17",
+      "reverify_days": 365,
+      "stale_after": "2027-12-17",
       "is_stale": false
     }
   ]
