@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "8ca1bc6e79d7c95c358945e6408eee1f32b2aaf51850824183ec520b01462f14",
-  "generated_at": "2026-12-19T00:00:00.000Z",
+  "database_sha256": "3b0f5d39deeb3d36672c062693d78c0248f71842c76c5b3a2887e96fa7c53ab1",
+  "generated_at": "2026-12-20T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -2565,7 +2565,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -3477,7 +3477,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -5354,7 +5354,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-identifier and brand recall-list scan, not safety clearance"
         },
         {
@@ -5768,7 +5768,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -6845,7 +6845,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "current public recall-dataset check; no LS0816F text match found, which is not safety clearance"
         },
         {
@@ -7080,7 +7080,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "current public recall-dataset check; no LS1219L text match found, which is not safety clearance"
         },
         {
@@ -7280,7 +7280,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -7543,7 +7543,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -7778,7 +7778,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -8067,7 +8067,7 @@
           "verified_date": "2026-11-19",
           "reverify_days": 30,
           "stale_after": "2026-12-19",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "repair_manual",
@@ -8100,7 +8100,7 @@
           "verified_date": "2026-11-19",
           "reverify_days": 30,
           "stale_after": "2026-12-19",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "warranty",
@@ -8385,7 +8385,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -10044,7 +10044,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -10935,10 +10935,10 @@
       "sku": "C10RJS",
       "category": "table-saws",
       "category_group": "tools-shop",
-      "variant_notes": "Metabo HPT catalogs the complete saw-and-stand package as C10RJS and displays C10RJ(S) on the product page and owner's manual. U.S. retail corroboration identifies manufacturer part number C10RJSM and UPC 717709027831 for that package. The earlier C10RJ and international HiKOKI variants remain separate identities unless exact revision equivalence is documented.",
+      "variant_notes": "Metabo HPT identifies the complete saw-and-fold-and-roll-stand package as C10RJS, displays C10RJ(S) on the current product page and instruction manual, and publishes an exact C10RJS E3 parts breakdown. Acme Tools identifies the current retail package as C10RJSM under UPC path 717709027831. Earlier Hitachi-branded C10RJ and other regional HiKOKI variants remain separate identities unless revision equivalence is documented.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Metabo HPT documentation establishes the exact C10RJS saw-and-fold-and-roll-stand package, owner cleaning and adjustment procedures, a detailed C10RJS E3 exploded parts list, an official parts-ordering path, factory repair support, and a two-year warranty. One exact-model owner report documents a broken alignment bolt and concern about finding parts but states no ownership duration. No qualifying exact-SKU duration evidence was verified, so expected service life and a buy or repair recommendation remain unverified.",
+      "recommendation_reasoning": "One workplace user reported owning three C10RJS saws, criticized the stand-to-saw bolts, and otherwise called the saw great without stating ownership duration. A second owner linked acquisition to May 2025 and reported in March 2026 that fence bolts had loosened but the saw otherwise had been great, providing roughly ten months of anecdotal use. Another exact-model owner reported snapping an alignment bolt during blade alignment without stating ownership duration or a completed repair outcome. A case-insensitive scan of the current 10,178-row CPSC listing returned no exact C10RJS, C10RJSM, B086YHDYPW, Metabo HPT, or Hitachi table saw text match; this bounded result is not safety clearance. Current Amazon.com text retrieval exposed no product title, while Amazon Canada currently identifies B086YHDYPW as the C10RJS package, so the United States exact destination retains its October 3, 2026 identity-verification date without Amazon price, rating, seller, or availability claims. Representative service life, failure rate, annual maintenance cost, complete repair economics, current street price, and a Buy-It-for-Life recommendation remain unverified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
@@ -10947,73 +10947,115 @@
       "image_url": null,
       "image_source_url": null,
       "image_license_basis": null,
-      "last_reviewed_date": "2026-10-03",
+      "last_reviewed_date": "2026-12-20",
       "image_license_url": null,
       "image_attribution": null,
       "image_alt": null,
       "sources": [
         {
+          "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
+          "title": "CPSC downloadable recall listing",
+          "source_type": "first-party",
+          "retrieved_date": "2026-12-20",
+          "purpose": "bounded exact-identifier and brand recall-list scan, not safety clearance"
+        },
+        {
           "url": "https://www.reddit.com/r/Tools/comments/1prvy6b/how_do_i_even_fix_this_there_isnt_even_a_parts/",
-          "title": "C10RJS owner report about a broken alignment bolt",
+          "title": "C10RJS broken alignment-bolt owner report",
           "source_type": "owner-report",
-          "retrieved_date": "2026-10-03",
-          "purpose": "anecdotal exact-model failure and parts-discovery report without ownership duration"
+          "retrieved_date": "2026-12-20",
+          "purpose": "canonical exact-model broken alignment-bolt report without duration or completed repair outcome"
         },
         {
-          "url": "https://www.metabo-hpt.com/support/warranty-information/metabo-hpt-tool-warranty",
-          "title": "Metabo HPT tool warranty terms",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-10-03",
-          "purpose": "current limited-warranty conditions and exclusions"
+          "url": "https://www.reddit.com/r/METABOHPT/comments/18s8rq5/thoughts_on_the_c10rjs_table_saw/",
+          "title": "C10RJS owner discussion with workplace and roughly ten-month reports",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-20",
+          "purpose": "canonical mixed exact-model owner discussion"
         },
         {
-          "url": "https://www.amazon.com/dp/B086YHDYPW",
-          "title": "Amazon exact Metabo HPT C10RJS destination",
+          "url": "https://r.jina.ai/http://www.amazon.com/dp/B086YHDYPW",
+          "title": "Current Amazon.com B086YHDYPW text readback",
           "source_type": "other",
-          "retrieved_date": "2026-10-03",
-          "purpose": "exact Amazon model-to-ASIN destination"
+          "retrieved_date": "2026-12-20",
+          "purpose": "current Amazon.com readback exposed no product title"
         },
         {
-          "url": "https://www.metabo-hpt.com/docs/default-source/product-parts-lists/c10rjs_e3_bd.pdf?sfvrsn=5c64e2db_1",
-          "title": "Metabo HPT C10RJS E3 parts list",
+          "url": "https://www.acmetools.com/metabo-hpt-10in-jobsite-table-saw-with-fold-roll-stand-c10rjsm/717709027831.html",
+          "title": "Acme Tools C10RJSM package corroboration",
+          "source_type": "other",
+          "retrieved_date": "2026-12-20",
+          "purpose": "current C10RJSM retail-package identity and UPC path corroboration"
+        },
+        {
+          "url": "https://www.metabo-hpt.com/support/parts",
+          "title": "Metabo HPT official parts path",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-03",
-          "purpose": "exact C10RJS E3 exploded assemblies and component numbers"
+          "retrieved_date": "2026-12-20",
+          "purpose": "current official-parts referral and service-center path"
         },
         {
           "url": "https://metabo-hpt.com/products/product/c10rjs-10-jobsite-table-saw-w-fold-roll-stand-metabo-hpt",
           "title": "Metabo HPT C10RJS official product page",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-03",
-          "purpose": "exact identity, specifications, included stand and accessories, and two-year warranty statement"
+          "retrieved_date": "2026-12-20",
+          "purpose": "current package identity, motor, capacities, included stand, assembled weight, storage dimensions, and two-year warranty statement"
+        },
+        {
+          "url": "https://www.metabo-hpt.com/support/warranty-information/metabo-hpt-tool-warranty",
+          "title": "Metabo HPT current tool warranty terms",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-20",
+          "purpose": "current two-year table-saw warranty, proof-of-purchase, registration, authorized-online-retailer, and exclusion terms"
+        },
+        {
+          "url": "https://www.metabo-hpt.com/docs/default-source/product-parts-lists/c10rjs_e3_bd.pdf?sfvrsn=5c64e2db_1",
+          "title": "Metabo HPT C10RJS E3 parts list",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-20",
+          "purpose": "exact 14-page C10RJS E3 exploded breakdown with 294 parsed rows and 287 distinct six-digit codes"
         },
         {
           "url": "https://www.metabo-hpt.com/support/tool-repair-service",
           "title": "Metabo HPT factory repair service",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-03",
-          "purpose": "factory-trained repair support with genuine parts"
+          "retrieved_date": "2026-12-20",
+          "purpose": "factory-trained repair using genuine parts"
         },
         {
-          "url": "https://www.acmetools.com/metabo-hpt-10in-jobsite-table-saw-with-fold-roll-stand-c10rjsm/717709027831.html",
-          "title": "Acme Tools C10RJSM commercial corroboration",
+          "url": "https://www.amazon.com/dp/B086YHDYPW",
+          "title": "Amazon Metabo HPT C10RJS destination",
           "source_type": "other",
-          "retrieved_date": "2026-10-03",
-          "purpose": "independent MPN, UPC, 120V configuration, and stand-package corroboration"
+          "retrieved_date": "2026-12-20",
+          "purpose": "retained exact Amazon.com commercial destination with October 3 2026 identity-verification date"
         },
         {
-          "url": "https://www.metabo-hpt.com/support/parts",
-          "title": "Metabo HPT official parts ordering page",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-10-03",
-          "purpose": "official OEM-parts ordering path"
+          "url": "https://api.pullpush.io/reddit/search/submission/?ids=1prvy6b",
+          "title": "Retrieval of C10RJS broken alignment-bolt report",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-20",
+          "purpose": "retrievable exact-model broken alignment-bolt report"
+        },
+        {
+          "url": "https://api.pullpush.io/reddit/search/comment/?link_id=18s8rq5&size=100",
+          "title": "Retrieval of C10RJS owner discussion comments",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-20",
+          "purpose": "retrievable workplace three-saw and roughly ten-month owner comments"
         },
         {
           "url": "https://www.metabo-hpt.com/docs/default-source/product-owners-manuals/c10rj(s)-instruction-manual-071320.pdf?sfvrsn=4a65d267_1",
-          "title": "Metabo HPT C10RJ(S) owner's manual",
+          "title": "Metabo HPT C10RJ(S) instruction manual",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-03",
-          "purpose": "operation, adjustments, owner maintenance, troubleshooting, and authorized-service boundaries"
+          "retrieved_date": "2026-12-20",
+          "purpose": "routine maintenance, adjustments, lifetime bearing lubrication, troubleshooting, and authorized-service boundary"
+        },
+        {
+          "url": "https://r.jina.ai/http://www.amazon.ca/dp/B086YHDYPW",
+          "title": "Amazon Canada B086YHDYPW C10RJS identity readback",
+          "source_type": "other",
+          "retrieved_date": "2026-12-20",
+          "purpose": "same-ASIN Canadian-market C10RJS identity corroboration without advancing the United States verification date"
         }
       ],
       "fields": [
@@ -11023,9 +11065,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-03",
+          "verified_date": "2026-12-20",
           "reverify_days": 180,
-          "stale_after": "2027-04-01",
+          "stale_after": "2027-06-18",
           "is_stale": false
         },
         {
@@ -11034,53 +11076,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-03",
+          "verified_date": "2026-12-20",
           "reverify_days": 180,
-          "stale_after": "2027-04-01",
+          "stale_after": "2027-06-18",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "Metabo HPT identifies C10RJS/C10RJ(S) as a 120V corded 10-inch jobsite table saw with a 15-amp, 4,500-RPM motor, 35-inch right and 22-inch left rip capacity, aluminum table, soft start, electric brake, overload protection, and included fold-and-roll stand. Acme Tools corroborates manufacturer part number C10RJSM and UPC 717709027831 for the U.S. package.",
-          "display_value": "120V, 15A 10-inch C10RJS jobsite table saw with included fold-and-roll stand and 35-inch right rip capacity.",
+          "raw_value": "Metabo HPT identifies C10RJS/C10RJ(S) as a 120V corded 10-inch jobsite table saw with a 15-amp, 4,500-RPM motor, soft start, electric brake, overload protection, 35-inch right and 22-inch left rip capacities, a 28-3/4 by 22-inch aluminum table, 3-1/8-inch cut depth at 90 degrees, 2-1/4-inch cut depth at 45 degrees, included fold-and-roll stand, 100-pound assembled weight, and 19 by 20 by 28-inch upright storage dimensions. Acme Tools corroborates retail package code C10RJSM under UPC path 717709027831.",
+          "display_value": "120V, 15A, 10-inch C10RJS/C10RJ(S): 4,500 RPM, 35-inch right rip, 100 lb assembled, with included fold-and-roll stand.",
           "evidence_tier": "T2",
           "source_url": "https://metabo-hpt.com/products/product/c10rjs-10-jobsite-table-saw-w-fold-roll-stand-metabo-hpt",
-          "verified_date": "2026-10-03",
-          "reverify_days": 180,
-          "stale_after": "2027-04-01",
+          "verified_date": "2026-12-20",
+          "reverify_days": 90,
+          "stale_after": "2027-03-20",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "Metabo HPT publishes an exact C10RJS E3 exploded parts list identifying components including the switch, motor rotor and stator, bearings, carbon brushes, power cord, fence, guards, table, and rolling-stand parts. Its official parts page routes owners to an OEM-parts search. Current orderability was not verified for individual C10RJS components.",
-          "display_value": "Partial: an official exploded parts list identifies the switch, motor, carbon brushes, fence, guards, and stand components, but individual orderability remains unverified.",
+          "raw_value": "The current 14-page exact C10RJS E3 breakdown contains 294 parsed component-row occurrences representing 287 distinct six-digit codes. It identifies the switch, overload protection, power cord, rotor, stator, bearings, carbon brushes, motor component, rip-fence assemblies, blade guards, table inserts, and stand components. Metabo HPT currently directs owners to eReplacementParts for official parts and separately to service-center search, but exact C10RJS inventory, successful checkout, complete coverage, revision compatibility, and future supply were not independently verified.",
+          "display_value": "Partial: the exact 14-page breakdown has 294 parsed rows and 287 distinct component codes, and Metabo HPT provides an official parts path, but exact orderability, checkout, complete coverage, revision compatibility, and future supply remain unverified.",
           "evidence_tier": "T2",
           "source_url": "https://www.metabo-hpt.com/docs/default-source/product-parts-lists/c10rjs_e3_bd.pdf?sfvrsn=5c64e2db_1",
-          "verified_date": "2026-10-03",
+          "verified_date": "2026-12-20",
           "reverify_days": 90,
-          "stale_after": "2027-01-01",
+          "stale_after": "2027-03-20",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "Metabo HPT publishes the C10RJ(S) owner's manual with setup, operation, adjustments, troubleshooting, cleaning, fastener inspection, guard checks, and lubrication guidance. It states that all service other than routine maintenance must be performed by an authorized Metabo HPT repair center, so it is not an owner repair manual.",
-          "display_value": "Official owner's manual covers maintenance and adjustments but is not an internal repair manual.",
+          "raw_value": "The current C10RJ(S) instruction manual covers setup, operation, blade and fence alignment, troubleshooting, routine cleaning, clamp and fastener checks, table-insert inspection, guard checks, and lifetime bearing lubrication under normal conditions. It directs all service beyond routine maintenance to an authorized Metabo HPT repair center and is not an internal repair manual.",
+          "display_value": "Current instruction manual covers maintenance and adjustments but is not an internal repair manual.",
           "evidence_tier": "T2",
           "source_url": "https://www.metabo-hpt.com/docs/default-source/product-owners-manuals/c10rj(s)-instruction-manual-071320.pdf?sfvrsn=4a65d267_1",
-          "verified_date": "2026-10-03",
+          "verified_date": "2026-12-20",
           "reverify_days": 180,
-          "stale_after": "2027-04-01",
+          "stale_after": "2027-06-18",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "The owner's manual documents owner cleaning, periodic fastener and table-insert inspection, blade-guard checks, alignment adjustments, and no-additional-lubrication guidance. It directs internal electrical or mechanical repairs and all service beyond routine maintenance to qualified technicians or an authorized repair center. Metabo HPT also offers factory-trained repair using genuine parts.",
-          "display_value": "Shop-serviceable: owner cleaning, fastener and guard checks, and adjustments are documented; internal work is directed to authorized repair.",
+          "raw_value": "Owners can perform documented cleaning, clamp and fastener checks, table-insert and blade-guard inspection, blade and fence adjustments, and routine accessory changes. The manual says the bearings require no additional lubrication under normal use and sends all work beyond routine maintenance to an authorized repair center. Metabo HPT factory service states that factory-trained technicians use genuine parts.",
+          "display_value": "Owner cleaning, fastener and guard checks, adjustments, and lifetime bearing lubrication are documented; work beyond routine maintenance goes to authorized repair.",
           "evidence_tier": "T2",
           "source_url": "https://www.metabo-hpt.com/docs/default-source/product-owners-manuals/c10rj(s)-instruction-manual-071320.pdf?sfvrsn=4a65d267_1",
-          "verified_date": "2026-10-03",
+          "verified_date": "2026-12-20",
           "reverify_days": 180,
-          "stale_after": "2027-04-01",
+          "stale_after": "2027-06-18",
           "is_stale": false
         },
         {
@@ -11089,20 +11131,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-03",
+          "verified_date": "2026-12-20",
           "reverify_days": 30,
-          "stale_after": "2026-11-02",
-          "is_stale": true
+          "stale_after": "2027-01-19",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "The exact product page states a two-year warranty. Current Metabo HPT terms cover the eligible original purchaser for defects in materials and workmanship, require proof of purchase, and exclude normal wear, abuse, improper or missing maintenance, improper setup or adjustment, unauthorized repair or alteration, accidents, and nonconforming parts.",
-          "display_value": "Two-year limited warranty for the eligible original purchaser; current Metabo HPT terms apply.",
+          "raw_value": "Current Metabo HPT terms place table saws under a two-year limited warranty for the original purchaser and require adequate proof of the original purchase date. Returning the owner registration card within ten days is not a coverage condition. Online purchases must be from an authorized online retailer and require proof of purchase date and seller. Normal wear, alignment adjustments, maintenance items, abuse, improper maintenance or setup, unauthorized repairs, nonconforming parts, accidents, and use after partial failure are excluded.",
+          "display_value": "2-year limited warranty for the original purchaser with proof of purchase; registration within 10 days is not required, and online purchases must be from an authorized online retailer.",
           "evidence_tier": "T2",
           "source_url": "https://www.metabo-hpt.com/support/warranty-information/metabo-hpt-tool-warranty",
-          "verified_date": "2026-10-03",
+          "verified_date": "2026-12-20",
           "reverify_days": 180,
-          "stale_after": "2027-04-01",
+          "stale_after": "2027-06-18",
           "is_stale": false
         }
       ],
@@ -11123,14 +11165,14 @@
         "serviceability": "shop-serviceable",
         "ifixit_score": null,
         "source_id": 170,
-        "verified_date": "2026-10-03"
+        "verified_date": "2026-12-20"
       },
       "warranty": {
-        "warranty_length": "Two years from the original purchase date for the eligible C10RJS package.",
-        "warranty_coverage": "Original purchaser coverage against defects in materials and workmanship, subject to current terms and proof of purchase.",
-        "warranty_exclusions": "Normal wear, abuse, operation contrary to the manual, improper or missing maintenance, improper setup or adjustment, unauthorized repair or alteration, accidents, and nonconforming parts are excluded under current terms.",
+        "warranty_length": "2 years from the original purchase date.",
+        "warranty_coverage": "Table saws are covered for the original purchaser against defects in materials and workmanship, subject to proof of purchase and the current terms.",
+        "warranty_exclusions": "Online purchases must be from an authorized online retailer; normal wear, alignment adjustments, maintenance items, abuse, improper maintenance or setup, unauthorized repairs, nonconforming parts, accidents, and use after partial failure are excluded. Registration within 10 days is not required for coverage.",
         "source_url": "https://www.metabo-hpt.com/support/warranty-information/metabo-hpt-tool-warranty",
-        "verified_date": "2026-10-03"
+        "verified_date": "2026-12-20"
       },
       "cost_per_year": null
     },
@@ -11191,7 +11233,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -11412,7 +11454,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-20",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -11814,14 +11856,6 @@
   ],
   "freshness_queue": [
     {
-      "slug": "metabo-hpt-c10rjs",
-      "field_name": "street_price",
-      "verified_date": "2026-10-03",
-      "reverify_days": 30,
-      "stale_after": "2026-11-02",
-      "is_stale": true
-    },
-    {
       "slug": "makita-xcv22ptu",
       "field_name": "street_price",
       "verified_date": "2026-10-04",
@@ -12003,7 +12037,7 @@
       "verified_date": "2026-11-19",
       "reverify_days": 30,
       "stale_after": "2026-12-19",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "dewalt-dcw600b",
@@ -12011,7 +12045,7 @@
       "verified_date": "2026-11-19",
       "reverify_days": 30,
       "stale_after": "2026-12-19",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "dewalt-dcd800b",
@@ -12178,14 +12212,6 @@
       "field_name": "street_price",
       "verified_date": "2026-12-02",
       "reverify_days": 30,
-      "stale_after": "2027-01-01",
-      "is_stale": false
-    },
-    {
-      "slug": "metabo-hpt-c10rjs",
-      "field_name": "parts_availability",
-      "verified_date": "2026-10-03",
-      "reverify_days": 90,
       "stale_after": "2027-01-01",
       "is_stale": false
     },
@@ -12710,6 +12736,14 @@
       "is_stale": false
     },
     {
+      "slug": "metabo-hpt-c10rjs",
+      "field_name": "street_price",
+      "verified_date": "2026-12-20",
+      "reverify_days": 30,
+      "stale_after": "2027-01-19",
+      "is_stale": false
+    },
+    {
       "slug": "makita-rt0701c",
       "field_name": "parts_availability",
       "verified_date": "2026-10-22",
@@ -13127,50 +13161,18 @@
     },
     {
       "slug": "metabo-hpt-c10rjs",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-10-03",
-      "reverify_days": 180,
-      "stale_after": "2027-04-01",
-      "is_stale": false
-    },
-    {
-      "slug": "metabo-hpt-c10rjs",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-10-03",
-      "reverify_days": 180,
-      "stale_after": "2027-04-01",
-      "is_stale": false
-    },
-    {
-      "slug": "metabo-hpt-c10rjs",
       "field_name": "identity",
-      "verified_date": "2026-10-03",
-      "reverify_days": 180,
-      "stale_after": "2027-04-01",
+      "verified_date": "2026-12-20",
+      "reverify_days": 90,
+      "stale_after": "2027-03-20",
       "is_stale": false
     },
     {
       "slug": "metabo-hpt-c10rjs",
-      "field_name": "repair_manual",
-      "verified_date": "2026-10-03",
-      "reverify_days": 180,
-      "stale_after": "2027-04-01",
-      "is_stale": false
-    },
-    {
-      "slug": "metabo-hpt-c10rjs",
-      "field_name": "serviceability",
-      "verified_date": "2026-10-03",
-      "reverify_days": 180,
-      "stale_after": "2027-04-01",
-      "is_stale": false
-    },
-    {
-      "slug": "metabo-hpt-c10rjs",
-      "field_name": "warranty",
-      "verified_date": "2026-10-03",
-      "reverify_days": 180,
-      "stale_after": "2027-04-01",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-20",
+      "reverify_days": 90,
+      "stale_after": "2027-03-20",
       "is_stale": false
     },
     {
@@ -14931,6 +14933,46 @@
       "verified_date": "2026-12-19",
       "reverify_days": 180,
       "stale_after": "2027-06-17",
+      "is_stale": false
+    },
+    {
+      "slug": "metabo-hpt-c10rjs",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-20",
+      "reverify_days": 180,
+      "stale_after": "2027-06-18",
+      "is_stale": false
+    },
+    {
+      "slug": "metabo-hpt-c10rjs",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-20",
+      "reverify_days": 180,
+      "stale_after": "2027-06-18",
+      "is_stale": false
+    },
+    {
+      "slug": "metabo-hpt-c10rjs",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-20",
+      "reverify_days": 180,
+      "stale_after": "2027-06-18",
+      "is_stale": false
+    },
+    {
+      "slug": "metabo-hpt-c10rjs",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-20",
+      "reverify_days": 180,
+      "stale_after": "2027-06-18",
+      "is_stale": false
+    },
+    {
+      "slug": "metabo-hpt-c10rjs",
+      "field_name": "warranty",
+      "verified_date": "2026-12-20",
+      "reverify_days": 180,
+      "stale_after": "2027-06-18",
       "is_stale": false
     },
     {
