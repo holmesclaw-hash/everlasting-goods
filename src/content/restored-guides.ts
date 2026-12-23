@@ -5,10 +5,10 @@ const restoredGuideCandidates = [
     slug: "is-a-moccamaster-buy-it-for-life",
     databaseSlug: "moccamaster-kbgv-select-53948",
     title: "Moccamaster K741.64B and KBGV Evidence Review",
-    description: "A 15-year-old K741.64B, current KBGV parts and repair support, warranty limits, maintenance, and owner tradeoffs.",
-    reviewedAt: "2026-10-13",
+    description: "A 15-year-old K741.64B, exact model 53948 identity, current parts and repair support, warranty limits, maintenance, and evidence gaps.",
+    reviewedAt: "2026-12-23",
     asin: "B093DXS54M",
-    destinationVerifiedAt: "2026-11-17",
+    destinationVerifiedAt: "2026-12-23",
     destinationLabel: "View exact Moccamaster 53948 KBGV Select on Amazon",
   },
   {
