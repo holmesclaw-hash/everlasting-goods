@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "database_sha256": "7583e99763ee30801d2e732172217861eba22b863b9599715474b410ab5f8ed8",
-  "generated_at": "2026-12-23T00:00:00.000Z",
+  "database_sha256": "ee1072aae631bf50327ad187623964b78de2d2148164a09521ab4c02f07327c5",
+  "generated_at": "2026-12-28T00:00:00.000Z",
   "products": [
     {
       "id": 14,
@@ -2205,7 +2205,7 @@
           "verified_date": "2026-11-27",
           "reverify_days": 30,
           "stale_after": "2026-12-27",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "repair_manual",
@@ -2238,7 +2238,7 @@
           "verified_date": "2026-11-27",
           "reverify_days": 30,
           "stale_after": "2026-12-27",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "warranty",
@@ -2565,7 +2565,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -3477,7 +3477,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -4137,7 +4137,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-identifier recall-list scan, not safety clearance"
         },
         {
@@ -5250,7 +5250,7 @@
           "verified_date": "2026-11-23",
           "reverify_days": 30,
           "stale_after": "2026-12-23",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "repair_manual",
@@ -5283,7 +5283,7 @@
           "verified_date": "2026-11-23",
           "reverify_days": 30,
           "stale_after": "2026-12-23",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "warranty",
@@ -5368,7 +5368,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-identifier and brand recall-list scan, not safety clearance"
         },
         {
@@ -5657,7 +5657,7 @@
           "verified_date": "2026-11-24",
           "reverify_days": 30,
           "stale_after": "2026-12-24",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "repair_manual",
@@ -5690,7 +5690,7 @@
           "verified_date": "2026-11-24",
           "reverify_days": 30,
           "stale_after": "2026-12-24",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "warranty",
@@ -5782,7 +5782,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -6859,7 +6859,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "current public recall-dataset check; no LS0816F text match found, which is not safety clearance"
         },
         {
@@ -7094,7 +7094,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "current public recall-dataset check; no LS1219L text match found, which is not safety clearance"
         },
         {
@@ -7294,7 +7294,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -7557,7 +7557,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -7792,7 +7792,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -8013,7 +8013,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-identifier recall-list scan, not safety clearance"
         },
         {
@@ -8420,7 +8420,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -9037,14 +9037,14 @@
       "id": 32,
       "slug": "lodge-l10sk3",
       "brand": "Lodge",
-      "model": "12-Inch Classic Cast Iron Skillet",
+      "model": "12 Inch Seasoned Cast Iron Skillet",
       "sku": "L10SK3",
       "category": "skillets",
       "category_group": "kitchen",
-      "variant_notes": "This record is for the standalone Lodge 12-inch seasoned skillet associated with SKU L10SK3 and exact ASIN B00006JSUB. The 10.25-inch B00006JSUA variant and packages that add a silicone handle holder or other accessories are separate configurations; their package facts are not transferred.",
+      "variant_notes": "This record is for Lodge SKU L10SK3, the standalone 12-inch seasoned cast-iron skillet selected by variant 51685752242548 and exact ASIN B00006JSUB. The 10.25-inch B00006JSUA variant, the 13.25-inch L12SK3, and packages that add a silicone handle holder or other accessories are separate configurations; their package facts are not transferred.",
       "evidence_tier": "T2",
       "recommendation": "not-yet-verified",
-      "recommendation_reasoning": "Lodge documents a solid cast-iron body, renewable seasoning, cleaning and rust recovery, and a limited lifetime warranty with explicit exclusions. Independent reports describe meaningful weight, heating, and surface tradeoffs, and one exact-family owner report spans 12 years, but the evidence does not establish a population-level expected service life, failure rate, or repair-versus-replace recommendation.",
+      "recommendation_reasoning": "Lodge currently documents SKU L10SK3 as a USA-made 12-inch seasoned cast-iron skillet with integrated handles, a renewable seasoning surface, official cleaning and rust-recovery guidance, and a Made Right limited lifetime warranty for the original individual owner under normal household use. The warranty covers specified cracks, warping, shipping damage, and casting defects while excluding or voiding coverage for unauthorized sellers, commercial use, drops, misuse, overheating, rust, pitting, roughness, sticky or flaking seasoning, dishwasher washing, and soaking. One archived owner post reports about 12 years of 12-inch Lodge use for most meals cooked at home, with submitter comments describing continued workhorse use and good performance, but this is not representative current-SKU lifespan evidence. A case-insensitive scan of the current 10,196-row CPSC listing returned no exact L10SK3, B00006JSUB, 12 Inch Seasoned Cast Iron Skillet, or Lodge Cast Iron text match; this bounded result is not safety clearance. Current Amazon text identifies B00006JSUB as a Lodge pre-seasoned 12-inch cast-iron skillet without supporting publication of Amazon price, rating, seller, or availability. Expected service life, representative failure rate, annual maintenance cost, complete repair economics, current street price, and a Buy-It-for-Life or repair-versus-replace recommendation remain unverified.",
       "street_price_cents": null,
       "price_verified_date": null,
       "expected_service_life_years": null,
@@ -9053,73 +9053,115 @@
       "image_url": "/images/products/lodge-l10sk3-12-inch-skillet.jpg",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Lodge_skillet.jpg",
       "image_license_basis": "The open-license record identifies the exact model as a Lodge 12-inch cast-iron skillet; it supports the exact named 12-inch product model but does not independently establish the current L10SK3 SKU.",
-      "last_reviewed_date": "2026-10-05",
+      "last_reviewed_date": "2026-12-28",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "image_attribution": "Jim Heaphy (Cullen328) / Wikimedia Commons",
-      "image_alt": "Lodge 12-Inch Classic Cast Iron Skillet viewed from above, showing the seasoned cooking surface, long handle, helper handle, and pour spouts",
+      "image_alt": "Lodge 12 Inch Seasoned Cast Iron Skillet viewed from above, showing the seasoned cooking surface, long handle, helper handle, and pour spouts",
       "sources": [
         {
-          "url": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet?variant=51685752242548",
-          "title": "Lodge Classic Cast Iron Skillet official 12-inch product-family page",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-10-05",
-          "purpose": "12-inch product-family identity, solid cast-iron construction, seasoning, origin, and use surfaces"
+          "url": "https://api.pullpush.io/reddit/search/submission/?ids=etysnu&size=1",
+          "title": "PullPush archive of Reddit 12-inch Lodge owner post",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-28",
+          "purpose": "archived 2020 submission title reporting about twelve years of 12-inch Lodge ownership and use for most home-cooked meals"
         },
         {
-          "url": "https://permies.com/t/21138/Lodge-good-skillet-brand",
-          "title": "Permies Lodge 12-inch skillet owner discussion",
+          "url": "https://api.pullpush.io/reddit/search/comment/?link_id=etysnu&size=100",
+          "title": "PullPush archive of comments for Reddit 12-inch Lodge owner post",
           "source_type": "owner-report",
-          "retrieved_date": "2026-10-05",
-          "purpose": "dated Lodge 12-inch owner-duration context"
+          "retrieved_date": "2026-12-28",
+          "purpose": "archived submitter comments reporting years of use, surface smoothing, workhorse use, and continued performance"
+        },
+        {
+          "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
+          "title": "CPSC downloadable recall listing",
+          "source_type": "first-party",
+          "retrieved_date": "2026-12-28",
+          "purpose": "bounded exact-identifier recall-list scan, not safety clearance"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet?variant=51685752242548",
+          "title": "Lodge 12 Inch Seasoned Cast Iron Skillet official product page",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-28",
+          "purpose": "canonical current product page for the selected 12-inch variant"
         },
         {
           "url": "https://www.reddit.com/r/BuyItForLife/comments/etysnu",
-          "title": "Reddit BuyItForLife Lodge 10SK 12-inch owner report",
+          "title": "Blocked direct Reddit route for 12-inch Lodge owner post",
           "source_type": "owner-report",
-          "retrieved_date": "2026-10-05",
-          "purpose": "exact 10SK 12-inch owner report spanning 2008 to 2020"
+          "retrieved_date": "2026-12-28",
+          "purpose": "canonical owner-post route; direct retrieval was blocked and no refreshed claim relies on blocked page content"
         },
         {
-          "url": "https://www.amazon.com/dp/B00006JSUB",
-          "title": "Amazon exact standalone Lodge 12-inch skillet destination",
+          "url": "https://r.jina.ai/http://www.amazon.com/dp/B00006JSUB",
+          "title": "Current Amazon B00006JSUB Lodge 12-inch skillet text readback",
           "source_type": "other",
-          "retrieved_date": "2026-10-05",
-          "purpose": "exact standalone 12-inch Amazon model destination"
+          "retrieved_date": "2026-12-28",
+          "purpose": "current exact-ASIN 12-inch Lodge title readback without republishing merchant price, rating, seller, or availability"
         },
         {
-          "url": "https://www.centurylife.org/in-depth-product-review-lodge-12-inch-cast-iron-skillet-10sk-l10sk3ashh41b",
-          "title": "CenturyLife Lodge 10SK and L10SK3 12-inch skillet review",
-          "source_type": "owner-report",
-          "retrieved_date": "2026-10-05",
-          "purpose": "exact-family independent review and ownership tradeoffs"
+          "url": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet.json",
+          "title": "Lodge Classic Skillet official product JSON",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-28",
+          "purpose": "current official variant ID, L10SK3 SKU, selected size, and weight data"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/pages/how-to-season",
+          "title": "Lodge cast-iron oven re-seasoning guidance",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-28",
+          "purpose": "current oven re-seasoning process at 450 to 500 degrees Fahrenheit"
+        },
+        {
+          "url": "https://r.jina.ai/http://www.lodgecastiron.com/products/round-cast-iron-classic-skillet?variant=51685752242548",
+          "title": "Lodge 12 Inch Seasoned Cast Iron Skillet current page readback",
+          "source_type": "manufacturer",
+          "retrieved_date": "2026-12-28",
+          "purpose": "current product title, exact dimensions, origin, compatible heat sources, and care summary"
         },
         {
           "url": "https://www.lodgecastiron.com/pages/lodge-promise",
           "title": "Lodge Made Right limited lifetime warranty",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-05",
-          "purpose": "limited lifetime warranty coverage and exclusions"
-        },
-        {
-          "url": "https://www.lodgecastiron.com/pages/how-to-season",
-          "title": "Lodge cast-iron seasoning guidance",
-          "source_type": "manufacturer",
-          "retrieved_date": "2026-10-05",
-          "purpose": "manufacturer re-seasoning process for renewable surface maintenance"
-        },
-        {
-          "url": "https://commons.wikimedia.org/wiki/File:Lodge_skillet.jpg",
-          "title": "Wikimedia Commons Lodge 12-inch skillet image and license record",
-          "source_type": "other",
-          "retrieved_date": "2026-10-05",
-          "purpose": "open-license Lodge 12-inch product-class photograph and rights record"
+          "retrieved_date": "2026-12-28",
+          "purpose": "current warranty coverage, original-owner and authorized-seller limits, exclusions, care conditions, and November 11 2026 update date"
         },
         {
           "url": "https://www.lodgecastiron.com/pages/how-to-clean",
           "title": "Lodge cast-iron cleaning and rust-recovery guidance",
           "source_type": "manufacturer",
-          "retrieved_date": "2026-10-05",
-          "purpose": "owner cleaning, drying, oiling, and rust-recovery path"
+          "retrieved_date": "2026-12-28",
+          "purpose": "current wash, dry, oil, rust-recovery, no-soak, and no-dishwasher guidance"
+        },
+        {
+          "url": "https://permies.com/t/21138/Lodge-good-skillet-brand",
+          "title": "Permies Lodge 12-inch skillet owner discussion",
+          "source_type": "owner-report",
+          "retrieved_date": "2026-12-28",
+          "purpose": "dated owner report covering several years and a Lodge 12-inch skillet among multiple pieces"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B00006JSUB",
+          "title": "Amazon exact standalone Lodge 12-inch skillet destination",
+          "source_type": "other",
+          "retrieved_date": "2026-12-28",
+          "purpose": "exact tagged commercial destination identity"
+        },
+        {
+          "url": "https://www.centurylife.org/in-depth-product-review-lodge-12-inch-cast-iron-skillet-10sk-l10sk3ashh41b",
+          "title": "CenturyLife Lodge 10SK and L10SK3 12-inch skillet review",
+          "source_type": "other",
+          "retrieved_date": "2026-12-28",
+          "purpose": "exact-family independent review documenting handling, heating, surface, seasoning, and hot-handle tradeoffs"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Lodge_skillet.jpg",
+          "title": "Wikimedia Commons Lodge 12-inch skillet image and license record",
+          "source_type": "other",
+          "retrieved_date": "2026-12-28",
+          "purpose": "open-license exact named Lodge 12-inch skillet photograph and rights record"
         }
       ],
       "fields": [
@@ -9129,9 +9171,9 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-05",
+          "verified_date": "2026-12-28",
           "reverify_days": 180,
-          "stale_after": "2027-04-03",
+          "stale_after": "2027-06-26",
           "is_stale": false
         },
         {
@@ -9140,53 +9182,53 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-05",
+          "verified_date": "2026-12-28",
           "reverify_days": 180,
-          "stale_after": "2027-04-03",
+          "stale_after": "2027-06-26",
           "is_stale": false
         },
         {
           "name": "identity",
-          "raw_value": "Lodge offers a 12-inch size in its Classic Cast Iron Skillet family. The manufacturer describes the skillet as solid cast iron, seasoned with natural vegetable oil, made in the USA, and usable on induction and other stovetops, in the oven, on a grill, or over a campfire.",
-          "display_value": "12-inch seasoned solid cast-iron skillet made in the USA for induction and other stovetops, ovens, grills, and campfires.",
+          "raw_value": "Current official product data identifies selected variant 51685752242548 as SKU L10SK3 and the current page title as 12 Inch Seasoned Cast Iron Skillet. Lodge states that the USA-made pan is seasoned with vegetable oil and compatible with induction and other stovetops, ovens, grills, and campfires. Current dimensions are 18 inches long, 12.56 inches wide, and 2.25 inches high, with a listed weight of 7.69 pounds.",
+          "display_value": "L10SK3 12-inch seasoned cast-iron skillet: 18 × 12.56 × 2.25 inches, 7.69 pounds, made in the USA.",
           "evidence_tier": "T2",
-          "source_url": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet?variant=51685752242548",
-          "verified_date": "2026-10-05",
-          "reverify_days": 180,
-          "stale_after": "2027-04-03",
+          "source_url": "https://r.jina.ai/http://www.lodgecastiron.com/products/round-cast-iron-classic-skillet?variant=51685752242548",
+          "verified_date": "2026-12-28",
+          "reverify_days": 90,
+          "stale_after": "2027-03-28",
           "is_stale": false
         },
         {
           "name": "parts_availability",
-          "raw_value": "The product is a solid cast-iron skillet with integrated handles, and Lodge does not document replaceable product assemblies for this exact configuration. Routine surface wear or rust is addressed by cleaning, oiling, and re-seasoning rather than replacement parts.",
+          "raw_value": "The current L10SK3 is a single cast-iron body with integrated long and helper handles. No separately replaceable structural assemblies are documented for the exact skillet. Routine surface wear or rust is addressed through cleaning, oiling, and re-seasoning rather than replacement parts.",
           "display_value": "No replaceable assemblies are documented; routine surface wear or rust is addressed through cleaning, oiling, and re-seasoning.",
           "evidence_tier": "T2",
-          "source_url": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet?variant=51685752242548",
-          "verified_date": "2026-10-05",
+          "source_url": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet.json",
+          "verified_date": "2026-12-28",
           "reverify_days": 180,
-          "stale_after": "2027-04-03",
+          "stale_after": "2027-06-26",
           "is_stale": false
         },
         {
           "name": "repair_manual",
-          "raw_value": "Lodge publishes official cleaning, drying, oiling, rust-removal, and re-seasoning guidance. These instructions support surface recovery but are not a model-specific structural repair manual.",
-          "display_value": "Official cleaning, rust-recovery, and re-seasoning guidance is available; it is maintenance guidance, not a structural repair manual.",
+          "raw_value": "Lodge publishes current owner guidance for washing with warm soapy water, drying completely, applying a thin oil layer, removing rust, and re-seasoning. Its oven re-seasoning procedure specifies a very thin oil layer, an upside-down pan, 450 to 500 degrees Fahrenheit for one hour, and cooling in the oven. These are maintenance and surface-recovery instructions, not a component-level or structural repair manual.",
+          "display_value": "Official cleaning, rust recovery, and 450–500°F oven re-seasoning guidance is available; it is maintenance guidance, not a structural repair manual.",
           "evidence_tier": "T2",
           "source_url": "https://www.lodgecastiron.com/pages/how-to-clean",
-          "verified_date": "2026-10-05",
+          "verified_date": "2026-12-28",
           "reverify_days": 180,
-          "stale_after": "2027-04-03",
+          "stale_after": "2027-06-26",
           "is_stale": false
         },
         {
           "name": "serviceability",
-          "raw_value": "Owners can perform Lodge-documented cleaning, rust removal, oiling, and re-seasoning. Structural cracks or warping are not documented as user repairs and instead fall within the warranty decision path when coverage conditions are met.",
+          "raw_value": "Owners can perform Lodge-documented washing, complete drying, oiling, rust removal, and oven re-seasoning. Structural cracks or warping are not documented as user repairs and instead follow the warranty decision path when current coverage conditions are met.",
           "display_value": "User-serviceable for cleaning, rust removal, and seasoning recovery; structural cracks or warping are not documented user repairs.",
           "evidence_tier": "T2",
           "source_url": "https://www.lodgecastiron.com/pages/how-to-clean",
-          "verified_date": "2026-10-05",
+          "verified_date": "2026-12-28",
           "reverify_days": 180,
-          "stale_after": "2027-04-03",
+          "stale_after": "2027-06-26",
           "is_stale": false
         },
         {
@@ -9195,20 +9237,20 @@
           "display_value": "Not yet verified",
           "evidence_tier": "T4",
           "source_url": null,
-          "verified_date": "2026-10-05",
+          "verified_date": "2026-12-28",
           "reverify_days": 30,
-          "stale_after": "2026-11-04",
-          "is_stale": true
+          "stale_after": "2027-01-27",
+          "is_stale": false
         },
         {
           "name": "warranty",
-          "raw_value": "Lodge describes its Made Right coverage as a limited lifetime warranty for cast-iron cookware used normally in a household. Covered conditions include cracks, warping, specified casting defects, and shipping damage; exclusions include accidents, drops, mishandling, overheating, rust, pitting, roughness, sticky or flaking seasoning, odors, commercial use, and care inconsistent with the instructions.",
-          "display_value": "Limited lifetime warranty covers specified cracks, warping, casting defects, and shipping damage; rust, pitting, seasoning condition, misuse, overheating, drops, and commercial use are excluded.",
+          "raw_value": "The current Made Right warranty, last updated November 11, 2026, covers the original individual purchaser or recipient by gift in the United States for as long as that person owns the product. For seasoned cast iron under normal household use, Lodge lists cracks, warping, shipping damage, and specified casting defects as covered. The warranty is limited to Lodge or authorized-seller purchases and excludes commercial use, accidents, drops, mishandling, misuse, negligence, alterations, overheating, rust, pitting, roughness, sticky or flaking seasoning, odors, and other normal wear. Dishwasher washing, soaking, and microwave use void coverage.",
+          "display_value": "Limited lifetime coverage for the original individual owner and authorized-seller purchase covers specified cracks, warping, shipping damage, and casting defects; rust, seasoning condition, commercial use, misuse, dishwasher washing, and soaking are excluded or void coverage.",
           "evidence_tier": "T2",
           "source_url": "https://www.lodgecastiron.com/pages/lodge-promise",
-          "verified_date": "2026-10-05",
-          "reverify_days": 180,
-          "stale_after": "2027-04-03",
+          "verified_date": "2026-12-28",
+          "reverify_days": 90,
+          "stale_after": "2027-03-28",
           "is_stale": false
         }
       ],
@@ -9217,7 +9259,7 @@
           "program_name": "Amazon Associates",
           "url": "https://www.amazon.com/dp/B00006JSUB?tag=everlastin08f-20",
           "exact_model": true,
-          "verified_date": "2026-11-17"
+          "verified_date": "2026-12-28"
         }
       ],
       "repairability": {
@@ -9225,18 +9267,18 @@
         "parts_availability": "none",
         "parts_url": null,
         "repair_manual_available": 0,
-        "repair_manual_url": null,
+        "repair_manual_url": "https://www.lodgecastiron.com/pages/how-to-clean",
         "serviceability": "user-serviceable",
         "ifixit_score": null,
         "source_id": 194,
-        "verified_date": "2026-10-05"
+        "verified_date": "2026-12-28"
       },
       "warranty": {
-        "warranty_length": "Limited lifetime warranty for covered Lodge cast-iron cookware under normal household use.",
-        "warranty_coverage": "Lodge lists cracks, warping, specified casting defects, and shipping damage among covered conditions, subject to its claim process and current terms.",
-        "warranty_exclusions": "Published exclusions include accidents, drops, mishandling, overheating, rust, pitting, roughness, sticky or flaking seasoning, odors, commercial use, and failure to follow care instructions.",
+        "warranty_length": "Limited lifetime warranty for the original individual owner",
+        "warranty_coverage": "For an original individual purchaser or gift recipient in the United States using seasoned cast iron in normal household cooking, Lodge lists cracks, warping, shipping damage, and specified casting defects as covered conditions for as long as that person owns the product.",
+        "warranty_exclusions": "Unauthorized-seller purchases may be rejected. Commercial use, accidents, drops, mishandling, misuse, negligence, alteration, overheating, rust, pitting, roughness, sticky or flaking seasoning, odors, dishwasher washing, soaking, microwave use, and other normal wear are excluded or void coverage.",
         "source_url": "https://www.lodgecastiron.com/pages/lodge-promise",
-        "verified_date": "2026-10-05"
+        "verified_date": "2026-12-28"
       },
       "cost_per_year": null
     },
@@ -10079,7 +10121,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -10424,7 +10466,7 @@
           "verified_date": "2026-11-25",
           "reverify_days": 30,
           "stale_after": "2026-12-25",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "repair_manual",
@@ -10457,7 +10499,7 @@
           "verified_date": "2026-11-25",
           "reverify_days": 30,
           "stale_after": "2026-12-25",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "warranty",
@@ -10887,7 +10929,7 @@
           "verified_date": "2026-11-26",
           "reverify_days": 30,
           "stale_after": "2026-12-26",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "repair_manual",
@@ -10920,7 +10962,7 @@
           "verified_date": "2026-11-26",
           "reverify_days": 30,
           "stale_after": "2026-12-26",
-          "is_stale": false
+          "is_stale": true
         },
         {
           "name": "warranty",
@@ -10991,7 +11033,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-identifier and brand recall-list scan, not safety clearance"
         },
         {
@@ -11268,7 +11310,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -11489,7 +11531,7 @@
           "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv",
           "title": "CPSC downloadable recall listing",
           "source_type": "first-party",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-28",
           "purpose": "bounded exact-term search of the current downloadable CPSC recall listing"
         },
         {
@@ -11899,14 +11941,6 @@
       "is_stale": true
     },
     {
-      "slug": "lodge-l10sk3",
-      "field_name": "street_price",
-      "verified_date": "2026-10-05",
-      "reverify_days": 30,
-      "stale_after": "2026-11-04",
-      "is_stale": true
-    },
-    {
       "slug": "makita-mac5200",
       "field_name": "street_price",
       "verified_date": "2026-10-05",
@@ -12112,7 +12146,7 @@
       "verified_date": "2026-11-23",
       "reverify_days": 30,
       "stale_after": "2026-12-23",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "fein-turbo-i",
@@ -12120,7 +12154,7 @@
       "verified_date": "2026-11-23",
       "reverify_days": 30,
       "stale_after": "2026-12-23",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "makita-vc4210l",
@@ -12128,7 +12162,7 @@
       "verified_date": "2026-11-24",
       "reverify_days": 30,
       "stale_after": "2026-12-24",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "makita-vc4210l",
@@ -12136,7 +12170,7 @@
       "verified_date": "2026-11-24",
       "reverify_days": 30,
       "stale_after": "2026-12-24",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "dewalt-dwe7491rs",
@@ -12144,7 +12178,7 @@
       "verified_date": "2026-11-25",
       "reverify_days": 30,
       "stale_after": "2026-12-25",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "dewalt-dwe7491rs",
@@ -12152,7 +12186,7 @@
       "verified_date": "2026-11-25",
       "reverify_days": 30,
       "stale_after": "2026-12-25",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "grizzly-g0899",
@@ -12160,7 +12194,7 @@
       "verified_date": "2026-11-26",
       "reverify_days": 30,
       "stale_after": "2026-12-26",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "grizzly-g0899",
@@ -12168,7 +12202,7 @@
       "verified_date": "2026-11-26",
       "reverify_days": 30,
       "stale_after": "2026-12-26",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "dewalt-dcd794b",
@@ -12176,7 +12210,7 @@
       "verified_date": "2026-11-27",
       "reverify_days": 30,
       "stale_after": "2026-12-27",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "dewalt-dcd794b",
@@ -12184,7 +12218,7 @@
       "verified_date": "2026-11-27",
       "reverify_days": 30,
       "stale_after": "2026-12-27",
-      "is_stale": false
+      "is_stale": true
     },
     {
       "slug": "dewalt-dcd801b",
@@ -12779,6 +12813,14 @@
       "is_stale": false
     },
     {
+      "slug": "lodge-l10sk3",
+      "field_name": "street_price",
+      "verified_date": "2026-12-28",
+      "reverify_days": 30,
+      "stale_after": "2027-01-27",
+      "is_stale": false
+    },
+    {
       "slug": "dewalt-dcd800b",
       "field_name": "warranty",
       "verified_date": "2026-11-20",
@@ -13235,6 +13277,22 @@
       "is_stale": false
     },
     {
+      "slug": "lodge-l10sk3",
+      "field_name": "identity",
+      "verified_date": "2026-12-28",
+      "reverify_days": 90,
+      "stale_after": "2027-03-28",
+      "is_stale": false
+    },
+    {
+      "slug": "lodge-l10sk3",
+      "field_name": "warranty",
+      "verified_date": "2026-12-28",
+      "reverify_days": 90,
+      "stale_after": "2027-03-28",
+      "is_stale": false
+    },
+    {
       "slug": "makita-xcv22ptu",
       "field_name": "annual_maintenance_cost",
       "verified_date": "2026-10-04",
@@ -13280,62 +13338,6 @@
       "verified_date": "2026-10-04",
       "reverify_days": 180,
       "stale_after": "2027-04-02",
-      "is_stale": false
-    },
-    {
-      "slug": "lodge-l10sk3",
-      "field_name": "annual_maintenance_cost",
-      "verified_date": "2026-10-05",
-      "reverify_days": 180,
-      "stale_after": "2027-04-03",
-      "is_stale": false
-    },
-    {
-      "slug": "lodge-l10sk3",
-      "field_name": "expected_service_life",
-      "verified_date": "2026-10-05",
-      "reverify_days": 180,
-      "stale_after": "2027-04-03",
-      "is_stale": false
-    },
-    {
-      "slug": "lodge-l10sk3",
-      "field_name": "identity",
-      "verified_date": "2026-10-05",
-      "reverify_days": 180,
-      "stale_after": "2027-04-03",
-      "is_stale": false
-    },
-    {
-      "slug": "lodge-l10sk3",
-      "field_name": "parts_availability",
-      "verified_date": "2026-10-05",
-      "reverify_days": 180,
-      "stale_after": "2027-04-03",
-      "is_stale": false
-    },
-    {
-      "slug": "lodge-l10sk3",
-      "field_name": "repair_manual",
-      "verified_date": "2026-10-05",
-      "reverify_days": 180,
-      "stale_after": "2027-04-03",
-      "is_stale": false
-    },
-    {
-      "slug": "lodge-l10sk3",
-      "field_name": "serviceability",
-      "verified_date": "2026-10-05",
-      "reverify_days": 180,
-      "stale_after": "2027-04-03",
-      "is_stale": false
-    },
-    {
-      "slug": "lodge-l10sk3",
-      "field_name": "warranty",
-      "verified_date": "2026-10-05",
-      "reverify_days": 180,
-      "stale_after": "2027-04-03",
       "is_stale": false
     },
     {
@@ -15008,6 +15010,46 @@
       "verified_date": "2026-12-23",
       "reverify_days": 180,
       "stale_after": "2027-06-21",
+      "is_stale": false
+    },
+    {
+      "slug": "lodge-l10sk3",
+      "field_name": "annual_maintenance_cost",
+      "verified_date": "2026-12-28",
+      "reverify_days": 180,
+      "stale_after": "2027-06-26",
+      "is_stale": false
+    },
+    {
+      "slug": "lodge-l10sk3",
+      "field_name": "expected_service_life",
+      "verified_date": "2026-12-28",
+      "reverify_days": 180,
+      "stale_after": "2027-06-26",
+      "is_stale": false
+    },
+    {
+      "slug": "lodge-l10sk3",
+      "field_name": "parts_availability",
+      "verified_date": "2026-12-28",
+      "reverify_days": 180,
+      "stale_after": "2027-06-26",
+      "is_stale": false
+    },
+    {
+      "slug": "lodge-l10sk3",
+      "field_name": "repair_manual",
+      "verified_date": "2026-12-28",
+      "reverify_days": 180,
+      "stale_after": "2027-06-26",
+      "is_stale": false
+    },
+    {
+      "slug": "lodge-l10sk3",
+      "field_name": "serviceability",
+      "verified_date": "2026-12-28",
+      "reverify_days": 180,
+      "stale_after": "2027-06-26",
       "is_stale": false
     },
     {

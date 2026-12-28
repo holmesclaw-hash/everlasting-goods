@@ -29,19 +29,25 @@ test("restored cast-iron guide separates manufacturer facts, owner reports, and 
 
   assert.match(content, /We did not perform a hands-on or long-term test/);
   assert.match(content, /lodgecastiron\.com\/products\/round-cast-iron-classic-skillet\?variant=51685752242548/);
+  assert.match(content, /12 Inch Seasoned Cast Iron Skillet.*L10SK3/is);
   assert.match(content, /7\.69 pounds/i);
   assert.match(content, /lodgecastiron\.com\/pages\/lodge-promise/);
+  assert.match(content, /November 11, 2026/i);
   assert.match(content, /lodgecastiron\.com\/pages\/how-to-clean/);
+  assert.match(content, /450–500°F/);
   assert.match(content, /centurylife\.org\/in-depth-product-review-lodge-12-inch-cast-iron-skillet/);
   assert.match(content, /permies\.com\/t\/21138\/Lodge-good-skillet-brand/);
   assert.match(content, /reddit\.com\/r\/BuyItForLife\/comments\/etysnu/);
-  assert.match(content, /2020.*bought.*12-inch Lodge.*12 years.*most meals cooked at home/is);
+  assert.match(content, /PullPush.*2020.*bought.*12-inch Lodge.*12 years.*most meals cooked at home/is);
+  assert.match(content, /direct Reddit page.*blocked/i);
+  assert.match(content, /10,196-row CPSC recall listing/i);
+  assert.match(content, /B00006JSUB.*without publishing.*price.*rating.*seller.*availability/is);
   assert.doesNotMatch(content, /received in 2008/i);
   assert.doesNotMatch(content, /exact 10SK owner post/i);
   assert.match(content, /individual owner reports, not controlled lifespan data/i);
   assert.match(content, /href="\/database\/lodge-l10sk3"/);
-  assert.match(data, /content:\s*castIronSkilletContent,\s*updatedAt: "2026-10-15"/);
-  assert.match(registry, /slug: "best-cast-iron-skillets-that-last-forever"[\s\S]*?reviewedAt: "2026-10-15"/);
+  assert.match(data, /content:\s*castIronSkilletContent,\s*updatedAt: "2026-12-28"/);
+  assert.match(registry, /slug: "best-cast-iron-skillets-that-last-forever"[\s\S]*?reviewedAt: "2026-12-28"/);
 });
 
 test("restored cast-iron guide discloses before its verified exact-model destination", async () => {

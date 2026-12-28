@@ -34,11 +34,11 @@ const restoredGuideCandidates = [
   {
     slug: "best-cast-iron-skillets-that-last-forever",
     databaseSlug: "lodge-l10sk3",
-    title: "Lodge 12-Inch Cast-Iron Skillet Evidence Review",
-    description: "Maintainable seasoning, warranty exclusions, ownership tradeoffs, and dated owner evidence for the Lodge 12-inch skillet.",
-    reviewedAt: "2026-10-15",
+    title: "Lodge L10SK3 12-Inch Cast-Iron Skillet Evidence Review",
+    description: "Current L10SK3 identity, maintainable seasoning, warranty limits, ownership tradeoffs, and bounded recall evidence.",
+    reviewedAt: "2026-12-28",
     asin: "B00006JSUB",
-    destinationVerifiedAt: "2026-11-17",
+    destinationVerifiedAt: "2026-12-28",
     destinationLabel: "View exact Lodge L10SK3 on Amazon",
   },
   {
